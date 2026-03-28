@@ -1,0 +1,2001 @@
+ledger_id,date,account_code,account_name,debit,credit,description,reconciled
+LED-05B7DEB1,2024-02-27,6005,Training & Development,28725.36,0,NASSCOM - Dominic Hari,1
+LED-CB036D12,2024-09-13,6001,Travel Expenses,11502.25,0,IRCTC - Ekansh Chada,1
+LED-8FD67135,2024-03-19,6005,Training & Development,29857.66,0,Udemy Business - Jeremiah Chatterjee,1
+LED-4C53B682,2024-06-14,6001,Travel Expenses,17482.91,0,Uber - Upma Ahluwalia,1
+LED-CE0C9608,2024-01-30,6005,Training & Development,23243.85,0,Udemy Business - Sai Virk,1
+LED-A31311B3,2024-02-05,6002,Software & Subscriptions,7438.07,0,Zoom - Wakeeta Sahni,1
+LED-D92E0964,2024-08-31,6003,Office Supplies,4421.29,0,Flipkart B2B - Logan Acharya,1
+LED-EE26EC2B,2024-10-03,6007,Utilities,6151.15,0,Airtel Broadband - Sathvik Lal,1
+LED-46E3E0E8,2024-12-09,6005,Training & Development,21478.94,0,IIM Executive - Vinaya Prashad,1
+LED-B08CF4CB,2024-05-06,6008,Professional Fees,93021.44,0,Deloitte - Farhan Bala,1
+LED-B2BC3985,2024-04-22,6004,Meals & Entertainment,128088.07,0,Local Caterer - Ira Upadhyay,1
+LED-C5F5DC15,2024-06-18,6002,Software & Subscriptions,100000.0,0,AWS - Oviya Mistry,1
+LED-CB848DD3,2024-03-08,6004,Meals & Entertainment,1608.88,0,Local Caterer - Arjun Jain,1
+LED-97F311E7,2024-08-30,6008,Professional Fees,34081.27,0,KPMG - Bhavini Kibe,1
+LED-1771B918,2024-06-30,6002,Software & Subscriptions,3860.2,0,Zoom - Qabil Badami,1
+LED-A0F2965E,2024-07-25,6002,Software & Subscriptions,6650.51,0,AWS - Sara Naik,1
+LED-CBCB49BF,2024-10-01,6004,Meals & Entertainment,1044.23,0,Swiggy Business - Mitesh Saraf,1
+LED-ADFAC85D,2024-05-07,6005,Training & Development,27356.85,0,IIM Executive - Nathaniel Ramaswamy,1
+LED-0EF042C2,2024-11-29,6002,Software & Subscriptions,5820.74,0,AWS - Omisha Kadakia,1
+LED-E712AE89,2024-07-27,6004,Meals & Entertainment,864.46,0,Swiggy Business - Chatresh Kothari,1
+LED-8747C818,2024-07-13,6001,Travel Expenses,521408.16,0,Yatra - Girindra Varty,1
+LED-30597ECF,2024-03-20,6007,Utilities,4661.34,0,BWSSB - Bhavna Trivedi,1
+LED-C91265CB,2024-01-30,6001,Travel Expenses,12243.1,0,IRCTC - Panini Grewal,1
+LED-0A5362C8,2024-09-17,6003,Office Supplies,1717.73,0,Staples India - Rudra Rai,1
+LED-19E5EF8E,2024-07-25,6002,Software & Subscriptions,6693.48,0,Google Workspace - Warjas Borah,1
+LED-B7E996BD,2024-02-11,6001,Travel Expenses,12399.32,0,Uber - Mitesh Saraf,1
+LED-7D9DA20D,2024-04-14,6006,Marketing Expenses,26188.08,0,LinkedIn Ads - Udarsh Srinivasan,1
+LED-93271E82,2024-03-08,6005,Training & Development,27817.74,0,IIM Executive - Sachi Natarajan,1
+LED-E2761C28,2024-01-05,6006,Marketing Expenses,32792.34,0,Meta Ads - Ekansh Chada,1
+LED-998C1AA1,2024-04-19,6002,Software & Subscriptions,7299.94,0,GitHub - Qabil Badami,1
+LED-F27FC3FE,2024-07-08,6002,Software & Subscriptions,6555.9,0,Google Workspace - Yashoda Walia,1
+LED-4CFA293C,2024-12-07,6005,Training & Development,38892.09,0,Coursera - Upma Ahluwalia,1
+LED-73C71C57,2024-02-29,6003,Office Supplies,2987.85,0,Amazon Business - Jeremiah Chatterjee,1
+LED-ABB50A45,2024-05-24,6003,Office Supplies,2048.06,0,Amazon Business - Jeremiah Wali,1
+LED-F4809E92,2024-11-20,6004,Meals & Entertainment,1870.15,0,Local Caterer - Dayamai Vala,1
+LED-94432F97,2024-02-17,6005,Training & Development,15843.67,0,Coursera - Arjun Jain,1
+LED-EFAC01AF,2024-03-07,6001,Travel Expenses,12751.91,0,IRCTC - Widisha Balakrishnan,1
+LED-AA87A838,2024-10-14,6008,Professional Fees,80643.29,0,Local Consultant - Ayushman Nagi,1
+LED-66D2D8DF,2024-10-25,6001,Travel Expenses,7218.53,0,IRCTC - Shivani Khalsa,1
+LED-5DBF7FAD,2024-07-05,6001,Travel Expenses,12708.7,0,IRCTC - Logan Acharya,0
+LED-C90D76C3,2024-05-07,6004,Meals & Entertainment,1832.31,0,Local Caterer - Chasmum Kala,1
+LED-5480FB22,2024-05-01,6007,Utilities,5257.05,0,Airtel Broadband - Triya Nori,1
+LED-11D6CD31,2024-06-19,6001,Travel Expenses,11583.67,0,Yatra - Tristan Das,1
+LED-CC5B807B,2024-12-25,6005,Training & Development,22741.72,0,Udemy Business - Mitesh Saraf,1
+LED-ED48FCF1,2024-08-23,6004,Meals & Entertainment,834.67,0,Swiggy Business - Ekantika Lanka,1
+LED-ED28EECA,2024-07-23,6001,Travel Expenses,9408.56,0,Yatra - Daksh Mistry,1
+LED-E1D6202C,2024-12-13,6006,Marketing Expenses,34472.33,0,Print Agency - Veda Chawla,1
+LED-94B7AD00,2024-05-13,6001,Travel Expenses,15805.64,0,MakeMyTrip - Ekani Gill,1
+LED-9579DB9A,2024-08-10,6002,Software & Subscriptions,8824.68,0,GitHub - Neel Kata,1
+LED-02299388,2024-10-22,6002,Software & Subscriptions,3768.7,0,Zoom - Jackson Ghosh,1
+LED-B9C1C090,2024-10-02,6001,Travel Expenses,13166.7,0,Uber - Jackson Ghosh,1
+LED-A82A5B3C,2024-02-05,6006,Marketing Expenses,35379.01,0,Print Agency - Vinaya Prashad,1
+LED-5766B375,2024-06-02,6006,Marketing Expenses,31876.94,0,Meta Ads - Tarak Trivedi,1
+LED-BA6E5A0B,2024-12-22,6006,Marketing Expenses,47340.12,0,Print Agency - Tristan Das,1
+LED-18CC7FCB,2024-12-12,6007,Utilities,6546.5,0,BWSSB - Bhavya Naik,1
+LED-02263558,2024-10-07,6005,Training & Development,31984.6,0,IIM Executive - Udarsh Lala,1
+LED-C4315C96,2024-10-23,6004,Meals & Entertainment,1122.35,0,Zomato Corporate - Bhavna Trivedi,1
+LED-6234293A,2024-12-11,6008,Professional Fees,72578.9,0,Local Consultant - Wriddhish Sabharwal,1
+LED-82DFCBA5,2024-09-20,6002,Software & Subscriptions,8795.03,0,Slack - Yatan Chacko,1
+LED-E650D345,2024-12-10,6002,Software & Subscriptions,10341.31,0,Google Workspace - Ekani Gill,1
+LED-FF334462,2024-05-05,6001,Travel Expenses,10274.97,0,MakeMyTrip - Nisha Merchant,1
+LED-11DABD29,2024-11-18,6008,Professional Fees,75544.18,0,Local Consultant - Upasna Kara,1
+LED-C5EBF2BB,2024-05-04,6008,Professional Fees,53447.96,0,Local Consultant - Rushil Bera,1
+LED-5563F3F9,2024-04-22,6002,Software & Subscriptions,5129.1,0,Zoom - Vansha Koshy,1
+LED-3B9BD67D,2024-10-12,6008,Professional Fees,99500.62,0,Deloitte - Farhan Bala,1
+LED-403C1EC2,2024-12-07,6003,Office Supplies,4220.62,0,Amazon Business - Ekansh Chada,1
+LED-FF1D48BE,2024-11-09,6006,Marketing Expenses,39135.88,0,Print Agency - Falguni Golla,1
+LED-F9C9545C,2024-08-31,6008,Professional Fees,104084.79,0,KPMG - Pushti Varkey,1
+LED-2257C910,2024-05-20,6008,Professional Fees,88679.26,0,KPMG - Veda Chawla,1
+LED-1D9BC538,2024-06-20,6004,Meals & Entertainment,1209.7,0,Zomato Corporate - Bhavna Trivedi,1
+LED-7EC8A564,2024-04-28,6003,Office Supplies,3325.26,0,Staples India - Wakeeta Sahni,0
+LED-53F42045,2024-07-27,6002,Software & Subscriptions,11691.29,0,Zoom - Vedika Tak,1
+LED-D518C9F8,2024-08-03,6001,Travel Expenses,11871.03,0,Yatra - Charita Bhakta,1
+LED-DACDAD87,2024-01-04,6007,Utilities,7346.97,0,BWSSB - Ira Upadhyay,1
+LED-1A8406B4,2024-09-06,6007,Utilities,1070.38,0,Airtel Broadband - Rushil Bera,1
+LED-5FAD9F75,2024-06-21,6001,Travel Expenses,14958.85,0,IndiGo - Arjun Jain,1
+LED-0941ACEF,2024-11-14,6008,Professional Fees,82089.13,0,KPMG - Yatan Chacko,1
+LED-60D93BB6,2024-11-25,6001,Travel Expenses,10923.57,0,MakeMyTrip - Chaitaly Basak,1
+LED-E68101F8,2024-07-13,6001,Travel Expenses,12330.34,0,IRCTC - Nathaniel Ramaswamy,1
+LED-C59A1724,2024-05-22,6006,Marketing Expenses,16149.17,0,Print Agency - Isha Suresh,1
+LED-45448944,2024-01-10,6002,Software & Subscriptions,7472.79,0,Zoom - Nisha Nigam,1
+LED-04B9B027,2024-02-05,6004,Meals & Entertainment,1660.7,0,Local Caterer - Yashoda Walia,1
+LED-F2854891,2024-04-12,6001,Travel Expenses,17320.42,0,Yatra - Widisha Balakrishnan,1
+LED-1831E7A3,2024-08-30,6004,Meals & Entertainment,1266.78,0,Swiggy Business - Shivani Khalsa,1
+LED-AF8C241D,2024-07-07,6008,Professional Fees,60596.15,0,McKinsey - Vedika Tak,1
+LED-ACA36E2E,2024-02-25,6003,Office Supplies,2548.42,0,Amazon Business - Dominic Hari,0
+LED-B3F86AA2,2024-04-11,6007,Utilities,100000.0,0,BWSSB - Bhavini Kibe,1
+LED-6AF88E6F,2024-01-22,6002,Software & Subscriptions,8789.0,0,GitHub - Maya Varghese,1
+LED-1B9868D8,2024-11-27,6002,Software & Subscriptions,6728.58,0,GitHub - Anamika Aurora,1
+LED-3F2A1A80,2024-07-04,6002,Software & Subscriptions,9231.84,0,Zoom - Arjun Jain,1
+LED-BF3A2E69,2024-09-24,6007,Utilities,5145.62,0,Airtel Broadband - Shivani Khalsa,1
+LED-26BCB496,2024-08-11,6008,Professional Fees,103247.48,0,Local Consultant - Udarsh Lala,1
+LED-CF7ABA3D,2024-02-14,6006,Marketing Expenses,31575.36,0,Google Ads - Damini Jhaveri,1
+LED-CAFD19C2,2024-06-21,6008,Professional Fees,694107.31,0,Local Consultant - Mitesh Saraf,1
+LED-15BF34B3,2024-05-12,6004,Meals & Entertainment,1323.55,0,Zomato Corporate - Arjun Jain,1
+LED-7728AAFD,2024-04-07,6001,Travel Expenses,6731.35,0,Uber - Veda Chawla,1
+LED-E806D091,2024-12-19,6008,Professional Fees,87106.89,0,KPMG - Tristan Das,1
+LED-0CDA5D96,2024-02-17,6008,Professional Fees,86265.33,0,Deloitte - Arjun Jain,1
+LED-CC95213D,2024-08-30,6005,Training & Development,25038.35,0,NASSCOM - Mitesh Saraf,0
+LED-3064F1CE,2024-12-25,6006,Marketing Expenses,37184.95,0,LinkedIn Ads - Pushti Varkey,1
+LED-D656EE53,2024-04-08,6004,Meals & Entertainment,863.08,0,Swiggy Business - Nisha Nigam,1
+LED-68AAAD16,2024-04-20,6003,Office Supplies,2621.42,0,Staples India - Ekaraj Ghosh,1
+LED-D28256F3,2024-04-09,6005,Training & Development,22429.64,0,Coursera - Chaitaly Basak,1
+LED-4DBE001C,2024-12-28,6005,Training & Development,18982.92,0,Coursera - Fariq Ramesh,0
+LED-ED081001,2024-05-29,6001,Travel Expenses,11419.37,0,Uber - Widisha Balakrishnan,1
+LED-C03F24E9,2024-10-20,6002,Software & Subscriptions,8969.72,0,AWS - Arjun Jain,1
+LED-9BEE0B66,2024-01-27,6006,Marketing Expenses,62634.23,0,Google Ads - Omisha Kadakia,1
+LED-682AE562,2024-09-08,6002,Software & Subscriptions,50000.0,0,Zoom - Dominic Hari,1
+LED-4582C702,2024-05-07,6005,Training & Development,26931.63,0,Coursera - Shivani Khalsa,1
+LED-EC817992,2024-07-13,6004,Meals & Entertainment,1466.5,0,Local Caterer - Chameli Swaminathan,1
+LED-316B6539,2024-10-18,6007,Utilities,2121.84,0,Reliance Jio - Maya Varghese,1
+LED-BAFAAC5D,2024-04-18,6004,Meals & Entertainment,1488.07,0,Local Caterer - Qabil Badami,1
+LED-D7DBA7C7,2024-10-09,6004,Meals & Entertainment,50000.0,0,Swiggy Business - Ayushman Nagi,1
+LED-D2A9EDD2,2024-01-17,6008,Professional Fees,139117.81,0,McKinsey - Saksham Manda,1
+LED-9A29CC21,2024-12-17,6008,Professional Fees,75383.34,0,Deloitte - Bhavna Trivedi,1
+LED-7D865354,2024-02-28,6004,Meals & Entertainment,1635.7,0,Zomato Corporate - Chaitaly Basak,0
+LED-3F3948A6,2024-02-06,6005,Training & Development,24739.66,0,Udemy Business - Shivani Khalsa,1
+LED-1468C15F,2024-03-04,6005,Training & Development,16234.91,0,IIM Executive - Falguni Golla,1
+LED-9DC642AB,2024-08-12,6005,Training & Development,33571.17,0,IIM Executive - Girindra Varty,1
+LED-4888A0E4,2024-01-14,6006,Marketing Expenses,49023.2,0,LinkedIn Ads - Jackson Ghosh,1
+LED-7203DC6B,2024-10-22,6001,Travel Expenses,12000.0,0,IRCTC - Bhavini Kibe,1
+LED-D8962589,2024-04-02,6008,Professional Fees,58174.7,0,McKinsey - Ekantika Lanka,1
+LED-84BF3214,2024-06-27,6002,Software & Subscriptions,11366.71,0,Zoom - Arjun Jain,1
+LED-07AF497B,2024-07-29,6003,Office Supplies,1738.33,0,Amazon Business - Jeremiah Chatterjee,1
+LED-8566861F,2024-02-15,6001,Travel Expenses,14112.69,0,IndiGo - Girindra Varty,1
+LED-5FE18E47,2024-12-02,6007,Utilities,8285.68,0,BESCOM - Dominic Hari,1
+LED-7A8BE25A,2024-09-22,6001,Travel Expenses,8434.07,0,Yatra - Tristan Das,1
+LED-04A4C62F,2024-05-16,6001,Travel Expenses,9961.33,0,Yatra - Omisha Kadakia,1
+LED-1DDBF955,2024-01-15,6008,Professional Fees,82391.63,0,Deloitte - Omisha Kadakia,1
+LED-EA3A6137,2024-10-09,6003,Office Supplies,105599.3,0,Amazon Business - Sachi Natarajan,1
+LED-34439EBB,2024-11-27,6008,Professional Fees,42784.08,0,Deloitte - Dominic Hari,1
+LED-BC6389AF,2024-09-04,6005,Training & Development,25514.22,0,IIM Executive - Priya Dixit,1
+LED-F83C9657,2024-04-07,6003,Office Supplies,2043.93,0,Amazon Business - Ekansh Chada,1
+LED-C96FFAB5,2024-07-31,6002,Software & Subscriptions,9136.62,0,Slack - Harshil Nadig,1
+LED-55C0B3E8,2024-06-01,6001,Travel Expenses,8690.07,0,IRCTC - Damini Jhaveri,1
+LED-55068A18,2024-10-02,6003,Office Supplies,4394.94,0,Amazon Business - Arjun Jain,1
+LED-7950058D,2024-06-13,6007,Utilities,3825.12,0,BWSSB - Jeremiah Wali,1
+LED-F2DC0696,2024-07-29,6007,Utilities,5000.0,0,Airtel Broadband - Sachi Natarajan,1
+LED-D4DE2C17,2024-12-05,6007,Utilities,6220.28,0,BWSSB - Ekantika Lanka,1
+LED-CFBAA94C,2024-03-05,6008,Professional Fees,50459.26,0,Deloitte - Shivani Khalsa,1
+LED-FA34E988,2024-02-21,6002,Software & Subscriptions,8545.9,0,Zoom - Ekani Gill,1
+LED-2B4865F0,2024-12-01,6003,Office Supplies,4176.43,0,Amazon Business - Upma Hayre,1
+LED-519A4ED8,2024-11-15,6005,Training & Development,12943.88,0,NASSCOM - Ekantika Lanka,1
+LED-DAF6C134,2024-06-11,6006,Marketing Expenses,42215.61,0,Print Agency - Wakeeta Sahni,1
+LED-C5D238F7,2024-02-05,6001,Travel Expenses,12935.58,0,Uber - Upma Ahluwalia,1
+LED-A3B1838C,2024-02-16,6004,Meals & Entertainment,1851.82,0,Local Caterer - Bhavna Trivedi,1
+LED-F6087349,2024-12-21,6008,Professional Fees,50313.18,0,KPMG - Qabil Badami,1
+LED-0CB0A243,2024-05-30,6006,Marketing Expenses,24154.52,0,Meta Ads - Widisha Balakrishnan,1
+LED-31493417,2024-07-29,6004,Meals & Entertainment,1734.87,0,Local Caterer - Nisha Merchant,1
+LED-CD789225,2024-11-08,6003,Office Supplies,3267.29,0,Staples India - Yatan Chacko,1
+LED-BC81606F,2024-04-28,6008,Professional Fees,86011.83,0,KPMG - Sachi Natarajan,1
+LED-F8B955CF,2024-08-26,6005,Training & Development,27598.36,0,Coursera - Ekansh Chada,1
+LED-30EFE615,2024-08-14,6003,Office Supplies,2387.98,0,Staples India - Upma Ahluwalia,1
+LED-844AFDCB,2024-08-21,6007,Utilities,5348.38,0,Reliance Jio - Maya Varghese,1
+LED-16216050,2024-05-01,6008,Professional Fees,87033.74,0,Deloitte - Rushil Bera,1
+LED-93D678E0,2024-01-12,6005,Training & Development,19642.36,0,NASSCOM - Bhavini Kibe,1
+LED-6B1F1952,2024-10-16,6005,Training & Development,38993.31,0,Coursera - Krish Bedi,1
+LED-B54D4FCA,2024-04-27,6008,Professional Fees,91371.99,0,McKinsey - Sara Naik,1
+LED-641DC85D,2024-05-08,6004,Meals & Entertainment,963.91,0,Local Caterer - Daksh Mistry,0
+LED-6CCB84DC,2024-06-07,6002,Software & Subscriptions,9575.73,0,AWS - Harshil Nadig,1
+LED-91F95959,2024-02-16,6006,Marketing Expenses,28303.82,0,Google Ads - Garima Bansal,1
+LED-1395A1E4,2024-03-08,6003,Office Supplies,3708.38,0,Staples India - Charita Bhakta,1
+LED-7D02A14F,2024-05-11,6005,Training & Development,33689.47,0,Udemy Business - Nidra Saha,1
+LED-70488ED4,2024-08-27,6006,Marketing Expenses,30151.81,0,Meta Ads - Priya Dixit,1
+LED-6B38A00A,2024-02-16,6007,Utilities,6445.06,0,Reliance Jio - Daksh Mistry,1
+LED-FA4686C3,2024-07-07,6002,Software & Subscriptions,8990.67,0,Zoom - Sathvik Lal,1
+LED-0EA11E66,2024-02-25,6007,Utilities,6233.09,0,Reliance Jio - Sathvik Lal,1
+LED-3D55ABC6,2024-11-27,6006,Marketing Expenses,500000.0,0,Google Ads - Niharika Pandya,1
+LED-3AA41F9A,2024-03-12,6007,Utilities,5000.0,0,BESCOM - Maya Varghese,1
+LED-92E6BE47,2024-02-19,6008,Professional Fees,61910.33,0,Deloitte - Maya Varghese,1
+LED-A5CDB2F7,2024-07-08,6007,Utilities,3665.73,0,BWSSB - Harshil Nadig,1
+LED-53EF9068,2024-07-31,6007,Utilities,3776.28,0,Airtel Broadband - Upma Ahluwalia,1
+LED-05A6DE25,2024-01-17,6007,Utilities,4884.35,0,Reliance Jio - Udarsh Lala,1
+LED-0D5EC1EE,2024-07-04,6008,Professional Fees,88187.65,0,KPMG - Omisha Kadakia,1
+LED-5FCE9C66,2024-07-22,6006,Marketing Expenses,43320.29,0,Meta Ads - Anamika Aurora,1
+LED-5BBD0808,2024-11-24,6002,Software & Subscriptions,9985.24,0,Google Workspace - Ekansh Chada,1
+LED-4576797F,2024-03-05,6006,Marketing Expenses,40156.02,0,Google Ads - Sara Naik,1
+LED-6557566F,2024-04-20,6004,Meals & Entertainment,2154.09,0,Local Caterer - Warjas Borah,1
+LED-C8B04028,2024-01-02,6003,Office Supplies,2761.81,0,Flipkart B2B - Ekani Gill,1
+LED-E9019A8A,2024-02-26,6005,Training & Development,45401.27,0,Udemy Business - Logan Acharya,1
+LED-A55325C5,2024-05-01,6001,Travel Expenses,14252.4,0,IRCTC - Logan Acharya,1
+LED-6D561AE4,2024-03-05,6005,Training & Development,18571.32,0,Coursera - Fariq Ramesh,1
+LED-26DB5B07,2024-08-17,6002,Software & Subscriptions,5429.86,0,Zoom - Dominic Hari,1
+LED-2CBF9CCA,2024-09-14,6002,Software & Subscriptions,9157.93,0,Zoom - Chaitaly Basak,1
+LED-48394072,2024-11-25,6005,Training & Development,23324.03,0,IIM Executive - Widisha Balakrishnan,1
+LED-5D8873E0,2024-12-17,6007,Utilities,6071.0,0,BWSSB - Sai Sankar,1
+LED-1CAD2494,2024-06-13,6002,Software & Subscriptions,9135.77,0,AWS - Omisha Kadakia,1
+LED-B6CBA48A,2024-07-14,6005,Training & Development,24453.78,0,NASSCOM - Logan Acharya,1
+LED-9FD0F5F2,2024-02-20,6008,Professional Fees,59676.95,0,Local Consultant - Priya Dixit,1
+LED-F14E5238,2024-08-19,6004,Meals & Entertainment,818.32,0,Zomato Corporate - Jeremiah Wali,1
+LED-33CDC4ED,2024-07-31,6008,Professional Fees,69283.64,0,Local Consultant - Dayamai Vala,0
+LED-608E658B,2024-07-10,6006,Marketing Expenses,50276.79,0,LinkedIn Ads - Pushti Varkey,1
+LED-57A09A97,2024-02-13,6002,Software & Subscriptions,8513.82,0,AWS - Ekantika Lanka,1
+LED-86D7C730,2024-01-31,6003,Office Supplies,1878.84,0,Flipkart B2B - Anamika Aurora,1
+LED-63CC5506,2024-07-29,6006,Marketing Expenses,42078.17,0,Meta Ads - Triya Nori,1
+LED-12C8EA5B,2024-11-03,6001,Travel Expenses,13387.14,0,IRCTC - Pushti Varkey,1
+LED-92A57FB7,2024-12-02,6004,Meals & Entertainment,1102.26,0,Swiggy Business - Bhavini Kibe,1
+LED-216A8B80,2024-05-22,6006,Marketing Expenses,41844.7,0,Meta Ads - Yashoda Walia,1
+LED-47DAB8D6,2024-12-02,6001,Travel Expenses,12209.55,0,Uber - Triya Nori,1
+LED-AC10D992,2024-12-25,6003,Office Supplies,1971.33,0,Amazon Business - Niharika Pandya,1
+LED-62F9183D,2024-03-14,6001,Travel Expenses,13288.03,0,Yatra - Yashoda Walia,1
+LED-7B6337FC,2024-11-20,6003,Office Supplies,3504.71,0,Flipkart B2B - Warjas Borah,1
+LED-A091FCC7,2024-08-02,6004,Meals & Entertainment,1987.37,0,Zomato Corporate - Nidra Saha,1
+LED-60A4BA27,2024-10-17,6005,Training & Development,32903.52,0,NASSCOM - Anamika Aurora,1
+LED-79A8F786,2024-01-26,6003,Office Supplies,1760.1,0,Flipkart B2B - Shivani Khalsa,1
+LED-D9A61105,2024-11-06,6007,Utilities,3593.26,0,BWSSB - Omisha Kadakia,1
+LED-64539EB1,2024-08-08,6002,Software & Subscriptions,9236.08,0,Slack - Vedika Tak,1
+LED-2C22139C,2024-01-24,6008,Professional Fees,92330.86,0,McKinsey - Chaitaly Basak,1
+LED-001C6013,2024-06-03,6001,Travel Expenses,13854.17,0,Yatra - Panini Grewal,1
+LED-5ECA6D8D,2024-03-02,6005,Training & Development,655130.3,0,NASSCOM - Nisha Nigam,1
+LED-132C8046,2024-09-13,6007,Utilities,5856.34,0,Airtel Broadband - Logan Acharya,1
+LED-07FFA3B2,2024-01-22,6002,Software & Subscriptions,10725.36,0,Zoom - Chasmum Kala,1
+LED-E8620745,2024-10-20,6006,Marketing Expenses,51448.02,0,Print Agency - Upasna Kara,1
+LED-CB839F3B,2024-07-26,6005,Training & Development,9935.76,0,Coursera - Charita Bhakta,1
+LED-73A3BD7B,2024-08-11,6006,Marketing Expenses,36216.77,0,Meta Ads - Ekansh Chada,1
+LED-E7D2454E,2024-07-21,6007,Utilities,6138.45,0,BESCOM - Jackson Ghosh,1
+LED-6E3E3298,2024-03-27,6004,Meals & Entertainment,50000.0,0,Zomato Corporate - Dayamai Vala,1
+LED-83B1F08E,2024-06-28,6004,Meals & Entertainment,1393.43,0,Zomato Corporate - Ekansh Venkatesh,1
+LED-85EE38A4,2024-03-15,6004,Meals & Entertainment,1281.59,0,Swiggy Business - Nisha Merchant,1
+LED-60749EEE,2024-02-08,6003,Office Supplies,3073.69,0,Flipkart B2B - Chameli Swaminathan,1
+LED-F1FC5EB3,2024-12-14,6008,Professional Fees,135551.81,0,Local Consultant - Edhitha Murty,1
+LED-11BC36DC,2024-03-18,6006,Marketing Expenses,17592.82,0,LinkedIn Ads - Tarak Trivedi,1
+LED-6488D894,2024-10-29,6005,Training & Development,30146.95,0,NASSCOM - Omisha Kadakia,1
+LED-D25D5967,2024-08-19,6005,Training & Development,25000.0,0,IIM Executive - Upasna Kara,1
+LED-F17CDF91,2024-11-10,6002,Software & Subscriptions,6867.36,0,AWS - Bhavna Trivedi,1
+LED-4116745B,2024-10-19,6001,Travel Expenses,15920.22,0,IndiGo - Wriddhish Sabharwal,1
+LED-19D9875A,2024-02-01,6008,Professional Fees,81542.72,0,KPMG - Chameli Swaminathan,1
+LED-107D7C66,2024-05-06,6003,Office Supplies,2030.03,0,Staples India - Wakeeta Sahni,1
+LED-01070C03,2024-07-09,6003,Office Supplies,2356.23,0,Amazon Business - Nidra Saha,1
+LED-57AF002C,2024-11-19,6006,Marketing Expenses,48155.17,0,Meta Ads - Tristan Das,1
+LED-94A760E5,2024-12-13,6002,Software & Subscriptions,6247.12,0,GitHub - Ekani Gill,1
+LED-F40223A6,2024-02-11,6003,Office Supplies,3194.81,0,Amazon Business - Chameli Swaminathan,1
+LED-283CF16C,2024-03-07,6005,Training & Development,25341.79,0,IIM Executive - Yashoda Walia,1
+LED-6F1F3717,2024-03-06,6007,Utilities,4022.6,0,Reliance Jio - Guneet Krishnamurthy,1
+LED-2E81E091,2024-09-17,6002,Software & Subscriptions,13145.47,0,Zoom - Nidra Saha,1
+LED-F25B2EE4,2024-06-23,6003,Office Supplies,3570.53,0,Staples India - Guneet Krishnamurthy,1
+LED-8B184841,2024-03-20,6004,Meals & Entertainment,50000.0,0,Swiggy Business - Bhavya Naik,1
+LED-E07BFAE0,2024-11-12,6001,Travel Expenses,12671.24,0,IRCTC - Upma Ahluwalia,1
+LED-9510D2E8,2024-12-20,6003,Office Supplies,2404.39,0,Staples India - Shivani Khalsa,1
+LED-4A7AD752,2024-07-05,6001,Travel Expenses,15068.76,0,IndiGo - Omisha Kadakia,1
+LED-5BB05B7E,2024-04-29,6005,Training & Development,19056.09,0,IIM Executive - Omisha Kadakia,1
+LED-7221E7C5,2024-12-13,6004,Meals & Entertainment,1448.37,0,Zomato Corporate - Ekantika Lanka,1
+LED-97CAA563,2024-09-14,6005,Training & Development,28787.4,0,IIM Executive - Wriddhish Sabharwal,1
+LED-5792A01F,2024-01-27,6003,Office Supplies,3779.18,0,Amazon Business - Vinaya Prashad,1
+LED-FAAB3CC2,2024-03-04,6002,Software & Subscriptions,5119.29,0,GitHub - Jeremiah Wali,1
+LED-0244D309,2024-08-11,6008,Professional Fees,71971.97,0,KPMG - Damini Jhaveri,1
+LED-7E4D1F79,2024-07-31,6006,Marketing Expenses,34300.66,0,Meta Ads - Saksham Manda,1
+LED-A7590365,2024-02-11,6004,Meals & Entertainment,1206.0,0,Zomato Corporate - Anamika Aurora,1
+LED-8B6AD291,2024-03-15,6002,Software & Subscriptions,12237.09,0,Slack - Qushi Manne,0
+LED-00B550EC,2024-08-28,6003,Office Supplies,3364.48,0,Flipkart B2B - Ekantika Lanka,1
+LED-0B382A73,2024-04-20,6001,Travel Expenses,7460.82,0,IRCTC - Wakeeta Sahni,1
+LED-F9ED586B,2024-05-27,6007,Utilities,6376.79,0,BESCOM - Chameli Swaminathan,1
+LED-DBC0EF33,2024-11-23,6004,Meals & Entertainment,2454.97,0,Zomato Corporate - Sara Naik,1
+LED-5779B99F,2024-11-01,6002,Software & Subscriptions,10477.92,0,Zoom - Warjas Borah,1
+LED-BD555871,2024-03-14,6004,Meals & Entertainment,816.28,0,Local Caterer - Ekansh Venkatesh,1
+LED-168DDB25,2024-10-19,6006,Marketing Expenses,34189.19,0,Google Ads - Udarsh Lala,1
+LED-F911DD21,2024-09-26,6006,Marketing Expenses,55202.93,0,Meta Ads - Wakeeta Sahni,1
+LED-88FB60FD,2024-08-28,6001,Travel Expenses,12000.0,0,IndiGo - Jeremiah Wali,1
+LED-EFAFCC2F,2024-07-01,6005,Training & Development,28328.65,0,Coursera - Anamika Aurora,1
+LED-C3DB53A5,2024-06-19,6002,Software & Subscriptions,9859.12,0,GitHub - Sachi Natarajan,1
+LED-CD77524C,2024-12-16,6006,Marketing Expenses,28876.83,0,Google Ads - Upma Ahluwalia,0
+LED-DE7D4C4F,2024-02-02,6003,Office Supplies,2946.43,0,Staples India - Sai Sankar,1
+LED-B7EA4B92,2024-01-23,6005,Training & Development,690.49,0,Udemy Business - Neel Kata,1
+LED-61BEDD52,2024-10-05,6005,Training & Development,17317.09,0,IIM Executive - Qushi Manne,1
+LED-2F7820BD,2024-01-25,6005,Training & Development,23105.74,0,NASSCOM - Bhavya Naik,1
+LED-3032CB44,2024-08-11,6002,Software & Subscriptions,5005.32,0,Slack - Damini Jhaveri,1
+LED-9FDD0EC8,2024-04-05,6007,Utilities,7448.62,0,Reliance Jio - Omisha Kadakia,1
+LED-54D6D755,2024-08-05,6005,Training & Development,100000.0,0,Coursera - Anamika Aurora,1
+LED-A2F0A43E,2024-02-10,6006,Marketing Expenses,34719.47,0,Meta Ads - Priya Dixit,1
+LED-57184EEC,2024-03-26,6008,Professional Fees,83137.77,0,Local Consultant - Guneet Krishnamurthy,1
+LED-91C52EF0,2024-11-10,6001,Travel Expenses,17188.58,0,IRCTC - Saksham Manda,1
+LED-E6E2692B,2024-07-05,6002,Software & Subscriptions,4553.93,0,Zoom - Panini Grewal,1
+LED-7AD32F75,2024-11-07,6001,Travel Expenses,16187.39,0,Yatra - Ayushman Nagi,1
+LED-BAF7385C,2024-04-30,6003,Office Supplies,3009.21,0,Staples India - Neel Kata,1
+LED-6A33FA9A,2024-11-05,6007,Utilities,3527.74,0,BESCOM - Sai Virk,1
+LED-BAC83070,2024-02-09,6006,Marketing Expenses,45545.24,0,Print Agency - Anamika Aurora,1
+LED-16344638,2024-11-28,6007,Utilities,5298.59,0,Reliance Jio - Sai Virk,1
+LED-7FB8BFCB,2024-09-22,6003,Office Supplies,2459.8,0,Amazon Business - Niharika Pandya,1
+LED-D6082CAA,2024-12-26,6005,Training & Development,25523.52,0,NASSCOM - Logan Singhal,1
+LED-C12AACE9,2024-03-03,6008,Professional Fees,70752.47,0,KPMG - Bhavna Trivedi,1
+LED-DB131D10,2024-08-15,6003,Office Supplies,3102.17,0,Flipkart B2B - Saksham Manda,1
+LED-DCDBBE16,2024-10-08,6006,Marketing Expenses,47945.57,0,Meta Ads - Qushi Manne,1
+LED-726BC01A,2024-09-17,6003,Office Supplies,4427.42,0,Amazon Business - Ayushman Nagi,1
+LED-71C9EDF5,2024-01-14,6004,Meals & Entertainment,942.98,0,Zomato Corporate - Harshil Nadig,1
+LED-E4565F9D,2024-11-09,6008,Professional Fees,131192.8,0,KPMG - Anamika Aurora,1
+LED-13148E95,2024-09-26,6007,Utilities,2071.87,0,BWSSB - Guneet Krishnamurthy,1
+LED-3A5BCD2F,2024-06-11,6002,Software & Subscriptions,7635.72,0,Google Workspace - Bhavini Kibe,1
+LED-5EEC9C88,2024-10-09,6006,Marketing Expenses,47059.81,0,Google Ads - Wriddhish Sabharwal,1
+LED-668A259F,2024-03-04,6007,Utilities,5421.49,0,BESCOM - Logan Acharya,1
+LED-5E69E030,2024-12-29,6003,Office Supplies,2439.57,0,Amazon Business - Yatan Chacko,1
+LED-C1D7B00D,2024-04-10,6002,Software & Subscriptions,7500.51,0,Slack - Bhavna Trivedi,1
+LED-8B7DC9CE,2024-06-04,6003,Office Supplies,2556.3,0,Flipkart B2B - Veda Chawla,1
+LED-EFE05DC8,2024-10-24,6003,Office Supplies,2469.57,0,Flipkart B2B - Rudra Rai,0
+LED-9508B9A6,2024-01-15,6006,Marketing Expenses,50195.23,0,Meta Ads - Tarak Trivedi,1
+LED-11522BDC,2024-10-19,6005,Training & Development,27677.62,0,Udemy Business - Bhavini Kibe,1
+LED-C3DB9E06,2024-11-24,6008,Professional Fees,63370.17,0,McKinsey - Niharika Pandya,1
+LED-EB28EBBE,2024-08-20,6007,Utilities,50000.0,0,Reliance Jio - Mitesh Saraf,1
+LED-F1CD95B5,2024-08-25,6007,Utilities,5460.95,0,BWSSB - Omisha Kadakia,1
+LED-B47AF222,2024-06-25,6006,Marketing Expenses,49754.35,0,LinkedIn Ads - Nisha Merchant,1
+LED-30A0C04B,2024-05-03,6002,Software & Subscriptions,9511.11,0,Slack - Anamika Aurora,1
+LED-6D937662,2024-02-19,6004,Meals & Entertainment,1126.95,0,Swiggy Business - Saksham Manda,1
+LED-CF51E81C,2024-03-22,6007,Utilities,4159.73,0,Airtel Broadband - Udarsh Lala,1
+LED-77FD5C5C,2024-09-12,6004,Meals & Entertainment,1836.28,0,Swiggy Business - Qushi Manne,1
+LED-05C3E121,2024-01-12,6005,Training & Development,29577.78,0,IIM Executive - Edhitha Murty,1
+LED-CB6755DB,2024-04-20,6008,Professional Fees,79498.36,0,KPMG - Rudra Rai,1
+LED-DFD3724B,2024-11-01,6005,Training & Development,25879.96,0,IIM Executive - Sara Naik,1
+LED-10E8DFF4,2024-02-25,6005,Training & Development,34582.49,0,Coursera - Ekantika Lanka,1
+LED-BA4DB59E,2024-01-24,6007,Utilities,4112.64,0,Reliance Jio - Sai Virk,1
+LED-8F52AEAB,2024-10-10,6004,Meals & Entertainment,1746.19,0,Zomato Corporate - Triya Nori,1
+LED-9C922B88,2024-11-15,6008,Professional Fees,75147.38,0,McKinsey - Rudra Rai,1
+LED-07615741,2024-07-10,6002,Software & Subscriptions,7477.57,0,Zoom - Logan Acharya,1
+LED-F23CBB27,2024-04-11,6006,Marketing Expenses,53185.32,0,Google Ads - Triya Nori,1
+LED-AFB243DC,2024-01-20,6001,Travel Expenses,14971.5,0,MakeMyTrip - Rudra Rai,1
+LED-E15A31FF,2024-11-06,6008,Professional Fees,99524.23,0,KPMG - Ekantika Lanka,1
+LED-77CCDE76,2024-07-20,6006,Marketing Expenses,55665.75,0,Google Ads - Isha Suresh,1
+LED-3A4BB792,2024-12-28,6006,Marketing Expenses,40252.05,0,Print Agency - Maya Varghese,1
+LED-60CA54DA,2024-12-10,6006,Marketing Expenses,48183.44,0,LinkedIn Ads - Ira Upadhyay,1
+LED-42B8CC57,2024-11-01,6005,Training & Development,22673.0,0,Coursera - Garima Bansal,1
+LED-58BDCF1A,2024-01-27,6004,Meals & Entertainment,1645.87,0,Local Caterer - Garima Bansal,1
+LED-3EAC4958,2024-12-14,6007,Utilities,4804.79,0,Airtel Broadband - Nidra Saha,1
+LED-9A32B276,2024-08-13,6004,Meals & Entertainment,1543.65,0,Swiggy Business - Dominic Hari,1
+LED-6F6DEACA,2024-09-13,6004,Meals & Entertainment,1767.82,0,Zomato Corporate - Tristan Das,1
+LED-275DF09D,2024-04-16,6003,Office Supplies,2263.6,0,Flipkart B2B - Panini Grewal,1
+LED-9600FC22,2024-03-29,6007,Utilities,8138.58,0,Reliance Jio - Sai Sankar,0
+LED-B5A11043,2024-11-08,6006,Marketing Expenses,27927.79,0,LinkedIn Ads - Dayamai Vala,1
+LED-1B976D08,2024-06-01,6005,Training & Development,15893.59,0,Udemy Business - Veda Chawla,0
+LED-4196F88E,2024-09-02,6008,Professional Fees,107794.66,0,McKinsey - Jagrati Kibe,1
+LED-F0A57DEA,2024-10-20,6005,Training & Development,30937.47,0,Coursera - Veda Chawla,1
+LED-C7BDB5ED,2024-05-28,6006,Marketing Expenses,40000.0,0,Google Ads - Krish Bedi,1
+LED-7366E2D8,2024-12-01,6006,Marketing Expenses,47540.15,0,Print Agency - Wakeeta Sahni,1
+LED-79E98D18,2024-05-18,6004,Meals & Entertainment,1494.49,0,Local Caterer - Vedika Tak,1
+LED-87639552,2024-11-11,6003,Office Supplies,2192.47,0,Staples India - Damini Jhaveri,1
+LED-E838DC29,2024-04-25,6001,Travel Expenses,12272.9,0,Uber - Mitesh Saraf,1
+LED-CA9FE51C,2024-08-29,6007,Utilities,3984.26,0,Reliance Jio - Qabil Badami,1
+LED-87FF66E0,2024-11-30,6003,Office Supplies,3877.61,0,Amazon Business - Vansha Koshy,1
+LED-6AA72A39,2024-06-13,6004,Meals & Entertainment,1433.82,0,Zomato Corporate - Sai Sankar,1
+LED-34024193,2024-01-20,6004,Meals & Entertainment,1128.53,0,Local Caterer - Chatresh Kothari,1
+LED-94A5E6C4,2024-07-22,6003,Office Supplies,2710.75,0,Staples India - Charita Bhakta,1
+LED-BD7DD44F,2024-06-01,6001,Travel Expenses,13486.55,0,MakeMyTrip - Priya Dixit,1
+LED-2D874899,2024-11-24,6005,Training & Development,20772.07,0,IIM Executive - Ekani Gill,1
+LED-E8D0C404,2024-04-08,6008,Professional Fees,60266.71,0,McKinsey - Harshil Nadig,1
+LED-6379C010,2024-04-05,6008,Professional Fees,100283.41,0,McKinsey - Ayushman Nagi,1
+LED-600FD04C,2024-11-08,6004,Meals & Entertainment,1610.23,0,Swiggy Business - Udarsh Srinivasan,1
+LED-E9B865B6,2024-07-24,6006,Marketing Expenses,33916.68,0,Meta Ads - Pushti Varkey,1
+LED-629F3B06,2024-05-07,6008,Professional Fees,103768.08,0,McKinsey - Harshil Nadig,1
+LED-30D1E2BA,2024-10-25,6006,Marketing Expenses,42784.6,0,LinkedIn Ads - Damini Jhaveri,1
+LED-813633FC,2024-02-01,6006,Marketing Expenses,22622.99,0,Google Ads - Sathvik Lal,1
+LED-DBD942A3,2024-12-17,6003,Office Supplies,1733.28,0,Amazon Business - Guneet Krishnamurthy,1
+LED-7EC5C887,2024-07-07,6002,Software & Subscriptions,6275.73,0,Slack - Guneet Krishnamurthy,1
+LED-933E137D,2024-08-20,6008,Professional Fees,74877.27,0,KPMG - Harshil Nadig,1
+LED-530B8B7F,2024-10-02,6007,Utilities,5466.36,0,BWSSB - Anamika Aurora,1
+LED-35835968,2024-08-16,6002,Software & Subscriptions,11540.85,0,GitHub - Mitesh Saraf,1
+LED-76B6094A,2024-10-07,6002,Software & Subscriptions,10058.38,0,AWS - Upasna Kara,1
+LED-03FBD2B4,2024-06-16,6003,Office Supplies,2856.06,0,Staples India - Bhavini Kibe,1
+LED-E35545A7,2024-10-25,6004,Meals & Entertainment,1491.44,0,Local Caterer - Dominic Hari,1
+LED-D056E4AB,2024-03-08,6001,Travel Expenses,8390.89,0,IndiGo - Saksham Manda,1
+LED-102974EC,2024-08-24,6001,Travel Expenses,11933.35,0,Uber - Udarsh Srinivasan,1
+LED-7B3184C0,2024-01-02,6007,Utilities,4567.01,0,Reliance Jio - Ira Upadhyay,1
+LED-108CC635,2024-06-25,6001,Travel Expenses,13161.79,0,IndiGo - Upasna Kara,1
+LED-45147842,2024-01-17,6002,Software & Subscriptions,6014.65,0,Zoom - Panini Grewal,1
+LED-852BD3C3,2024-07-14,6007,Utilities,5779.02,0,Reliance Jio - Harshil Nadig,1
+LED-545ADB2D,2024-03-09,6002,Software & Subscriptions,11678.57,0,GitHub - Yutika Kalita,1
+LED-5CE20706,2024-07-20,6003,Office Supplies,2902.12,0,Flipkart B2B - Logan Singhal,1
+LED-ED5837E5,2024-06-01,6001,Travel Expenses,13446.16,0,MakeMyTrip - Daksh Mistry,1
+LED-3072BA3B,2024-04-27,6007,Utilities,6035.22,0,BWSSB - Upma Ahluwalia,1
+LED-2D9B6D23,2024-02-27,6005,Training & Development,25000.0,0,Udemy Business - Shivani Khalsa,1
+LED-D836BB7D,2024-04-15,6001,Travel Expenses,50000.0,0,Yatra - Charita Bhakta,1
+LED-2869CCAB,2024-01-23,6001,Travel Expenses,12045.33,0,Yatra - Falguni Golla,1
+LED-2FA34586,2024-03-12,6004,Meals & Entertainment,1543.95,0,Swiggy Business - Upma Ahluwalia,1
+LED-5F7ACC13,2024-05-01,6006,Marketing Expenses,30723.88,0,LinkedIn Ads - Oviya Mistry,1
+LED-AEA18E4E,2024-06-02,6004,Meals & Entertainment,1511.03,0,Zomato Corporate - Farhan Bala,1
+LED-EBB9E709,2024-12-13,6003,Office Supplies,3448.2,0,Flipkart B2B - Chaitaly Basak,1
+LED-6278984D,2024-09-25,6006,Marketing Expenses,57413.72,0,Print Agency - Sara Naik,1
+LED-A372F2AC,2024-07-11,6003,Office Supplies,3863.34,0,Amazon Business - Tristan Das,1
+LED-05A10453,2024-06-02,6004,Meals & Entertainment,2468.93,0,Swiggy Business - Ekantika Lanka,1
+LED-E92DAAB2,2024-07-30,6001,Travel Expenses,9237.55,0,Uber - Wriddhish Sabharwal,1
+LED-66500296,2024-05-04,6003,Office Supplies,3785.09,0,Amazon Business - Nidra Saha,0
+LED-FC58ACBF,2024-02-17,6008,Professional Fees,84400.21,0,McKinsey - Wakeeta Sahni,1
+LED-2E24738C,2024-12-10,6005,Training & Development,41423.52,0,IIM Executive - Sara Naik,1
+LED-E61C3562,2024-12-09,6004,Meals & Entertainment,1136.27,0,Local Caterer - Upasna Kara,1
+LED-71BF65C8,2024-01-08,6006,Marketing Expenses,29923.34,0,LinkedIn Ads - Jagrati Kibe,1
+LED-CE13BEE0,2024-12-22,6008,Professional Fees,65614.58,0,KPMG - Logan Singhal,1
+LED-0D72C3EE,2024-06-13,6004,Meals & Entertainment,544.25,0,Local Caterer - Krish Bedi,1
+LED-6DCCB16C,2024-05-13,6006,Marketing Expenses,33690.94,0,LinkedIn Ads - Wriddhish Sabharwal,1
+LED-2E821D73,2024-06-12,6002,Software & Subscriptions,6178.08,0,Zoom - Wriddhish Sabharwal,1
+LED-94ECE581,2024-10-15,6007,Utilities,5225.59,0,BESCOM - Qushi Manne,1
+LED-4B07ABF5,2024-10-10,6001,Travel Expenses,13230.32,0,IRCTC - Nisha Merchant,1
+LED-451792EE,2024-04-10,6005,Training & Development,39071.28,0,Udemy Business - Charita Bhakta,1
+LED-382302D0,2024-10-08,6004,Meals & Entertainment,1927.69,0,Zomato Corporate - Udarsh Srinivasan,1
+LED-3E0619EF,2024-11-24,6005,Training & Development,20673.22,0,IIM Executive - Dayamai Vala,1
+LED-682BDADA,2024-03-12,6006,Marketing Expenses,29219.02,0,Google Ads - Yatan Chacko,1
+LED-5561C5BB,2024-01-18,6001,Travel Expenses,13770.91,0,Uber - Nathaniel Ramaswamy,1
+LED-F88C86EF,2024-03-11,6001,Travel Expenses,7247.16,0,IndiGo - Sara Naik,1
+LED-28F4E83A,2024-04-21,6003,Office Supplies,4648.31,0,Staples India - Warjas Borah,1
+LED-D81773AF,2024-01-09,6008,Professional Fees,581866.34,0,Local Consultant - Panini Grewal,1
+LED-B9E61058,2024-01-09,6005,Training & Development,21481.18,0,NASSCOM - Ira Upadhyay,1
+LED-4319D354,2024-02-19,6003,Office Supplies,1458.18,0,Staples India - Jackson Ghosh,1
+LED-CD829F52,2024-05-16,6005,Training & Development,35154.04,0,NASSCOM - Bhavya Naik,1
+LED-BE02B93C,2024-10-16,6007,Utilities,4828.19,0,BWSSB - Anamika Aurora,1
+LED-C899C4DC,2024-11-30,6005,Training & Development,34283.62,0,Coursera - Daksh Mistry,1
+LED-1CBF5657,2024-07-13,6002,Software & Subscriptions,4173.37,0,Zoom - Neel Kata,1
+LED-6151BDEB,2024-02-12,6001,Travel Expenses,9842.25,0,Yatra - Panini Grewal,1
+LED-BBFA76F9,2024-01-22,6002,Software & Subscriptions,8012.58,0,GitHub - Ekani Gill,1
+LED-74258D3C,2024-01-24,6008,Professional Fees,81127.53,0,McKinsey - Udarsh Srinivasan,1
+LED-877F62CE,2024-06-10,6001,Travel Expenses,27161.06,0,Yatra - Veda Chawla,1
+LED-63AAC9D6,2024-03-24,6002,Software & Subscriptions,9494.84,0,Slack - Krish Bedi,1
+LED-FF4D24DC,2024-03-12,6006,Marketing Expenses,27188.55,0,Print Agency - Rushil Bera,1
+LED-0482CA32,2024-02-20,6006,Marketing Expenses,38291.45,0,Meta Ads - Wakeeta Sahni,1
+LED-28D800E8,2024-01-16,6007,Utilities,5180.44,0,Reliance Jio - Dayamai Vala,1
+LED-DF38A2A5,2024-10-10,6004,Meals & Entertainment,1731.5,0,Zomato Corporate - Arjun Jain,1
+LED-F04167A3,2024-11-12,6007,Utilities,6067.42,0,BESCOM - Nathaniel Ramaswamy,1
+LED-FAF66BCB,2024-03-19,6002,Software & Subscriptions,5300.86,0,Slack - Upasna Kara,1
+LED-2093611B,2024-07-03,6007,Utilities,2698.83,0,Reliance Jio - Shivani Khalsa,1
+LED-EEEFA5D9,2024-05-18,6008,Professional Fees,110664.24,0,McKinsey - Guneet Krishnamurthy,1
+LED-92293F2F,2024-10-12,6007,Utilities,5498.47,0,BWSSB - Nathaniel Ramaswamy,1
+LED-DDB8F122,2024-06-30,6001,Travel Expenses,9305.45,0,MakeMyTrip - Jeremiah Chatterjee,1
+LED-AFFED575,2024-01-07,6006,Marketing Expenses,58613.82,0,Print Agency - Falguni Golla,1
+LED-E3DD404E,2024-09-23,6004,Meals & Entertainment,1552.05,0,Local Caterer - Wakeeta Sahni,1
+LED-646DD808,2024-06-03,6003,Office Supplies,4061.37,0,Amazon Business - Yatan Chacko,0
+LED-2B2C51D4,2024-05-21,6003,Office Supplies,3060.77,0,Amazon Business - Warjas Borah,0
+LED-FD2765EC,2024-05-06,6006,Marketing Expenses,64728.98,0,LinkedIn Ads - Upasna Kara,1
+LED-1E953DE7,2024-02-24,6004,Meals & Entertainment,2289.9,0,Zomato Corporate - Falguni Golla,1
+LED-EDD3AE9E,2024-06-17,6006,Marketing Expenses,37012.43,0,Print Agency - Krish Bedi,1
+LED-EB0166FC,2024-06-13,6003,Office Supplies,3874.41,0,Amazon Business - Falguni Golla,1
+LED-B540F9E9,2024-03-31,6008,Professional Fees,95489.02,0,McKinsey - Vinaya Prashad,1
+LED-5A660997,2024-06-15,6008,Professional Fees,112847.16,0,KPMG - Priya Dixit,1
+LED-2B3A0AEF,2024-04-12,6002,Software & Subscriptions,5684.18,0,GitHub - Sai Virk,1
+LED-1313D667,2024-12-28,6001,Travel Expenses,14469.79,0,IndiGo - Nathaniel Ramaswamy,1
+LED-C193EE5B,2024-03-12,6007,Utilities,6587.64,0,BWSSB - Warjas Borah,1
+LED-64D808CE,2024-08-04,6003,Office Supplies,1417.13,0,Flipkart B2B - Nisha Nigam,1
+LED-2AED3104,2024-09-30,6008,Professional Fees,51601.8,0,Local Consultant - Saksham Manda,1
+LED-D63E26EB,2024-12-25,6001,Travel Expenses,4658.76,0,IRCTC - Charita Bhakta,0
+LED-80CA1644,2024-05-07,6002,Software & Subscriptions,7353.42,0,AWS - Falguni Golla,1
+LED-B00930C0,2024-11-26,6001,Travel Expenses,14583.15,0,Uber - Yatan Chacko,1
+LED-DD2BB281,2024-01-06,6007,Utilities,7253.54,0,BESCOM - Ekani Gill,1
+LED-B4C70344,2024-07-10,6004,Meals & Entertainment,1533.34,0,Zomato Corporate - Ekansh Venkatesh,1
+LED-30B9F0D1,2024-01-13,6003,Office Supplies,4465.75,0,Amazon Business - Chaitaly Basak,1
+LED-CCB61FC2,2024-03-13,6002,Software & Subscriptions,4687.76,0,AWS - Charita Bhakta,1
+LED-E84CE78C,2024-09-04,6004,Meals & Entertainment,733.48,0,Local Caterer - Ekansh Chada,1
+LED-9E75A063,2024-02-04,6008,Professional Fees,78666.86,0,McKinsey - Omisha Kadakia,1
+LED-16095ECD,2024-11-27,6001,Travel Expenses,13382.64,0,IRCTC - Dominic Hari,1
+LED-DC3AE7BC,2024-03-22,6003,Office Supplies,2970.57,0,Flipkart B2B - Mitesh Saraf,0
+LED-2170A307,2024-11-18,6004,Meals & Entertainment,569.65,0,Zomato Corporate - Wriddhish Sabharwal,1
+LED-8420581F,2024-11-10,6007,Utilities,4866.32,0,BESCOM - Jackson Ghosh,1
+LED-C96C8263,2024-01-03,6007,Utilities,3043.3,0,BWSSB - Chaitaly Basak,1
+LED-947B67E2,2024-02-22,6002,Software & Subscriptions,9607.21,0,GitHub - Veda Chawla,1
+LED-805F9BEA,2024-04-10,6006,Marketing Expenses,44399.18,0,LinkedIn Ads - Nathaniel Ramaswamy,1
+LED-5F1099B1,2024-11-08,6006,Marketing Expenses,28721.44,0,Print Agency - Arjun Jain,1
+LED-DD1D3ACE,2024-11-12,6006,Marketing Expenses,33833.6,0,Print Agency - Yashoda Walia,1
+LED-339BA208,2024-06-09,6002,Software & Subscriptions,5457.89,0,Google Workspace - Maya Varghese,1
+LED-016FCBE0,2024-12-21,6003,Office Supplies,2943.59,0,Amazon Business - Dominic Hari,1
+LED-D0825068,2024-07-15,6003,Office Supplies,3859.63,0,Flipkart B2B - Charita Bhakta,1
+LED-019E60AA,2024-03-26,6003,Office Supplies,2112.85,0,Flipkart B2B - Ekaraj Ghosh,1
+LED-60D051C3,2024-11-13,6006,Marketing Expenses,46048.56,0,Print Agency - Nathaniel Ramaswamy,1
+LED-4DE9EC9B,2024-04-09,6008,Professional Fees,67273.82,0,KPMG - Upma Hayre,1
+LED-A45EFB5A,2024-12-16,6008,Professional Fees,60971.05,0,Local Consultant - Rudra Rai,1
+LED-1B918D2F,2024-02-12,6008,Professional Fees,77431.27,0,KPMG - Omisha Kadakia,1
+LED-CFEFC958,2024-04-25,6001,Travel Expenses,8273.13,0,IRCTC - Priya Dixit,1
+LED-4A9CF476,2024-10-20,6008,Professional Fees,66712.42,0,Deloitte - Ekansh Chada,1
+LED-5C4CA4E2,2024-10-06,6001,Travel Expenses,7687.64,0,IndiGo - Sai Virk,1
+LED-97620472,2024-01-17,6004,Meals & Entertainment,2384.13,0,Zomato Corporate - Jeremiah Chatterjee,1
+LED-CC6E2C82,2024-05-01,6008,Professional Fees,80846.33,0,Deloitte - Chatresh Kothari,1
+LED-994E0B6E,2024-03-25,6006,Marketing Expenses,31603.29,0,Print Agency - Chaitaly Basak,1
+LED-D8A9F18A,2024-06-28,6001,Travel Expenses,12770.33,0,Uber - Jagrati Kibe,1
+LED-952B47BF,2024-12-26,6003,Office Supplies,2898.9,0,Amazon Business - Ekaraj Ghosh,1
+LED-96A0C6B6,2024-07-29,6002,Software & Subscriptions,7469.67,0,Google Workspace - Damini Jhaveri,1
+LED-303600E6,2024-03-15,6003,Office Supplies,3552.75,0,Staples India - Logan Acharya,1
+LED-4706DAF6,2024-10-22,6008,Professional Fees,98180.19,0,KPMG - Krish Bedi,1
+LED-6D0F6A4E,2024-02-08,6007,Utilities,4204.25,0,BWSSB - Charita Bhakta,0
+LED-EB8004B9,2024-08-20,6005,Training & Development,20681.36,0,NASSCOM - Girindra Varty,1
+LED-69CCD1DC,2024-08-22,6001,Travel Expenses,11009.81,0,MakeMyTrip - Garima Bansal,1
+LED-B6630D3E,2024-07-22,6002,Software & Subscriptions,2475.39,0,GitHub - Chasmum Kala,1
+LED-13766D5E,2024-06-14,6008,Professional Fees,43635.41,0,McKinsey - Vedika Tak,1
+LED-A71E204F,2024-09-05,6003,Office Supplies,4230.19,0,Flipkart B2B - Jeremiah Wali,1
+LED-CDD4D479,2024-11-16,6001,Travel Expenses,17921.88,0,MakeMyTrip - Sara Naik,1
+LED-CBDA867D,2024-08-13,6002,Software & Subscriptions,7402.31,0,Google Workspace - Ira Upadhyay,0
+LED-0CF8D73B,2024-06-03,6003,Office Supplies,3518.9,0,Flipkart B2B - Vinaya Prashad,1
+LED-86EEA840,2024-02-12,6006,Marketing Expenses,43735.0,0,LinkedIn Ads - Chatresh Kothari,0
+LED-3DF7A485,2024-11-16,6001,Travel Expenses,23083.97,0,IndiGo - Yatan Chacko,1
+LED-2487F3C6,2024-12-26,6007,Utilities,6679.36,0,BESCOM - Oviya Mistry,1
+LED-3423342B,2024-10-30,6002,Software & Subscriptions,7693.0,0,Google Workspace - Sai Sankar,1
+LED-9172A73D,2024-12-22,6001,Travel Expenses,8560.05,0,MakeMyTrip - Omisha Kadakia,1
+LED-8A7180F6,2024-02-06,6003,Office Supplies,1554.2,0,Amazon Business - Pushti Varkey,1
+LED-ABA7E59D,2024-07-07,6002,Software & Subscriptions,8488.31,0,Slack - Jeremiah Chatterjee,1
+LED-C3431FB3,2024-12-12,6003,Office Supplies,2319.28,0,Flipkart B2B - Yutika Kalita,1
+LED-6AC0F537,2024-11-28,6001,Travel Expenses,6879.89,0,Uber - Udarsh Srinivasan,1
+LED-175FB729,2024-11-11,6003,Office Supplies,2418.08,0,Amazon Business - Vedika Tak,1
+LED-77C8CCBE,2024-03-04,6002,Software & Subscriptions,5404.28,0,Google Workspace - Chatresh Kothari,1
+LED-629A28DC,2024-03-12,6007,Utilities,7530.71,0,Reliance Jio - Yashoda Walia,1
+LED-14349E9F,2024-11-03,6004,Meals & Entertainment,1896.74,0,Local Caterer - Wakeeta Sahni,1
+LED-7FD6ABAF,2024-04-15,6001,Travel Expenses,11971.3,0,IRCTC - Bhavna Trivedi,1
+LED-F5C26CE5,2024-11-26,6007,Utilities,7219.92,0,Reliance Jio - Bhavya Naik,1
+LED-C1006E33,2024-05-03,6007,Utilities,5116.05,0,BESCOM - Edhitha Murty,1
+LED-AA6D097A,2024-06-11,6001,Travel Expenses,8899.38,0,IRCTC - Upasna Kara,1
+LED-D7D4E2B5,2024-08-29,6006,Marketing Expenses,58277.49,0,Google Ads - Charita Bhakta,1
+LED-01397E1D,2024-05-14,6002,Software & Subscriptions,9293.38,0,AWS - Ira Upadhyay,1
+LED-3F4058CB,2024-08-04,6005,Training & Development,17220.65,0,IIM Executive - Krish Bedi,1
+LED-AD5D4C03,2024-02-12,6003,Office Supplies,2828.7,0,Amazon Business - Ekaraj Ghosh,1
+LED-82C760C8,2024-06-16,6003,Office Supplies,2211.94,0,Flipkart B2B - Jagrati Kibe,1
+LED-2232AE10,2024-05-02,6005,Training & Development,14629.0,0,IIM Executive - Warjas Borah,1
+LED-4BCDAB5B,2024-11-09,6002,Software & Subscriptions,10222.83,0,Zoom - Jackson Ghosh,1
+LED-CAAAE3DE,2024-12-28,6002,Software & Subscriptions,12582.6,0,AWS - Fariq Ramesh,1
+LED-1F401A51,2024-09-24,6008,Professional Fees,46434.38,0,McKinsey - Ayushman Nagi,1
+LED-45B83C7F,2024-03-05,6003,Office Supplies,3506.67,0,Amazon Business - Sathvik Lal,1
+LED-54A33900,2024-08-07,6001,Travel Expenses,9657.69,0,IRCTC - Logan Singhal,0
+LED-AF24C6A5,2024-08-21,6002,Software & Subscriptions,6830.9,0,Zoom - Sathvik Lal,1
+LED-0B3E607C,2024-03-21,6003,Office Supplies,2466.85,0,Amazon Business - Edhitha Murty,1
+LED-448A7DE5,2024-09-17,6002,Software & Subscriptions,41820.5,0,Google Workspace - Bhavini Kibe,0
+LED-801DBC02,2024-07-05,6001,Travel Expenses,12174.68,0,IndiGo - Mitesh Saraf,1
+LED-1C9FFAAF,2024-12-31,6001,Travel Expenses,9008.58,0,Uber - Fariq Ramesh,1
+LED-AA66BEE9,2024-08-01,6006,Marketing Expenses,43245.48,0,Google Ads - Daksh Mistry,1
+LED-91B0501A,2024-07-09,6002,Software & Subscriptions,7879.43,0,GitHub - Damini Jhaveri,1
+LED-74AE8BBF,2024-09-21,6003,Office Supplies,2784.95,0,Staples India - Sara Naik,1
+LED-D91B0E9D,2024-06-08,6008,Professional Fees,58218.47,0,McKinsey - Warjas Borah,1
+LED-0676AF82,2024-04-12,6001,Travel Expenses,9923.62,0,IRCTC - Ekansh Chada,1
+LED-647B03CD,2024-07-07,6004,Meals & Entertainment,1839.93,0,Zomato Corporate - Tarak Trivedi,1
+LED-6D99EC30,2024-01-04,6004,Meals & Entertainment,1725.41,0,Swiggy Business - Vinaya Prashad,1
+LED-83C87A7C,2024-06-20,6006,Marketing Expenses,12429.78,0,Meta Ads - Oviya Mistry,1
+LED-788C50C6,2024-09-28,6002,Software & Subscriptions,8238.4,0,Google Workspace - Guneet Krishnamurthy,1
+LED-50108473,2024-12-30,6001,Travel Expenses,14704.99,0,Yatra - Arjun Jain,1
+LED-7C067D5A,2024-08-22,6007,Utilities,2495.89,0,Reliance Jio - Oviya Mistry,1
+LED-03C4413E,2024-03-09,6002,Software & Subscriptions,9304.06,0,GitHub - Garima Bansal,1
+LED-922BC9D4,2024-12-05,6001,Travel Expenses,9614.55,0,IndiGo - Upasna Kara,0
+LED-CF6CD237,2024-07-20,6005,Training & Development,29279.49,0,NASSCOM - Priya Dixit,0
+LED-29CA0A28,2024-05-19,6006,Marketing Expenses,30840.89,0,Print Agency - Isha Suresh,1
+LED-435BBFBE,2024-02-24,6002,Software & Subscriptions,3668.28,0,Google Workspace - Harshil Nadig,1
+LED-DD861063,2024-10-01,6007,Utilities,2558.69,0,BESCOM - Qushi Manne,1
+LED-F7D756DA,2024-05-15,6005,Training & Development,25360.64,0,IIM Executive - Saksham Manda,1
+LED-4C5C65FB,2024-04-20,6005,Training & Development,26947.92,0,Coursera - Ayushman Nagi,1
+LED-AFD96616,2024-07-01,6002,Software & Subscriptions,5829.64,0,Google Workspace - Nisha Merchant,1
+LED-04881CF9,2024-01-16,6005,Training & Development,29789.44,0,Udemy Business - Maya Varghese,1
+LED-972FA3B0,2024-08-24,6004,Meals & Entertainment,752.32,0,Swiggy Business - Triya Nori,1
+LED-CB94232D,2024-04-23,6001,Travel Expenses,11762.11,0,MakeMyTrip - Logan Singhal,1
+LED-155D3058,2024-10-27,6002,Software & Subscriptions,5093.56,0,GitHub - Anamika Aurora,1
+LED-2D6C4E9D,2024-11-26,6002,Software & Subscriptions,6435.59,0,Google Workspace - Ira Upadhyay,1
+LED-0DD1E98E,2024-01-22,6006,Marketing Expenses,40568.78,0,Meta Ads - Chatresh Kothari,1
+LED-33AE1A83,2024-09-11,6007,Utilities,37872.29,0,BWSSB - Yatan Chacko,1
+LED-82963A6F,2024-05-20,6004,Meals & Entertainment,1326.95,0,Swiggy Business - Chasmum Kala,1
+LED-C73E2217,2024-05-31,6004,Meals & Entertainment,1952.83,0,Local Caterer - Neel Kata,0
+LED-7A007D9E,2024-05-23,6001,Travel Expenses,9923.19,0,MakeMyTrip - Sai Sankar,1
+LED-46254360,2024-10-05,6004,Meals & Entertainment,1876.06,0,Local Caterer - Vinaya Prashad,1
+LED-19D2CFD6,2024-06-25,6008,Professional Fees,52887.04,0,Local Consultant - Chasmum Kala,1
+LED-5B297F35,2024-04-02,6007,Utilities,119783.73,0,Reliance Jio - Isha Suresh,1
+LED-D99BFDDF,2024-09-28,6001,Travel Expenses,17189.65,0,IndiGo - Veda Chawla,1
+LED-9A632DB2,2024-05-06,6003,Office Supplies,775.52,0,Staples India - Oviya Mistry,1
+LED-B73B30C4,2024-10-21,6001,Travel Expenses,9131.18,0,Yatra - Ekaraj Ghosh,1
+LED-4EF5BE79,2024-05-01,6003,Office Supplies,3519.36,0,Staples India - Chasmum Kala,1
+LED-4CCE69EF,2024-10-17,6001,Travel Expenses,11269.04,0,IRCTC - Chasmum Kala,1
+LED-26247D42,2024-03-30,6008,Professional Fees,88907.5,0,McKinsey - Bhavya Naik,1
+LED-B895DFA2,2024-04-22,6004,Meals & Entertainment,554245.87,0,Local Caterer - Panini Grewal,0
+LED-603C9E41,2024-06-23,6004,Meals & Entertainment,1538.97,0,Swiggy Business - Udarsh Lala,1
+LED-07DD7EC5,2024-10-27,6001,Travel Expenses,11439.56,0,Yatra - Panini Grewal,1
+LED-952550DA,2024-07-10,6006,Marketing Expenses,54013.38,0,Meta Ads - Dominic Hari,1
+LED-879156E2,2024-06-03,6002,Software & Subscriptions,8610.61,0,Slack - Krish Bedi,0
+LED-20BD32A1,2024-03-30,6008,Professional Fees,88102.46,0,McKinsey - Jackson Ghosh,1
+LED-C9A40BE2,2024-12-06,6006,Marketing Expenses,35057.48,0,Google Ads - Udarsh Lala,1
+LED-ACD4DF4B,2024-03-06,6005,Training & Development,21342.95,0,NASSCOM - Yutika Kalita,0
+LED-6886F1D7,2024-04-03,6007,Utilities,4351.16,0,BESCOM - Bhavini Kibe,0
+LED-EE193262,2024-03-13,6002,Software & Subscriptions,8946.69,0,Zoom - Daksh Mistry,1
+LED-51C3C25F,2024-03-26,6006,Marketing Expenses,34948.19,0,LinkedIn Ads - Sachi Natarajan,1
+LED-FB99CEFF,2024-05-15,6008,Professional Fees,86954.6,0,Deloitte - Ekani Gill,1
+LED-9FA794E6,2024-02-25,6006,Marketing Expenses,64904.81,0,LinkedIn Ads - Warjas Borah,1
+LED-44CF9988,2024-03-26,6008,Professional Fees,100906.99,0,Local Consultant - Rushil Bera,1
+LED-489EE918,2024-02-21,6006,Marketing Expenses,36087.72,0,Print Agency - Yutika Kalita,0
+LED-1F790120,2024-02-07,6003,Office Supplies,4081.09,0,Amazon Business - Daksh Mistry,1
+LED-932DBB66,2024-05-13,6001,Travel Expenses,10530.93,0,IRCTC - Priya Dixit,0
+LED-56906B4F,2024-03-23,6003,Office Supplies,1165.69,0,Amazon Business - Dayamai Vala,1
+LED-F486CEF5,2024-12-26,6006,Marketing Expenses,40000.0,0,Print Agency - Chatresh Kothari,1
+LED-866A1F82,2024-01-28,6007,Utilities,2193.81,0,Airtel Broadband - Yatan Chacko,1
+LED-63A3FF9E,2024-12-04,6007,Utilities,4472.73,0,Reliance Jio - Bhavya Naik,1
+LED-782308A0,2024-10-19,6001,Travel Expenses,12066.31,0,IndiGo - Qabil Badami,1
+LED-85A71709,2024-01-02,6001,Travel Expenses,18035.17,0,IRCTC - Shivani Khalsa,1
+LED-536CDEAC,2024-02-19,6008,Professional Fees,175624.83,0,KPMG - Falguni Golla,1
+LED-7431BF09,2024-06-06,6008,Professional Fees,74741.59,0,Deloitte - Wakeeta Sahni,1
+LED-5F6A7BD0,2024-11-24,6005,Training & Development,31220.54,0,Coursera - Arjun Jain,1
+LED-24BA55A8,2024-04-05,6007,Utilities,1683.3,0,Reliance Jio - Anamika Aurora,1
+LED-F1D65635,2024-04-25,6008,Professional Fees,85654.75,0,McKinsey - Omisha Kadakia,1
+LED-177580D4,2024-12-07,6003,Office Supplies,3693.78,0,Flipkart B2B - Panini Grewal,1
+LED-53774C88,2024-10-10,6007,Utilities,500000.0,0,Airtel Broadband - Yashoda Walia,1
+LED-1BFC5877,2024-08-31,6008,Professional Fees,107450.1,0,KPMG - Charita Bhakta,1
+LED-2451FC5B,2024-08-17,6003,Office Supplies,3304.65,0,Staples India - Neel Kata,1
+LED-6752C9F9,2024-01-22,6004,Meals & Entertainment,1313.12,0,Swiggy Business - Vedika Tak,1
+LED-666E1E59,2024-03-16,6004,Meals & Entertainment,1784.75,0,Local Caterer - Jackson Ghosh,1
+LED-EE7426EF,2024-07-17,6002,Software & Subscriptions,13449.66,0,AWS - Qushi Manne,1
+LED-11CA7EF9,2024-01-07,6005,Training & Development,26364.0,0,IIM Executive - Isha Suresh,1
+LED-C4AD4BA1,2024-07-31,6007,Utilities,5372.33,0,BESCOM - Chaitaly Basak,1
+LED-57AEBA44,2024-10-15,6002,Software & Subscriptions,6897.53,0,AWS - Chaitaly Basak,1
+LED-C062A797,2024-05-15,6006,Marketing Expenses,29801.87,0,Print Agency - Ekaraj Ghosh,1
+LED-0186CB19,2024-03-29,6008,Professional Fees,99928.06,0,Deloitte - Bhavini Kibe,1
+LED-B3B11DA0,2024-07-21,6007,Utilities,3715.87,0,BESCOM - Tarak Trivedi,1
+LED-7C9ADE3B,2024-05-17,6001,Travel Expenses,12257.64,0,IndiGo - Sachi Natarajan,1
+LED-86E36EF6,2024-05-23,6005,Training & Development,21417.57,0,NASSCOM - Dayamai Vala,1
+LED-15C616D9,2024-06-02,6004,Meals & Entertainment,1715.54,0,Swiggy Business - Qabil Badami,0
+LED-A62496BF,2024-11-05,6005,Training & Development,27502.47,0,IIM Executive - Isha Suresh,1
+LED-EC3D5C20,2024-09-05,6004,Meals & Entertainment,1966.89,0,Zomato Corporate - Omisha Kadakia,1
+LED-F4D22561,2024-06-08,6003,Office Supplies,2540.99,0,Staples India - Panini Grewal,1
+LED-440664E1,2024-04-08,6001,Travel Expenses,11028.45,0,Yatra - Harshil Nadig,1
+LED-41ABB04E,2024-08-21,6004,Meals & Entertainment,1059.56,0,Swiggy Business - Panini Grewal,1
+LED-BCF6A348,2024-08-25,6005,Training & Development,21667.8,0,NASSCOM - Vinaya Prashad,1
+LED-C5C343F1,2024-07-09,6001,Travel Expenses,13358.28,0,Yatra - Logan Singhal,1
+LED-19FE73BA,2024-06-25,6008,Professional Fees,98167.73,0,McKinsey - Fariq Ramesh,1
+LED-E584D1D6,2024-07-16,6005,Training & Development,25000.0,0,Coursera - Chatresh Kothari,1
+LED-26084223,2024-04-25,6004,Meals & Entertainment,1891.32,0,Local Caterer - Vedika Tak,1
+LED-387478F9,2024-08-30,6001,Travel Expenses,16880.3,0,MakeMyTrip - Tristan Das,1
+LED-3F198625,2024-05-09,6001,Travel Expenses,13488.37,0,Yatra - Fariq Ramesh,1
+LED-EF2EF90B,2024-06-27,6007,Utilities,7815.19,0,BWSSB - Veda Chawla,1
+LED-43B8F9D3,2024-10-26,6005,Training & Development,19196.58,0,IIM Executive - Wriddhish Sabharwal,1
+LED-7E969192,2024-12-16,6005,Training & Development,15665.09,0,NASSCOM - Anamika Aurora,1
+LED-55E0076B,2024-05-21,6005,Training & Development,11659.6,0,NASSCOM - Dayamai Vala,1
+LED-7CF352FB,2024-09-21,6004,Meals & Entertainment,2173.22,0,Swiggy Business - Maya Varghese,1
+LED-ED35F5CA,2024-12-14,6007,Utilities,5981.55,0,Reliance Jio - Falguni Golla,1
+LED-5A39A288,2024-08-02,6005,Training & Development,24583.11,0,NASSCOM - Edhitha Murty,1
+LED-32FF5652,2024-12-31,6004,Meals & Entertainment,1625.99,0,Zomato Corporate - Neel Kata,1
+LED-B412881D,2024-03-28,6006,Marketing Expenses,26494.13,0,LinkedIn Ads - Ekantika Lanka,1
+LED-9DF5A71E,2024-08-29,6005,Training & Development,43343.14,0,Coursera - Nathaniel Ramaswamy,1
+LED-39C5B91D,2024-06-20,6003,Office Supplies,3116.3,0,Flipkart B2B - Triya Nori,1
+LED-CF713FD9,2024-06-06,6004,Meals & Entertainment,1549.23,0,Local Caterer - Chasmum Kala,1
+LED-10DAE226,2024-08-25,6005,Training & Development,30443.25,0,NASSCOM - Anamika Aurora,1
+LED-203074CF,2024-04-09,6002,Software & Subscriptions,9154.42,0,Zoom - Sara Naik,1
+LED-DF652A6B,2024-01-28,6005,Training & Development,26679.13,0,IIM Executive - Yutika Kalita,1
+LED-9D0A09A5,2024-07-28,6004,Meals & Entertainment,1144.29,0,Zomato Corporate - Harshil Nadig,1
+LED-189FA91C,2024-02-11,6006,Marketing Expenses,45657.62,0,Google Ads - Nisha Merchant,1
+LED-D3752522,2024-01-03,6006,Marketing Expenses,62584.29,0,Meta Ads - Fariq Ramesh,1
+LED-92F5FFCE,2024-02-15,6003,Office Supplies,4210.88,0,Amazon Business - Yatan Chacko,1
+LED-9975A805,2024-09-01,6007,Utilities,7389.78,0,BWSSB - Pushti Varkey,1
+LED-4C492219,2024-07-10,6004,Meals & Entertainment,1269.95,0,Local Caterer - Ekaraj Ghosh,1
+LED-0FBED08B,2024-12-12,6004,Meals & Entertainment,650101.22,0,Swiggy Business - Nidra Saha,1
+LED-A086ED49,2024-02-22,6005,Training & Development,24056.6,0,Udemy Business - Yashoda Walia,1
+LED-DC5A98DE,2024-01-24,6003,Office Supplies,3050.15,0,Staples India - Guneet Krishnamurthy,1
+LED-2C3984B5,2024-12-17,6006,Marketing Expenses,53130.3,0,Print Agency - Ekansh Chada,1
+LED-1984C0A6,2024-03-25,6006,Marketing Expenses,19690.42,0,Google Ads - Arjun Jain,1
+LED-1FFE6AF0,2024-03-08,6004,Meals & Entertainment,2188.3,0,Swiggy Business - Ira Upadhyay,1
+LED-A042C490,2024-07-06,6003,Office Supplies,2857.79,0,Staples India - Chaitaly Basak,1
+LED-AC628C95,2024-10-31,6005,Training & Development,21798.39,0,Coursera - Yutika Kalita,1
+LED-9B65CAD0,2024-12-19,6001,Travel Expenses,8356.42,0,MakeMyTrip - Jeremiah Chatterjee,1
+LED-6B16C763,2024-05-09,6002,Software & Subscriptions,4028.34,0,GitHub - Yutika Kalita,1
+LED-F8EB6D49,2024-08-03,6001,Travel Expenses,14963.41,0,IRCTC - Jagrati Kibe,1
+LED-8CCB0BB4,2024-08-02,6005,Training & Development,25549.88,0,Udemy Business - Farhan Bala,0
+LED-30C55809,2024-02-28,6002,Software & Subscriptions,4904.09,0,Slack - Ekansh Venkatesh,1
+LED-0C49CBA3,2024-09-24,6004,Meals & Entertainment,917.21,0,Zomato Corporate - Vinaya Prashad,1
+LED-6D34C340,2024-01-21,6005,Training & Development,22481.61,0,Udemy Business - Tristan Das,1
+LED-162C75C4,2024-01-02,6006,Marketing Expenses,163350.43,0,Google Ads - Sai Sankar,1
+LED-4B0D3E1D,2024-02-16,6008,Professional Fees,73769.81,0,KPMG - Bhavini Kibe,1
+LED-D9547CBE,2024-08-21,6005,Training & Development,13726.43,0,Udemy Business - Qabil Badami,1
+LED-8AA181D6,2024-02-21,6008,Professional Fees,74102.17,0,Deloitte - Sathvik Lal,1
+LED-4D0211E8,2024-08-06,6006,Marketing Expenses,36727.32,0,LinkedIn Ads - Priya Dixit,1
+LED-D33FD865,2024-12-05,6001,Travel Expenses,2291.21,0,Yatra - Widisha Balakrishnan,1
+LED-43887F11,2024-02-17,6008,Professional Fees,78696.92,0,McKinsey - Chasmum Kala,1
+LED-66F2C8F1,2024-07-23,6002,Software & Subscriptions,7445.76,0,Zoom - Nathaniel Ramaswamy,1
+LED-D62839B8,2024-11-28,6008,Professional Fees,96708.95,0,Local Consultant - Rushil Bera,1
+LED-6A7EC989,2024-01-31,6003,Office Supplies,4664.06,0,Flipkart B2B - Dominic Hari,1
+LED-CEF684C2,2024-10-18,6007,Utilities,6689.85,0,BWSSB - Jeremiah Chatterjee,1
+LED-64B96954,2024-11-09,6007,Utilities,126334.81,0,Reliance Jio - Udarsh Lala,1
+LED-8C01ED20,2024-02-27,6008,Professional Fees,53443.38,0,Local Consultant - Logan Acharya,1
+LED-5C03EC93,2024-12-01,6002,Software & Subscriptions,14176.06,0,Slack - Widisha Balakrishnan,1
+LED-13C8E36A,2024-06-22,6004,Meals & Entertainment,1526.65,0,Local Caterer - Nidra Saha,1
+LED-E41CE7BC,2024-12-04,6002,Software & Subscriptions,8033.43,0,Zoom - Tarak Trivedi,1
+LED-09FCFCC0,2024-10-12,6007,Utilities,4963.81,0,Airtel Broadband - Yashoda Walia,0
+LED-F93580FF,2024-09-15,6001,Travel Expenses,12713.11,0,Yatra - Sara Naik,1
+LED-FB2D6FED,2024-06-13,6002,Software & Subscriptions,7653.54,0,Zoom - Yatan Chacko,1
+LED-E58A9546,2024-11-25,6004,Meals & Entertainment,1241.85,0,Local Caterer - Sara Naik,0
+LED-D64F9085,2024-10-20,6008,Professional Fees,66875.39,0,Local Consultant - Wakeeta Sahni,1
+LED-5FC547E4,2024-09-11,6006,Marketing Expenses,39606.96,0,Meta Ads - Saksham Manda,1
+LED-EEC1B412,2024-01-19,6007,Utilities,4184.86,0,BWSSB - Jeremiah Chatterjee,1
+LED-54A6680C,2024-12-01,6005,Training & Development,19653.66,0,Udemy Business - Chatresh Kothari,1
+LED-85948F48,2024-08-20,6001,Travel Expenses,12383.15,0,Yatra - Sai Virk,1
+LED-ABBBFB16,2024-08-19,6008,Professional Fees,73880.55,0,McKinsey - Falguni Golla,1
+LED-A5C7B21D,2024-06-30,6001,Travel Expenses,17414.37,0,IRCTC - Daksh Mistry,1
+LED-A9E3CE11,2024-01-24,6006,Marketing Expenses,8188.36,0,Meta Ads - Jeremiah Wali,1
+LED-AE3A75C1,2024-05-10,6007,Utilities,6637.26,0,BESCOM - Harshil Nadig,1
+LED-7DFC589F,2024-08-22,6007,Utilities,6869.13,0,Airtel Broadband - Logan Singhal,1
+LED-743AA444,2024-01-24,6002,Software & Subscriptions,3023.86,0,Zoom - Dayamai Vala,1
+LED-A5BB64AE,2024-08-22,6002,Software & Subscriptions,7177.55,0,Zoom - Chaitaly Basak,1
+LED-9BD3DC55,2024-09-28,6008,Professional Fees,71085.42,0,Deloitte - Harshil Nadig,1
+LED-AFC29326,2024-12-20,6008,Professional Fees,46219.72,0,KPMG - Jackson Ghosh,1
+LED-F8190643,2024-12-02,6002,Software & Subscriptions,6133.24,0,Zoom - Logan Acharya,1
+LED-42CB470A,2024-11-07,6007,Utilities,3334.14,0,BWSSB - Rudra Rai,1
+LED-4C834B4A,2024-05-30,6007,Utilities,7628.41,0,Reliance Jio - Veda Chawla,1
+LED-51D1FCBD,2024-12-25,6007,Utilities,6403.52,0,Reliance Jio - Harshil Nadig,1
+LED-AA89664F,2024-04-17,6004,Meals & Entertainment,2072.2,0,Swiggy Business - Jeremiah Wali,1
+LED-CAC30820,2024-11-28,6003,Office Supplies,3649.5,0,Flipkart B2B - Yashoda Walia,1
+LED-B9C1C83D,2024-06-29,6006,Marketing Expenses,26451.38,0,Meta Ads - Rudra Rai,1
+LED-EACBD6FE,2024-08-04,6007,Utilities,4213.22,0,Reliance Jio - Bhavini Kibe,1
+LED-6C28E0D5,2024-03-15,6001,Travel Expenses,13761.75,0,IndiGo - Jeremiah Chatterjee,1
+LED-0464237C,2024-05-26,6005,Training & Development,15834.04,0,Udemy Business - Vinaya Prashad,1
+LED-11D9761D,2024-10-04,6005,Training & Development,25000.0,0,Udemy Business - Panini Grewal,1
+LED-390B50DA,2024-11-27,6004,Meals & Entertainment,1391.85,0,Local Caterer - Jeremiah Chatterjee,1
+LED-771D5D2D,2024-07-14,6005,Training & Development,22188.84,0,Coursera - Ekansh Venkatesh,1
+LED-4C99B186,2024-05-08,6001,Travel Expenses,14559.46,0,MakeMyTrip - Qushi Manne,1
+LED-3DB1E465,2024-04-09,6006,Marketing Expenses,45331.16,0,Google Ads - Daksh Mistry,1
+LED-97A3E549,2024-09-20,6003,Office Supplies,2675.13,0,Staples India - Upasna Kara,1
+LED-D58F52AD,2024-03-07,6005,Training & Development,33694.97,0,NASSCOM - Pushti Varkey,1
+LED-0CC40642,2024-12-29,6006,Marketing Expenses,27027.24,0,Print Agency - Vansha Koshy,1
+LED-1527A151,2024-11-16,6006,Marketing Expenses,47391.23,0,Meta Ads - Shivani Khalsa,1
+LED-20CD9312,2024-02-07,6008,Professional Fees,94234.43,0,McKinsey - Maya Varghese,1
+LED-367F25ED,2024-09-23,6004,Meals & Entertainment,100000.0,0,Swiggy Business - Nidra Saha,0
+LED-60A8160E,2024-06-27,6007,Utilities,5489.2,0,BESCOM - Upma Ahluwalia,1
+LED-46FFF44F,2024-05-30,6006,Marketing Expenses,24986.64,0,LinkedIn Ads - Ekani Gill,1
+LED-E30FE028,2024-02-28,6008,Professional Fees,102176.65,0,Deloitte - Nidra Saha,1
+LED-D2644AA7,2024-12-15,6004,Meals & Entertainment,1416.79,0,Swiggy Business - Sachi Natarajan,1
+LED-F7E2A1BC,2024-10-03,6007,Utilities,4215.92,0,Reliance Jio - Dominic Hari,1
+LED-A2638F37,2024-09-06,6006,Marketing Expenses,40000.0,0,Print Agency - Farhan Bala,1
+LED-2726920B,2024-02-19,6006,Marketing Expenses,31547.88,0,Meta Ads - Bhavya Naik,1
+LED-78AC2B36,2024-04-17,6001,Travel Expenses,6929.54,0,MakeMyTrip - Ekaraj Ghosh,1
+LED-1F9E7BE3,2024-10-02,6002,Software & Subscriptions,4264.09,0,Google Workspace - Pushti Varkey,1
+LED-B364A78B,2024-01-13,6002,Software & Subscriptions,9454.42,0,Google Workspace - Jackson Ghosh,1
+LED-E7AD2588,2024-01-28,6002,Software & Subscriptions,4926.97,0,AWS - Neel Kata,0
+LED-1DD46107,2024-04-26,6002,Software & Subscriptions,12211.51,0,GitHub - Triya Nori,1
+LED-EB539694,2024-08-09,6008,Professional Fees,30033.69,0,Local Consultant - Rushil Bera,1
+LED-29CC9F22,2024-02-02,6001,Travel Expenses,18107.24,0,Uber - Logan Singhal,1
+LED-530A5958,2024-09-14,6002,Software & Subscriptions,8506.44,0,Slack - Widisha Balakrishnan,1
+LED-FF197595,2024-08-12,6002,Software & Subscriptions,7767.89,0,Slack - Maya Varghese,1
+LED-FF80D332,2024-09-30,6008,Professional Fees,66921.94,0,KPMG - Niharika Pandya,1
+LED-CA511ADE,2024-06-01,6005,Training & Development,27993.52,0,Udemy Business - Krish Bedi,1
+LED-D39811A8,2024-10-11,6001,Travel Expenses,11864.52,0,Uber - Anamika Aurora,1
+LED-6CE07B2B,2024-06-05,6007,Utilities,6654.95,0,BESCOM - Vansha Koshy,1
+LED-A351B69A,2024-11-26,6004,Meals & Entertainment,1551.4,0,Zomato Corporate - Yashoda Walia,1
+LED-A5AE8B6A,2024-11-11,6003,Office Supplies,3135.27,0,Staples India - Ayushman Nagi,1
+LED-8125F2E8,2024-10-17,6003,Office Supplies,2672.75,0,Flipkart B2B - Dominic Hari,1
+LED-98E73C54,2024-12-09,6002,Software & Subscriptions,50000.0,0,Slack - Wriddhish Sabharwal,1
+LED-97CC76D9,2024-07-01,6008,Professional Fees,87387.24,0,McKinsey - Garima Bansal,1
+LED-A8C1BDC6,2024-11-13,6002,Software & Subscriptions,100000.0,0,Slack - Sachi Natarajan,1
+LED-02D3B3E5,2024-11-11,6008,Professional Fees,47643.55,0,McKinsey - Arjun Jain,1
+LED-82D2C8AC,2024-10-17,6003,Office Supplies,3668.94,0,Flipkart B2B - Garima Bansal,1
+LED-F46260E0,2024-06-09,6003,Office Supplies,3153.78,0,Staples India - Pushti Varkey,1
+LED-2382DC63,2024-03-09,6005,Training & Development,23620.12,0,NASSCOM - Jackson Ghosh,1
+LED-FE46DD51,2024-07-02,6008,Professional Fees,80442.41,0,Local Consultant - Sai Sankar,1
+LED-90B63530,2024-11-26,6002,Software & Subscriptions,8834.2,0,Google Workspace - Jeremiah Wali,1
+LED-84FBFE51,2024-11-16,6004,Meals & Entertainment,50000.0,0,Zomato Corporate - Harshil Nadig,1
+LED-3D0B1D43,2024-10-23,6001,Travel Expenses,9198.1,0,Uber - Rudra Rai,1
+LED-FC1ABD52,2024-05-13,6001,Travel Expenses,12705.04,0,Uber - Vedika Tak,1
+LED-1D53A61C,2024-07-19,6003,Office Supplies,2119.46,0,Amazon Business - Ekantika Lanka,1
+LED-5EF533A8,2024-09-13,6003,Office Supplies,3367.43,0,Amazon Business - Priya Dixit,1
+LED-1FBC2FD9,2024-11-10,6001,Travel Expenses,5870.7,0,Yatra - Sai Virk,1
+LED-F9A7AF6F,2024-04-01,6008,Professional Fees,104699.74,0,KPMG - Harshil Nadig,1
+LED-E23D8F5B,2024-01-21,6008,Professional Fees,91342.34,0,McKinsey - Nisha Merchant,1
+LED-7AA14067,2024-07-08,6002,Software & Subscriptions,8614.47,0,Slack - Oviya Mistry,0
+LED-DB43A8B2,2024-08-28,6006,Marketing Expenses,51792.29,0,Print Agency - Jagrati Kibe,1
+LED-452E63BD,2024-12-26,6006,Marketing Expenses,59985.69,0,Meta Ads - Widisha Balakrishnan,1
+LED-CC476983,2024-07-11,6005,Training & Development,32607.78,0,Udemy Business - Veda Chawla,1
+LED-78CFFEC1,2024-05-08,6002,Software & Subscriptions,3581.9,0,GitHub - Chaitaly Basak,1
+LED-CA937B99,2024-06-25,6007,Utilities,3080.63,0,Reliance Jio - Farhan Bala,1
+LED-1FC3FD44,2024-03-12,6001,Travel Expenses,9750.65,0,Uber - Chameli Swaminathan,1
+LED-AF7F0B51,2024-03-17,6005,Training & Development,25195.68,0,Udemy Business - Upasna Kara,1
+LED-F2807C56,2024-07-31,6002,Software & Subscriptions,9242.38,0,Google Workspace - Chameli Swaminathan,1
+LED-41E5D8D1,2024-09-02,6008,Professional Fees,62582.15,0,Local Consultant - Dominic Hari,1
+LED-2FDA43D1,2024-01-23,6001,Travel Expenses,12672.36,0,Yatra - Tristan Das,1
+LED-137525AD,2024-09-19,6003,Office Supplies,3000.0,0,Flipkart B2B - Ayushman Nagi,1
+LED-FCEB986D,2024-05-12,6001,Travel Expenses,9798.54,0,Yatra - Nisha Merchant,1
+LED-26A84BED,2024-02-13,6001,Travel Expenses,6936.02,0,IRCTC - Girindra Varty,0
+LED-10E8E972,2024-04-22,6008,Professional Fees,57842.4,0,KPMG - Ekantika Lanka,1
+LED-176744B0,2024-12-03,6003,Office Supplies,1783.48,0,Flipkart B2B - Nisha Merchant,1
+LED-48043A4C,2024-04-27,6008,Professional Fees,56579.04,0,Deloitte - Dayamai Vala,0
+LED-AFBBA9F1,2024-09-24,6001,Travel Expenses,15793.11,0,Yatra - Jeremiah Chatterjee,1
+LED-20FABF56,2024-02-19,6003,Office Supplies,2145.54,0,Flipkart B2B - Charita Bhakta,1
+LED-1E56875F,2024-09-14,6001,Travel Expenses,21476.58,0,Uber - Falguni Golla,1
+LED-93E1CB3D,2024-10-03,6003,Office Supplies,3443.99,0,Flipkart B2B - Sai Sankar,1
+LED-5CD456D5,2024-01-23,6007,Utilities,5277.25,0,Reliance Jio - Jackson Ghosh,1
+LED-E98C68C1,2024-06-28,6008,Professional Fees,59399.41,0,Local Consultant - Oviya Mistry,1
+LED-433246C8,2024-03-09,6002,Software & Subscriptions,9680.74,0,Zoom - Bhavini Kibe,1
+LED-06277BF5,2024-05-11,6005,Training & Development,20682.72,0,IIM Executive - Wakeeta Sahni,1
+LED-B128DD78,2024-01-04,6002,Software & Subscriptions,8292.82,0,GitHub - Vansha Koshy,1
+LED-5C2398DE,2024-02-24,6007,Utilities,8840.13,0,Reliance Jio - Qushi Manne,1
+LED-537A73C3,2024-10-01,6005,Training & Development,24279.55,0,NASSCOM - Garima Bansal,1
+LED-993EFBFD,2024-04-14,6005,Training & Development,33619.55,0,IIM Executive - Udarsh Lala,1
+LED-E28F34AB,2024-10-13,6003,Office Supplies,2367.14,0,Amazon Business - Sai Sankar,1
+LED-38B8826C,2024-03-11,6006,Marketing Expenses,39580.14,0,Print Agency - Guneet Krishnamurthy,1
+LED-7A47E719,2024-12-24,6004,Meals & Entertainment,2296.86,0,Zomato Corporate - Logan Singhal,1
+LED-85FCA036,2024-10-08,6007,Utilities,4059.55,0,Reliance Jio - Vedika Tak,1
+LED-A0D21CC9,2024-11-21,6003,Office Supplies,409158.22,0,Amazon Business - Sara Naik,1
+LED-80F1589E,2024-02-02,6007,Utilities,6061.63,0,BESCOM - Ekantika Lanka,1
+LED-9A6F88CF,2024-07-24,6001,Travel Expenses,9975.12,0,IndiGo - Wakeeta Sahni,1
+LED-45ED4575,2024-11-23,6001,Travel Expenses,14276.67,0,Yatra - Bhavna Trivedi,1
+LED-E6E04475,2024-01-18,6005,Training & Development,32294.16,0,Udemy Business - Vinaya Prashad,1
+LED-E39DE12E,2024-03-27,6004,Meals & Entertainment,1779.81,0,Local Caterer - Farhan Bala,1
+LED-1498DAE9,2024-02-14,6001,Travel Expenses,6347.19,0,Yatra - Sachi Natarajan,1
+LED-0334CC79,2024-10-27,6007,Utilities,3909.29,0,BWSSB - Chasmum Kala,1
+LED-D872A556,2024-05-25,6002,Software & Subscriptions,7405.96,0,GitHub - Warjas Borah,1
+LED-2098C575,2024-05-21,6006,Marketing Expenses,39106.8,0,LinkedIn Ads - Garima Bansal,0
+LED-3B420D35,2024-05-13,6007,Utilities,5931.01,0,BESCOM - Ekansh Chada,1
+LED-E9AD9933,2024-05-30,6002,Software & Subscriptions,8426.48,0,GitHub - Jeremiah Chatterjee,1
+LED-5CCFAF1D,2024-12-21,6005,Training & Development,14984.92,0,NASSCOM - Ekansh Venkatesh,1
+LED-D74C3198,2024-06-22,6008,Professional Fees,89124.75,0,KPMG - Udarsh Srinivasan,1
+LED-40994BEC,2024-02-29,6001,Travel Expenses,14198.11,0,IndiGo - Ekansh Chada,1
+LED-743F00E1,2024-07-30,6004,Meals & Entertainment,1751.91,0,Zomato Corporate - Daksh Mistry,1
+LED-F1ADE928,2024-05-07,6001,Travel Expenses,15890.81,0,IRCTC - Ekaraj Ghosh,1
+LED-35E4ED57,2024-04-01,6002,Software & Subscriptions,10001.41,0,GitHub - Dayamai Vala,1
+LED-D9E16F4B,2024-12-15,6005,Training & Development,28443.85,0,Udemy Business - Vedika Tak,1
+LED-E3212A56,2024-05-03,6004,Meals & Entertainment,1468.43,0,Swiggy Business - Edhitha Murty,1
+LED-AF53225B,2024-11-12,6004,Meals & Entertainment,752.57,0,Swiggy Business - Oviya Mistry,1
+LED-B3760A3E,2024-11-10,6002,Software & Subscriptions,278563.4,0,Zoom - Logan Singhal,1
+LED-7139AB3A,2024-09-09,6006,Marketing Expenses,42492.25,0,LinkedIn Ads - Sai Sankar,1
+LED-20D139C0,2024-09-18,6008,Professional Fees,86517.89,0,KPMG - Veda Chawla,1
+LED-CACC0539,2024-09-26,6003,Office Supplies,1850.93,0,Staples India - Bhavini Kibe,1
+LED-3551B45A,2024-06-26,6001,Travel Expenses,8108.2,0,Uber - Upma Ahluwalia,1
+LED-0CA74D17,2024-12-23,6008,Professional Fees,105275.67,0,Deloitte - Fariq Ramesh,1
+LED-178F1A46,2024-07-13,6001,Travel Expenses,11857.6,0,Yatra - Upma Hayre,1
+LED-3B213F65,2024-10-07,6005,Training & Development,30111.26,0,Udemy Business - Sai Virk,1
+LED-DA258544,2024-04-04,6006,Marketing Expenses,40339.82,0,LinkedIn Ads - Ekantika Lanka,1
+LED-A2E8FC8A,2024-07-24,6006,Marketing Expenses,40357.07,0,LinkedIn Ads - Charita Bhakta,1
+LED-56AFAA11,2024-12-17,6003,Office Supplies,3844.46,0,Flipkart B2B - Bhavini Kibe,1
+LED-F3920B7F,2024-08-09,6004,Meals & Entertainment,1267.78,0,Local Caterer - Damini Jhaveri,1
+LED-8201F36E,2024-01-05,6003,Office Supplies,3086.51,0,Amazon Business - Nisha Merchant,1
+LED-D3C272A6,2024-06-02,6006,Marketing Expenses,34452.7,0,Print Agency - Harshil Nadig,1
+LED-514DAE00,2024-12-19,6007,Utilities,4348.26,0,BESCOM - Sara Naik,1
+LED-A90326E5,2024-08-18,6008,Professional Fees,72579.87,0,Deloitte - Nisha Nigam,1
+LED-BE539813,2024-06-25,6006,Marketing Expenses,25227.84,0,LinkedIn Ads - Sai Virk,1
+LED-605FDC11,2024-10-21,6004,Meals & Entertainment,1284.56,0,Local Caterer - Chameli Swaminathan,1
+LED-D0CF66DB,2024-06-15,6005,Training & Development,34418.17,0,NASSCOM - Fariq Ramesh,1
+LED-9359E0AF,2024-11-10,6002,Software & Subscriptions,5852.94,0,Zoom - Saksham Manda,1
+LED-009F74C3,2024-06-21,6003,Office Supplies,2831.82,0,Flipkart B2B - Nisha Merchant,1
+LED-CD2A28B7,2024-02-10,6007,Utilities,4340.4,0,BESCOM - Bhavini Kibe,1
+LED-8866C936,2024-12-29,6006,Marketing Expenses,57363.73,0,LinkedIn Ads - Qushi Manne,1
+LED-41B87814,2024-07-04,6005,Training & Development,26474.16,0,IIM Executive - Krish Bedi,1
+LED-379A6CAC,2024-04-04,6007,Utilities,6547.77,0,Airtel Broadband - Saksham Manda,1
+LED-6EA855CE,2024-04-17,6005,Training & Development,13858.3,0,Coursera - Sachi Natarajan,1
+LED-38496502,2024-10-07,6002,Software & Subscriptions,8640.92,0,Zoom - Qabil Badami,1
+LED-31CCA4F6,2024-05-14,6002,Software & Subscriptions,10135.11,0,AWS - Nidra Saha,1
+LED-658ED4FE,2024-05-06,6005,Training & Development,25617.13,0,Udemy Business - Rushil Bera,1
+LED-AD0D43CC,2024-03-28,6003,Office Supplies,249532.37,0,Flipkart B2B - Logan Acharya,1
+LED-C0D298D3,2024-10-07,6008,Professional Fees,67585.08,0,McKinsey - Ekantika Lanka,1
+LED-FE7DA49D,2024-11-01,6003,Office Supplies,4268.41,0,Flipkart B2B - Upma Ahluwalia,1
+LED-D974CF11,2024-06-26,6007,Utilities,8448.35,0,Reliance Jio - Udarsh Srinivasan,1
+LED-193A2B8F,2024-07-06,6008,Professional Fees,71291.87,0,McKinsey - Chatresh Kothari,1
+LED-E18C45B4,2024-09-24,6001,Travel Expenses,10396.19,0,MakeMyTrip - Maya Varghese,1
+LED-BA1C85DB,2024-09-30,6005,Training & Development,1441566.3,0,IIM Executive - Yashoda Walia,1
+LED-C9C4AF83,2024-05-29,6001,Travel Expenses,17686.46,0,IndiGo - Maya Varghese,1
+LED-FBB4DF45,2024-07-29,6006,Marketing Expenses,33725.68,0,Google Ads - Jeremiah Wali,1
+LED-7E542DD9,2024-11-26,6004,Meals & Entertainment,1310.92,0,Swiggy Business - Krish Bedi,1
+LED-BC95A8EC,2024-08-04,6005,Training & Development,22886.62,0,Coursera - Daksh Mistry,1
+LED-50488DBA,2024-11-28,6005,Training & Development,14916.62,0,NASSCOM - Udarsh Lala,1
+LED-78D134CB,2024-04-03,6004,Meals & Entertainment,1086.61,0,Swiggy Business - Tristan Das,1
+LED-AD722C42,2024-12-24,6008,Professional Fees,55900.62,0,McKinsey - Ekansh Chada,1
+LED-8651BAFB,2024-01-26,6001,Travel Expenses,9235.93,0,Yatra - Isha Suresh,1
+LED-2749EE37,2024-05-17,6002,Software & Subscriptions,7916.76,0,Slack - Nathaniel Ramaswamy,1
+LED-DA552278,2024-03-18,6004,Meals & Entertainment,9128.91,0,Swiggy Business - Upma Hayre,1
+LED-B5656D63,2024-08-25,6008,Professional Fees,117212.01,0,McKinsey - Guneet Krishnamurthy,1
+LED-1B963C6D,2024-01-29,6002,Software & Subscriptions,5603.95,0,Google Workspace - Ekani Gill,1
+LED-2839428D,2024-04-08,6008,Professional Fees,103623.74,0,KPMG - Upasna Kara,1
+LED-F77A3776,2024-12-31,6001,Travel Expenses,11229.64,0,MakeMyTrip - Yutika Kalita,1
+LED-CA41ED77,2024-08-23,6001,Travel Expenses,11821.93,0,Yatra - Mitesh Saraf,1
+LED-39B6E6C9,2024-07-18,6004,Meals & Entertainment,1803.67,0,Zomato Corporate - Farhan Bala,1
+LED-98AF0589,2024-01-22,6003,Office Supplies,1989.55,0,Flipkart B2B - Isha Suresh,1
+LED-8C753952,2024-09-03,6002,Software & Subscriptions,8917.78,0,Slack - Farhan Bala,1
+LED-EB25EADF,2024-02-27,6001,Travel Expenses,12599.23,0,Yatra - Sai Virk,1
+LED-7BF934D4,2024-05-21,6001,Travel Expenses,13772.82,0,Yatra - Isha Suresh,0
+LED-1FE0AC37,2024-10-24,6001,Travel Expenses,13041.01,0,MakeMyTrip - Mitesh Saraf,1
+LED-2CB56E16,2024-02-15,6003,Office Supplies,5209.77,0,Amazon Business - Falguni Golla,1
+LED-F94E6380,2024-01-31,6006,Marketing Expenses,32347.12,0,Meta Ads - Chatresh Kothari,1
+LED-06E4D412,2024-09-06,6002,Software & Subscriptions,6725.61,0,Google Workspace - Ekaraj Ghosh,1
+LED-754C9003,2024-01-11,6008,Professional Fees,65044.63,0,KPMG - Yashoda Walia,1
+LED-C3D16D60,2024-09-05,6005,Training & Development,20833.92,0,Coursera - Harshil Nadig,1
+LED-B92C3404,2024-10-17,6008,Professional Fees,64702.71,0,KPMG - Priya Dixit,1
+LED-F3BAEC2C,2024-11-02,6008,Professional Fees,108536.4,0,McKinsey - Isha Suresh,1
+LED-E8889956,2024-03-20,6002,Software & Subscriptions,11409.21,0,GitHub - Ayushman Nagi,1
+LED-D625B4D4,2024-01-01,6006,Marketing Expenses,33151.04,0,Print Agency - Upma Ahluwalia,1
+LED-FD118F94,2024-11-13,6003,Office Supplies,2250.88,0,Staples India - Yutika Kalita,1
+LED-CCD9FEAE,2024-12-03,6006,Marketing Expenses,45656.99,0,Meta Ads - Sachi Natarajan,1
+LED-B062ABDA,2024-11-09,6008,Professional Fees,66746.65,0,KPMG - Bhavya Naik,1
+LED-982CEDDE,2024-09-24,6002,Software & Subscriptions,9519.04,0,AWS - Isha Suresh,1
+LED-F1890868,2024-04-13,6003,Office Supplies,3182.63,0,Staples India - Logan Acharya,1
+LED-1ECFF6E2,2024-11-24,6001,Travel Expenses,6543.32,0,Uber - Qabil Badami,1
+LED-FD47F1BD,2024-07-06,6005,Training & Development,36606.29,0,Coursera - Arjun Jain,1
+LED-63D6B5EF,2024-12-01,6001,Travel Expenses,18465.16,0,Yatra - Upasna Kara,1
+LED-3ED87FA8,2024-10-12,6001,Travel Expenses,9793.96,0,IRCTC - Wriddhish Sabharwal,1
+LED-A83CC8BA,2024-05-16,6001,Travel Expenses,10604.27,0,Uber - Anamika Aurora,1
+LED-45FC0563,2024-04-20,6005,Training & Development,27143.99,0,Coursera - Upasna Kara,1
+LED-C2FDEACB,2024-07-16,6004,Meals & Entertainment,1650.51,0,Local Caterer - Qabil Badami,1
+LED-F3D10BEC,2024-10-12,6003,Office Supplies,3592.69,0,Flipkart B2B - Mitesh Saraf,1
+LED-7FB13494,2024-12-25,6006,Marketing Expenses,64122.45,0,Print Agency - Bhavini Kibe,1
+LED-771C3AF4,2024-07-24,6003,Office Supplies,2840.75,0,Flipkart B2B - Yatan Chacko,1
+LED-2ED45353,2024-06-10,6008,Professional Fees,60840.87,0,McKinsey - Ayushman Nagi,1
+LED-6FE5F384,2024-06-14,6007,Utilities,2931.02,0,BWSSB - Anamika Aurora,1
+LED-EC65F659,2024-10-08,6004,Meals & Entertainment,1171.08,0,Zomato Corporate - Upma Ahluwalia,1
+LED-631832FC,2024-07-22,6008,Professional Fees,23279.92,0,Local Consultant - Sai Virk,1
+LED-A742C773,2024-03-10,6001,Travel Expenses,18460.41,0,Uber - Falguni Golla,1
+LED-EAF42C69,2024-04-19,6005,Training & Development,21117.92,0,Udemy Business - Vansha Koshy,1
+LED-58988CD3,2024-01-20,6003,Office Supplies,3201.41,0,Staples India - Veda Chawla,1
+LED-30CB62FC,2024-10-25,6005,Training & Development,24876.83,0,NASSCOM - Harshil Nadig,1
+LED-4548BDF8,2024-07-23,6002,Software & Subscriptions,10852.14,0,GitHub - Maya Varghese,1
+LED-01144565,2024-03-29,6006,Marketing Expenses,70323.19,0,Print Agency - Upasna Kara,1
+LED-2D892A38,2024-11-24,6002,Software & Subscriptions,6725.91,0,GitHub - Bhavini Kibe,1
+LED-F5DD8362,2024-01-29,6007,Utilities,4265.84,0,BESCOM - Bhavini Kibe,1
+LED-D90916DF,2024-03-02,6007,Utilities,6566.24,0,BWSSB - Yashoda Walia,1
+LED-340BAC9B,2024-01-28,6001,Travel Expenses,14454.81,0,IndiGo - Chameli Swaminathan,1
+LED-136ED400,2024-09-14,6003,Office Supplies,4662.04,0,Amazon Business - Qushi Manne,1
+LED-04263906,2024-10-31,6007,Utilities,5875.89,0,BWSSB - Sara Naik,1
+LED-CD74A922,2024-07-20,6007,Utilities,4461.06,0,Reliance Jio - Daksh Mistry,1
+LED-E0CBFE15,2024-10-07,6008,Professional Fees,94175.72,0,Deloitte - Wakeeta Sahni,1
+LED-C16AC505,2024-03-10,6007,Utilities,6663.06,0,Airtel Broadband - Girindra Varty,1
+LED-21F7E23A,2024-10-14,6007,Utilities,6230.72,0,Airtel Broadband - Arjun Jain,1
+LED-6659E435,2024-02-06,6004,Meals & Entertainment,1728.27,0,Swiggy Business - Nidra Saha,1
+LED-4564F6BA,2024-12-09,6002,Software & Subscriptions,10560.02,0,AWS - Isha Suresh,1
+LED-59C47B04,2024-06-25,6004,Meals & Entertainment,2026.18,0,Zomato Corporate - Yashoda Walia,1
+LED-7D163F7C,2024-11-11,6003,Office Supplies,4243.94,0,Amazon Business - Guneet Krishnamurthy,1
+LED-3933D1C5,2024-01-23,6003,Office Supplies,3583.84,0,Amazon Business - Tarak Trivedi,1
+LED-44A229E3,2024-02-13,6006,Marketing Expenses,37994.58,0,Google Ads - Vinaya Prashad,1
+LED-B7B60275,2024-01-08,6003,Office Supplies,3132.04,0,Amazon Business - Mitesh Saraf,1
+LED-A9F6FEA9,2024-01-12,6008,Professional Fees,108956.22,0,Local Consultant - Guneet Krishnamurthy,1
+LED-0D909181,2024-10-06,6004,Meals & Entertainment,1132.38,0,Swiggy Business - Ekaraj Ghosh,1
+LED-C2EEDD68,2024-12-21,6008,Professional Fees,88848.16,0,KPMG - Jeremiah Wali,1
+LED-DFA85259,2024-03-28,6001,Travel Expenses,100000.0,0,IRCTC - Yutika Kalita,1
+LED-FECB2A8E,2024-08-26,6005,Training & Development,25215.59,0,Coursera - Tarak Trivedi,1
+LED-A3118852,2024-12-05,6007,Utilities,6917.68,0,Reliance Jio - Warjas Borah,1
+LED-C8385774,2024-05-29,6002,Software & Subscriptions,8458.64,0,AWS - Sai Virk,0
+LED-7737EFC7,2024-09-17,6004,Meals & Entertainment,1520.9,0,Zomato Corporate - Rushil Bera,1
+LED-60E5D876,2024-04-05,6008,Professional Fees,47363.45,0,Deloitte - Qushi Manne,1
+LED-7642B147,2024-05-06,6001,Travel Expenses,14686.51,0,MakeMyTrip - Triya Nori,1
+LED-0CB3A75C,2024-03-21,6008,Professional Fees,1263233.52,0,Local Consultant - Ekani Gill,1
+LED-EF6AF64C,2024-05-21,6004,Meals & Entertainment,2473.46,0,Local Caterer - Maya Varghese,1
+LED-BAE488BB,2024-10-11,6007,Utilities,4538.33,0,BESCOM - Nisha Nigam,1
+LED-AF1E421E,2024-12-02,6006,Marketing Expenses,42629.8,0,Print Agency - Shivani Khalsa,1
+LED-A25FEF01,2024-05-03,6004,Meals & Entertainment,1612.22,0,Zomato Corporate - Yutika Kalita,1
+LED-5761387B,2024-10-04,6006,Marketing Expenses,58929.44,0,Print Agency - Guneet Krishnamurthy,1
+LED-5C2990D8,2024-06-07,6004,Meals & Entertainment,1457.12,0,Swiggy Business - Harshil Nadig,1
+LED-391CBF19,2024-12-01,6007,Utilities,5418.53,0,Airtel Broadband - Harshil Nadig,1
+LED-0E4D02AA,2024-09-29,6002,Software & Subscriptions,9458.95,0,GitHub - Qushi Manne,1
+LED-69AA0CE8,2024-01-16,6006,Marketing Expenses,42239.31,0,Google Ads - Nathaniel Ramaswamy,1
+LED-45A1A208,2024-11-22,6005,Training & Development,21651.75,0,IIM Executive - Tristan Das,1
+LED-331BC74D,2024-03-08,6004,Meals & Entertainment,1587.34,0,Swiggy Business - Shivani Khalsa,1
+LED-83A8C200,2024-11-01,6005,Training & Development,33052.24,0,Udemy Business - Udarsh Lala,1
+LED-CC5F80C6,2024-12-18,6006,Marketing Expenses,27681.82,0,Meta Ads - Niharika Pandya,1
+LED-304294A9,2024-04-04,6008,Professional Fees,83191.27,0,McKinsey - Rudra Rai,1
+LED-B9DE9C24,2024-04-08,6003,Office Supplies,2369.89,0,Staples India - Ekantika Lanka,1
+LED-A59C2F6E,2024-04-23,6005,Training & Development,33962.85,0,IIM Executive - Upma Hayre,1
+LED-A26FB9CB,2024-08-12,6002,Software & Subscriptions,4344.35,0,Google Workspace - Jagrati Kibe,1
+LED-FDF110D3,2024-08-06,6008,Professional Fees,66585.88,0,KPMG - Isha Suresh,1
+LED-ACA5F782,2024-07-20,6007,Utilities,5565.82,0,Reliance Jio - Chameli Swaminathan,1
+LED-FAC5BB3C,2024-02-25,6001,Travel Expenses,17635.89,0,Uber - Bhavini Kibe,1
+LED-655E5D4E,2024-10-12,6007,Utilities,4901.37,0,BESCOM - Mitesh Saraf,1
+LED-702CDA42,2024-08-13,6004,Meals & Entertainment,1250.16,0,Zomato Corporate - Sara Naik,1
+LED-46793C23,2024-08-04,6008,Professional Fees,125147.77,0,KPMG - Bhavna Trivedi,1
+LED-82F74341,2024-11-26,6003,Office Supplies,1696.79,0,Amazon Business - Farhan Bala,1
+LED-E7594166,2024-10-26,6002,Software & Subscriptions,2722.87,0,Google Workspace - Rudra Rai,1
+LED-3B31FD61,2024-07-30,6003,Office Supplies,3396.01,0,Amazon Business - Upma Ahluwalia,1
+LED-5B05559D,2024-08-20,6008,Professional Fees,67950.7,0,KPMG - Fariq Ramesh,1
+LED-F9F28E16,2024-02-28,6002,Software & Subscriptions,5549.04,0,AWS - Ayushman Nagi,1
+LED-CE3C981D,2024-12-28,6002,Software & Subscriptions,9700.06,0,GitHub - Sai Virk,1
+LED-4B57476F,2024-10-08,6003,Office Supplies,3219.42,0,Amazon Business - Udarsh Lala,1
+LED-556442FA,2024-03-15,6003,Office Supplies,2492.33,0,Staples India - Ekani Gill,1
+LED-CF68129E,2024-06-07,6007,Utilities,3079.54,0,Reliance Jio - Sara Naik,1
+LED-87421FA1,2024-03-08,6003,Office Supplies,3785.21,0,Staples India - Bhavna Trivedi,1
+LED-4370F2AC,2024-08-22,6005,Training & Development,29876.51,0,Coursera - Tarak Trivedi,1
+LED-E0A89482,2024-09-09,6001,Travel Expenses,11642.97,0,Uber - Upma Ahluwalia,1
+LED-CAD970D6,2024-08-14,6008,Professional Fees,50000.0,0,Local Consultant - Ekantika Lanka,0
+LED-064B37F7,2024-01-26,6005,Training & Development,16974.36,0,Udemy Business - Jeremiah Wali,1
+LED-80233D16,2024-01-17,6001,Travel Expenses,6508.11,0,Yatra - Yashoda Walia,1
+LED-1F2AA288,2024-01-26,6006,Marketing Expenses,31697.1,0,Meta Ads - Maya Varghese,1
+LED-550357B9,2024-08-21,6005,Training & Development,24658.1,0,Udemy Business - Ayushman Nagi,1
+LED-48845E82,2024-06-14,6002,Software & Subscriptions,8584.01,0,Slack - Neel Kata,1
+LED-7C62C6E0,2024-05-29,6007,Utilities,4638.15,0,BESCOM - Warjas Borah,1
+LED-1698FB9A,2024-09-25,6006,Marketing Expenses,44224.66,0,Print Agency - Veda Chawla,1
+LED-991C8202,2024-10-19,6001,Travel Expenses,7494.46,0,MakeMyTrip - Udarsh Lala,1
+LED-E7258115,2024-12-18,6002,Software & Subscriptions,11465.04,0,Zoom - Nidra Saha,1
+LED-68BA8E2A,2024-05-12,6007,Utilities,4876.77,0,Reliance Jio - Bhavna Trivedi,1
+LED-205C08A0,2024-10-15,6003,Office Supplies,4005.57,0,Flipkart B2B - Chasmum Kala,1
+LED-B4D2AAE6,2024-11-08,6008,Professional Fees,88225.41,0,KPMG - Edhitha Murty,1
+LED-48718CEA,2024-01-13,6001,Travel Expenses,13644.31,0,MakeMyTrip - Bhavya Naik,1
+LED-EA74EFC9,2024-01-24,6007,Utilities,5854.65,0,BWSSB - Jagrati Kibe,1
+LED-99814E3C,2024-12-19,6001,Travel Expenses,13611.75,0,Yatra - Vedika Tak,1
+LED-817DD60A,2024-01-04,6005,Training & Development,29820.42,0,NASSCOM - Guneet Krishnamurthy,1
+LED-103A76B4,2024-03-30,6007,Utilities,6993.73,0,BESCOM - Dayamai Vala,1
+LED-B4DCD42E,2024-11-26,6008,Professional Fees,84716.51,0,Deloitte - Sai Sankar,1
+LED-80D91F8E,2024-07-30,6006,Marketing Expenses,48508.05,0,Print Agency - Ekansh Chada,1
+LED-B5E583DE,2024-10-11,6005,Training & Development,24326.98,0,NASSCOM - Farhan Bala,1
+LED-3ECFEF91,2024-02-03,6006,Marketing Expenses,57281.41,0,LinkedIn Ads - Bhavini Kibe,1
+LED-C9792B62,2024-11-16,6006,Marketing Expenses,31883.29,0,Print Agency - Niharika Pandya,1
+LED-DB43155F,2024-10-31,6007,Utilities,7701.41,0,Airtel Broadband - Bhavini Kibe,1
+LED-CE2760F1,2024-07-30,6001,Travel Expenses,11855.43,0,IRCTC - Qushi Manne,1
+LED-442BDFC4,2024-04-20,6008,Professional Fees,45661.4,0,McKinsey - Anamika Aurora,1
+LED-F496F093,2024-04-13,6006,Marketing Expenses,41537.25,0,Meta Ads - Dominic Hari,1
+LED-C7CF69B4,2024-09-13,6001,Travel Expenses,9548.21,0,IndiGo - Rudra Rai,1
+LED-1DC8807C,2024-03-14,6005,Training & Development,31304.83,0,NASSCOM - Sai Sankar,1
+LED-D4531F65,2024-01-19,6003,Office Supplies,2412.64,0,Staples India - Farhan Bala,1
+LED-38703140,2024-06-08,6002,Software & Subscriptions,6929.16,0,AWS - Farhan Bala,1
+LED-AAF69D65,2024-08-27,6002,Software & Subscriptions,3465.1,0,Slack - Falguni Golla,1
+LED-2A662489,2024-10-22,6005,Training & Development,21607.7,0,Coursera - Farhan Bala,1
+LED-10493087,2024-04-08,6006,Marketing Expenses,10913.45,0,Google Ads - Jagrati Kibe,1
+LED-590E5E52,2024-05-19,6008,Professional Fees,41986.33,0,Deloitte - Qushi Manne,1
+LED-CDB128EE,2024-10-13,6001,Travel Expenses,14737.49,0,Uber - Dominic Hari,1
+LED-75F4A4C2,2024-05-18,6006,Marketing Expenses,49429.6,0,LinkedIn Ads - Upma Ahluwalia,1
+LED-7C902ACF,2024-02-06,6004,Meals & Entertainment,1691.46,0,Swiggy Business - Bhavna Trivedi,1
+LED-9D7BB546,2024-03-07,6008,Professional Fees,42824.08,0,Deloitte - Upma Ahluwalia,1
+LED-E9E87DF8,2024-02-14,6007,Utilities,4928.43,0,BESCOM - Jeremiah Chatterjee,1
+LED-051987FC,2024-06-08,6008,Professional Fees,79913.54,0,McKinsey - Falguni Golla,1
+LED-0BF92D8B,2024-10-17,6002,Software & Subscriptions,5219.92,0,Zoom - Ekaraj Ghosh,1
+LED-672AF6DF,2024-06-07,6002,Software & Subscriptions,11608.16,0,Zoom - Wriddhish Sabharwal,1
+LED-007571A2,2024-04-24,6008,Professional Fees,101056.69,0,KPMG - Wriddhish Sabharwal,1
+LED-722D1E99,2024-04-03,6006,Marketing Expenses,37348.43,0,Print Agency - Sathvik Lal,0
+LED-960EBD16,2024-09-06,6006,Marketing Expenses,40000.0,0,Print Agency - Ekani Gill,1
+LED-436372A1,2024-08-24,6006,Marketing Expenses,42500.59,0,Print Agency - Dominic Hari,1
+LED-402299FB,2024-02-22,6003,Office Supplies,1162.44,0,Flipkart B2B - Yashoda Walia,1
+LED-F741C57A,2024-06-03,6006,Marketing Expenses,37033.87,0,Meta Ads - Jeremiah Chatterjee,1
+LED-941496AB,2024-11-13,6007,Utilities,3977.02,0,Airtel Broadband - Chaitaly Basak,1
+LED-6FE95BA8,2024-06-23,6007,Utilities,3497.57,0,BESCOM - Sai Sankar,1
+LED-C3223BF8,2024-10-17,6007,Utilities,4578.35,0,BWSSB - Chaitaly Basak,1
+LED-0AF0B79F,2024-12-08,6003,Office Supplies,500000.0,0,Flipkart B2B - Sachi Natarajan,1
+LED-A5DF2654,2024-10-11,6008,Professional Fees,95380.23,0,McKinsey - Chaitaly Basak,1
+LED-937F4250,2024-02-05,6005,Training & Development,20716.16,0,IIM Executive - Fariq Ramesh,1
+LED-7D577844,2024-09-10,6007,Utilities,5858.87,0,Reliance Jio - Falguni Golla,1
+LED-FFD4F7E3,2024-10-24,6004,Meals & Entertainment,2129.71,0,Swiggy Business - Chatresh Kothari,1
+LED-6A6670C5,2024-03-17,6003,Office Supplies,3832.17,0,Flipkart B2B - Vansha Koshy,1
+LED-E5944E94,2024-04-15,6008,Professional Fees,81431.13,0,KPMG - Rushil Bera,1
+LED-8980E49F,2024-06-25,6005,Training & Development,20147.97,0,IIM Executive - Maya Varghese,1
+LED-9532128E,2024-05-30,6007,Utilities,50000.0,0,Airtel Broadband - Upma Hayre,1
+LED-ED8E89E3,2024-05-24,6006,Marketing Expenses,44721.82,0,Meta Ads - Triya Nori,1
+LED-032530A4,2024-12-30,6007,Utilities,6342.79,0,Reliance Jio - Jackson Ghosh,1
+LED-CFDEAB8B,2024-03-29,6004,Meals & Entertainment,1785.83,0,Local Caterer - Jackson Ghosh,1
+LED-3C92E6DC,2024-08-01,6007,Utilities,6574.33,0,Reliance Jio - Triya Nori,1
+LED-2FD67C8D,2024-02-06,6003,Office Supplies,2518.29,0,Staples India - Logan Acharya,1
+LED-F8E785AA,2024-02-13,6007,Utilities,6976.09,0,Airtel Broadband - Arjun Jain,1
+LED-B931F899,2024-08-20,6007,Utilities,5296.4,0,Airtel Broadband - Ekansh Chada,1
+LED-57D0B33D,2024-04-25,6007,Utilities,8112.89,0,Reliance Jio - Saksham Manda,1
+LED-CAFF38AE,2024-12-30,6008,Professional Fees,63459.49,0,KPMG - Vansha Koshy,1
+LED-E2055531,2024-01-20,6006,Marketing Expenses,60831.57,0,Meta Ads - Upma Ahluwalia,0
+LED-0D7DD54F,2024-09-03,6002,Software & Subscriptions,8474.99,0,GitHub - Anamika Aurora,1
+LED-5C66E526,2024-09-21,6005,Training & Development,50000.0,0,IIM Executive - Nisha Merchant,1
+LED-BE6B85E0,2024-10-23,6002,Software & Subscriptions,6838.67,0,GitHub - Ekantika Lanka,1
+LED-71B48070,2024-08-20,6001,Travel Expenses,10846.75,0,IndiGo - Dayamai Vala,1
+LED-F9F55AED,2024-06-29,6006,Marketing Expenses,45089.99,0,Print Agency - Bhavini Kibe,1
+LED-282AB924,2024-12-21,6003,Office Supplies,3470.55,0,Staples India - Priya Dixit,1
+LED-09660FF1,2024-11-18,6005,Training & Development,20697.25,0,Coursera - Maya Varghese,1
+LED-4C7EBD79,2024-11-15,6001,Travel Expenses,33407.1,0,IRCTC - Bhavini Kibe,1
+LED-0EF807D3,2024-05-09,6002,Software & Subscriptions,13141.45,0,Slack - Rudra Rai,1
+LED-1C75BAE5,2024-02-27,6005,Training & Development,37956.57,0,Coursera - Veda Chawla,1
+LED-A970873C,2024-03-30,6008,Professional Fees,90471.77,0,McKinsey - Shivani Khalsa,1
+LED-C90C7B8D,2024-09-27,6008,Professional Fees,80912.08,0,KPMG - Sachi Natarajan,1
+LED-19DAD1A9,2024-03-19,6003,Office Supplies,3108.03,0,Flipkart B2B - Wakeeta Sahni,1
+LED-AF7CE200,2024-08-13,6004,Meals & Entertainment,1776.08,0,Local Caterer - Rushil Bera,1
+LED-B6E85EBB,2024-11-24,6006,Marketing Expenses,27726.49,0,Meta Ads - Jagrati Kibe,1
+LED-373033CF,2024-07-23,6003,Office Supplies,2768.36,0,Amazon Business - Sara Naik,1
+LED-BE7816FB,2024-12-15,6004,Meals & Entertainment,749.14,0,Zomato Corporate - Ekaraj Ghosh,1
+LED-9A7218F3,2024-08-10,6003,Office Supplies,1445416.89,0,Flipkart B2B - Sathvik Lal,0
+LED-868E6387,2024-02-19,6006,Marketing Expenses,47766.35,0,Meta Ads - Yutika Kalita,1
+LED-1C7452F4,2024-06-20,6007,Utilities,4275.22,0,Reliance Jio - Chasmum Kala,1
+LED-34A84846,2024-12-11,6007,Utilities,7360.98,0,BWSSB - Nisha Nigam,1
+LED-3CFF353E,2024-06-21,6004,Meals & Entertainment,948.41,0,Local Caterer - Chaitaly Basak,1
+LED-1A2106FD,2024-02-04,6001,Travel Expenses,24698.22,0,MakeMyTrip - Qushi Manne,1
+LED-4F5ADC95,2024-05-25,6006,Marketing Expenses,42693.42,0,Google Ads - Saksham Manda,1
+LED-6CCF5460,2024-10-31,6002,Software & Subscriptions,10513.04,0,AWS - Niharika Pandya,0
+LED-08826498,2024-02-14,6002,Software & Subscriptions,12041.43,0,AWS - Falguni Golla,1
+LED-98C8A023,2024-12-22,6003,Office Supplies,2587.0,0,Staples India - Yutika Kalita,1
+LED-B9A7E1FB,2024-05-21,6002,Software & Subscriptions,10588.83,0,Zoom - Wriddhish Sabharwal,1
+LED-1318EF44,2024-02-07,6005,Training & Development,24711.19,0,Udemy Business - Isha Suresh,1
+LED-D214DAB7,2024-01-31,6007,Utilities,4741.06,0,Reliance Jio - Yutika Kalita,1
+LED-27AAD89D,2024-09-08,6008,Professional Fees,101207.84,0,Deloitte - Fariq Ramesh,1
+LED-72AB93DC,2024-11-26,6007,Utilities,5978.48,0,Airtel Broadband - Udarsh Lala,1
+LED-C812CC85,2024-11-10,6007,Utilities,2635.41,0,Airtel Broadband - Upma Ahluwalia,1
+LED-10258D28,2024-02-07,6002,Software & Subscriptions,200000.0,0,AWS - Sathvik Lal,0
+LED-E34820DF,2024-11-30,6008,Professional Fees,113122.19,0,KPMG - Ira Upadhyay,1
+LED-833E4A5C,2024-12-24,6005,Training & Development,20308.28,0,Udemy Business - Rushil Bera,1
+LED-E8EAD65B,2024-12-28,6001,Travel Expenses,13424.89,0,Uber - Bhavini Kibe,1
+LED-456D65EB,2024-02-05,6007,Utilities,5741.05,0,BWSSB - Sai Sankar,1
+LED-8583C67F,2024-10-17,6008,Professional Fees,86256.17,0,Deloitte - Rushil Bera,1
+LED-274490C2,2024-01-29,6005,Training & Development,20872.71,0,IIM Executive - Ekani Gill,1
+LED-579BBCA4,2024-02-11,6006,Marketing Expenses,31940.52,0,LinkedIn Ads - Chatresh Kothari,1
+LED-41823379,2024-01-21,6003,Office Supplies,2977.0,0,Flipkart B2B - Vinaya Prashad,1
+LED-AC164255,2024-02-24,6005,Training & Development,33795.47,0,IIM Executive - Bhavya Naik,1
+LED-1807D5B9,2024-04-07,6002,Software & Subscriptions,9304.64,0,Zoom - Arjun Jain,1
+LED-622D6E57,2024-07-18,6004,Meals & Entertainment,200000.0,0,Zomato Corporate - Niharika Pandya,1
+LED-2586CD0A,2024-01-19,6008,Professional Fees,98520.77,0,Deloitte - Ekaraj Ghosh,1
+LED-E373412C,2024-04-18,6007,Utilities,727.19,0,BESCOM - Widisha Balakrishnan,1
+LED-97BE0865,2024-10-23,6008,Professional Fees,107570.38,0,KPMG - Farhan Bala,1
+LED-14C986DC,2024-11-30,6003,Office Supplies,1430384.16,0,Amazon Business - Neel Kata,1
+LED-F70D1284,2024-11-28,6004,Meals & Entertainment,1336.9,0,Local Caterer - Widisha Balakrishnan,1
+LED-522A1ECA,2024-08-21,6005,Training & Development,16602.48,0,Coursera - Sara Naik,1
+LED-F1E36B87,2024-09-11,6002,Software & Subscriptions,4892.76,0,AWS - Warjas Borah,1
+LED-0837346F,2024-08-06,6002,Software & Subscriptions,10785.98,0,Google Workspace - Daksh Mistry,1
+LED-C5E3D4FE,2024-12-16,6006,Marketing Expenses,34387.59,0,Meta Ads - Girindra Varty,1
+LED-248090C7,2024-10-30,6004,Meals & Entertainment,1655.93,0,Swiggy Business - Isha Suresh,1
+LED-E79FCE66,2024-07-31,6005,Training & Development,24648.1,0,Udemy Business - Logan Singhal,1
+LED-26B43EBF,2024-05-04,6003,Office Supplies,3429.34,0,Amazon Business - Jeremiah Wali,1
+LED-910668ED,2024-07-11,6002,Software & Subscriptions,8184.37,0,GitHub - Harshil Nadig,1
+LED-9E8E974F,2024-01-04,6002,Software & Subscriptions,4920.82,0,AWS - Arjun Jain,1
+LED-2E8EECE7,2024-12-21,6005,Training & Development,32472.0,0,IIM Executive - Chaitaly Basak,1
+LED-1B54324E,2024-11-23,6004,Meals & Entertainment,1277.81,0,Swiggy Business - Logan Acharya,1
+LED-5AFA8597,2024-11-08,6004,Meals & Entertainment,799.54,0,Swiggy Business - Tristan Das,1
+LED-E0596954,2024-11-17,6008,Professional Fees,69725.24,0,Deloitte - Nathaniel Ramaswamy,1
+LED-3D931A50,2024-10-12,6007,Utilities,7251.14,0,BESCOM - Yashoda Walia,0
+LED-864EA3D8,2024-07-04,6002,Software & Subscriptions,10040.53,0,GitHub - Nidra Saha,1
+LED-75CF698F,2024-11-16,6004,Meals & Entertainment,1343.11,0,Zomato Corporate - Rudra Rai,1
+LED-414704D1,2024-03-17,6004,Meals & Entertainment,1342.83,0,Swiggy Business - Sara Naik,1
+LED-A10500BF,2024-12-09,6003,Office Supplies,2710.53,0,Staples India - Edhitha Murty,0
+LED-70280089,2024-08-10,6005,Training & Development,40575.61,0,Udemy Business - Sai Virk,1
+LED-460C6DBF,2024-01-27,6001,Travel Expenses,13374.97,0,MakeMyTrip - Ekansh Chada,1
+LED-B16B3A00,2024-09-20,6001,Travel Expenses,13548.15,0,IndiGo - Ayushman Nagi,1
+LED-BC638ADF,2024-04-11,6006,Marketing Expenses,52363.4,0,Print Agency - Omisha Kadakia,1
+LED-ECA8A30D,2024-04-26,6002,Software & Subscriptions,8573.09,0,Slack - Oviya Mistry,1
+LED-73FF7A3F,2024-04-22,6004,Meals & Entertainment,500000.0,0,Zomato Corporate - Tristan Das,1
+LED-46326393,2024-11-08,6003,Office Supplies,2823.29,0,Staples India - Jackson Ghosh,1
+LED-EB46D8BD,2024-04-09,6003,Office Supplies,2935.56,0,Amazon Business - Anamika Aurora,1
+LED-CA8673D5,2024-01-17,6006,Marketing Expenses,39553.33,0,Google Ads - Vinaya Prashad,1
+LED-4CDF835E,2024-08-26,6003,Office Supplies,3654.87,0,Staples India - Veda Chawla,1
+LED-D47BF380,2024-11-05,6004,Meals & Entertainment,1523.38,0,Zomato Corporate - Dayamai Vala,0
+LED-D13B8ED9,2024-10-10,6003,Office Supplies,3659.38,0,Flipkart B2B - Udarsh Lala,1
+LED-66E699C2,2024-10-29,6008,Professional Fees,78062.8,0,KPMG - Tristan Das,1
+LED-82FBC992,2024-05-06,6001,Travel Expenses,12283.09,0,IndiGo - Veda Chawla,1
+LED-B8F38076,2024-03-17,6004,Meals & Entertainment,600.81,0,Local Caterer - Garima Bansal,1
+LED-C734BAEA,2024-08-28,6001,Travel Expenses,15298.78,0,MakeMyTrip - Charita Bhakta,0
+LED-DF52EFAC,2024-09-02,6007,Utilities,5519.73,0,BWSSB - Neel Kata,1
+LED-09513C3E,2024-05-03,6008,Professional Fees,103952.24,0,Local Consultant - Qabil Badami,1
+LED-9A894BC1,2024-07-02,6004,Meals & Entertainment,196.69,0,Swiggy Business - Tristan Das,1
+LED-DEE17AB2,2024-12-08,6001,Travel Expenses,19518.15,0,IndiGo - Chatresh Kothari,1
+LED-B0EE9F1A,2024-08-25,6001,Travel Expenses,11497.48,0,IndiGo - Ekansh Chada,1
+LED-2DA28062,2024-11-16,6003,Office Supplies,3997.36,0,Amazon Business - Girindra Varty,1
+LED-F9C221A2,2024-12-19,6002,Software & Subscriptions,5504.23,0,Zoom - Vansha Koshy,1
+LED-F2A66230,2024-12-23,6007,Utilities,5919.16,0,Reliance Jio - Priya Dixit,1
+LED-8180347A,2024-02-11,6004,Meals & Entertainment,1025.96,0,Local Caterer - Bhavini Kibe,1
+LED-07F4990C,2024-02-26,6006,Marketing Expenses,32514.77,0,Meta Ads - Panini Grewal,0
+LED-E3BD78C7,2024-07-06,6001,Travel Expenses,18890.51,0,IRCTC - Tarak Trivedi,1
+LED-45369003,2024-06-20,6004,Meals & Entertainment,1414.19,0,Swiggy Business - Warjas Borah,1
+LED-358FBC8F,2024-04-25,6004,Meals & Entertainment,1597.84,0,Local Caterer - Sai Sankar,1
+LED-83EA67EA,2024-01-28,6007,Utilities,200000.0,0,Reliance Jio - Rudra Rai,1
+LED-2D4B0144,2024-12-29,6002,Software & Subscriptions,9189.64,0,Zoom - Arjun Jain,1
+LED-ED083B42,2024-12-10,6008,Professional Fees,83610.05,0,McKinsey - Priya Dixit,1
+LED-0A434183,2024-02-11,6008,Professional Fees,88759.06,0,Deloitte - Bhavya Naik,1
+LED-29B3EC19,2024-03-25,6002,Software & Subscriptions,13768.2,0,AWS - Bhavna Trivedi,1
+LED-901C675A,2024-04-14,6008,Professional Fees,78617.15,0,KPMG - Nisha Merchant,1
+LED-43026E66,2024-12-15,6005,Training & Development,26508.24,0,IIM Executive - Ira Upadhyay,1
+LED-5FBD606D,2024-08-15,6006,Marketing Expenses,52607.85,0,Print Agency - Ekantika Lanka,1
+LED-0F5C6BC4,2024-01-12,6004,Meals & Entertainment,1997.49,0,Swiggy Business - Priya Dixit,1
+LED-47F661AF,2024-10-23,6006,Marketing Expenses,54244.36,0,Print Agency - Farhan Bala,1
+LED-1117319C,2024-08-22,6008,Professional Fees,95329.53,0,Local Consultant - Isha Suresh,1
+LED-E74AF6A5,2024-04-26,6003,Office Supplies,1971.3,0,Amazon Business - Guneet Krishnamurthy,1
+LED-70052665,2024-05-25,6003,Office Supplies,4470.09,0,Amazon Business - Sara Naik,1
+LED-E72F857D,2024-10-01,6003,Office Supplies,1968.29,0,Flipkart B2B - Tarak Trivedi,1
+LED-1B192F4D,2024-02-29,6003,Office Supplies,3000.0,0,Staples India - Shivani Khalsa,1
+LED-A57542C4,2024-05-13,6003,Office Supplies,2321.15,0,Amazon Business - Bhavini Kibe,1
+LED-1964BBF7,2024-06-25,6001,Travel Expenses,11769.1,0,IRCTC - Triya Nori,1
+LED-C030AAD3,2024-06-03,6003,Office Supplies,3295.89,0,Flipkart B2B - Upma Ahluwalia,1
+LED-2A558FEF,2024-08-22,6008,Professional Fees,87712.57,0,KPMG - Girindra Varty,1
+LED-66A9609D,2024-08-30,6006,Marketing Expenses,45063.05,0,LinkedIn Ads - Vansha Koshy,1
+LED-791435B3,2024-12-18,6008,Professional Fees,118729.07,0,McKinsey - Nisha Merchant,1
+LED-3261D674,2024-10-09,6003,Office Supplies,3408.18,0,Flipkart B2B - Widisha Balakrishnan,1
+LED-461FD6FF,2024-07-01,6004,Meals & Entertainment,1390.13,0,Zomato Corporate - Girindra Varty,1
+LED-F5C28216,2024-09-26,6004,Meals & Entertainment,1933.84,0,Local Caterer - Chameli Swaminathan,1
+LED-2AE076B6,2024-10-02,6001,Travel Expenses,16282.09,0,MakeMyTrip - Vinaya Prashad,1
+LED-BC438805,2024-09-08,6007,Utilities,3158.59,0,Airtel Broadband - Chatresh Kothari,1
+LED-1CC0E722,2024-07-22,6001,Travel Expenses,14150.64,0,IRCTC - Ekansh Venkatesh,1
+LED-4500C958,2024-01-07,6007,Utilities,6051.76,0,Reliance Jio - Anamika Aurora,1
+LED-387D8957,2024-04-20,6008,Professional Fees,72858.48,0,Deloitte - Guneet Krishnamurthy,1
+LED-65FDD299,2024-03-24,6008,Professional Fees,113016.96,0,McKinsey - Charita Bhakta,1
+LED-324203C3,2024-11-02,6003,Office Supplies,2864.95,0,Flipkart B2B - Charita Bhakta,1
+LED-C2615EF7,2024-02-03,6008,Professional Fees,83013.83,0,McKinsey - Maya Varghese,1
+LED-37884813,2024-07-28,6002,Software & Subscriptions,7584.63,0,AWS - Yutika Kalita,1
+LED-E5E00FBA,2024-08-24,6003,Office Supplies,3014.02,0,Flipkart B2B - Charita Bhakta,0
+LED-7D4216E6,2024-05-28,6003,Office Supplies,2013.35,0,Amazon Business - Vinaya Prashad,0
+LED-BD9C5742,2024-10-13,6005,Training & Development,14199.62,0,IIM Executive - Maya Varghese,1
+LED-50E5EB9A,2024-05-14,6001,Travel Expenses,17740.22,0,Yatra - Niharika Pandya,1
+LED-F09464E8,2024-08-01,6002,Software & Subscriptions,5967.29,0,Slack - Ekantika Lanka,1
+LED-94DAF5CC,2024-05-21,6001,Travel Expenses,8430.99,0,MakeMyTrip - Mitesh Saraf,1
+LED-9EF4ACDF,2024-10-16,6006,Marketing Expenses,14159.32,0,Print Agency - Falguni Golla,1
+LED-006D7FB1,2024-09-19,6002,Software & Subscriptions,6466.49,0,Slack - Ekantika Lanka,1
+LED-B6142C01,2024-01-30,6003,Office Supplies,1809.22,0,Flipkart B2B - Sathvik Lal,1
+LED-BD5D3463,2024-01-28,6006,Marketing Expenses,59704.18,0,Google Ads - Harshil Nadig,1
+LED-A4F2E8D2,2024-05-29,6001,Travel Expenses,15635.34,0,IRCTC - Chasmum Kala,1
+LED-3C38DC27,2024-04-03,6004,Meals & Entertainment,1190.33,0,Local Caterer - Ekansh Venkatesh,1
+LED-4ED7D200,2024-12-16,6006,Marketing Expenses,67029.23,0,LinkedIn Ads - Yatan Chacko,1
+LED-D404764D,2024-10-23,6002,Software & Subscriptions,10356.24,0,GitHub - Sai Virk,1
+LED-BFA6B832,2024-05-24,6003,Office Supplies,2707.65,0,Flipkart B2B - Upma Hayre,1
+LED-5A36F40A,2024-02-22,6006,Marketing Expenses,10007.13,0,Google Ads - Tristan Das,1
+LED-BAC45A98,2024-11-10,6004,Meals & Entertainment,2530.92,0,Local Caterer - Daksh Mistry,1
+LED-BA43AA54,2024-08-23,6002,Software & Subscriptions,4665.03,0,Zoom - Ekaraj Ghosh,1
+LED-16F8FCE9,2024-06-27,6001,Travel Expenses,6076.56,0,IndiGo - Logan Acharya,1
+LED-082AC8B3,2024-03-29,6008,Professional Fees,104541.69,0,McKinsey - Harshil Nadig,1
+LED-D25D8E87,2024-12-21,6004,Meals & Entertainment,2597.89,0,Swiggy Business - Logan Singhal,1
+LED-B281EB2F,2024-03-07,6003,Office Supplies,4245.85,0,Staples India - Guneet Krishnamurthy,1
+LED-475A0FD5,2024-09-04,6002,Software & Subscriptions,9353.38,0,AWS - Dominic Hari,1
+LED-A24B88A8,2024-12-03,6002,Software & Subscriptions,9427.41,0,AWS - Vinaya Prashad,1
+LED-6C294B21,2024-01-23,6002,Software & Subscriptions,50000.0,0,Slack - Ekantika Lanka,1
+LED-CD9CFDA0,2024-04-12,6004,Meals & Entertainment,1841.52,0,Local Caterer - Logan Singhal,1
+LED-6AACF0E6,2024-05-22,6002,Software & Subscriptions,8674.86,0,Google Workspace - Niharika Pandya,1
+LED-0CA14C6E,2024-11-09,6003,Office Supplies,3093.78,0,Flipkart B2B - Chasmum Kala,1
+LED-BFD831A3,2024-01-08,6002,Software & Subscriptions,7849.78,0,GitHub - Warjas Borah,1
+LED-25B30C85,2024-10-02,6005,Training & Development,129401.2,0,Udemy Business - Bhavya Naik,1
+LED-4B8CEDC9,2024-12-23,6008,Professional Fees,73263.8,0,McKinsey - Rudra Rai,1
+LED-462915B9,2024-07-13,6003,Office Supplies,1476.34,0,Amazon Business - Jeremiah Chatterjee,1
+LED-79794359,2024-06-09,6007,Utilities,4852.49,0,BESCOM - Oviya Mistry,1
+LED-5CCD5083,2024-07-03,6003,Office Supplies,2110.27,0,Amazon Business - Farhan Bala,1
+LED-DA78FFC8,2024-09-09,6002,Software & Subscriptions,5351.39,0,Slack - Widisha Balakrishnan,1
+LED-C6ECD674,2024-04-25,6005,Training & Development,26349.21,0,IIM Executive - Ekansh Chada,0
+LED-14E17D0B,2024-08-31,6004,Meals & Entertainment,2126.4,0,Swiggy Business - Pushti Varkey,1
+LED-1673A9A7,2024-12-10,6001,Travel Expenses,15305.94,0,IndiGo - Fariq Ramesh,1
+LED-402AC3E2,2024-03-14,6002,Software & Subscriptions,4230.8,0,AWS - Farhan Bala,1
+LED-4F1AFED9,2024-02-03,6002,Software & Subscriptions,5624.89,0,Google Workspace - Chaitaly Basak,1
+LED-A755505E,2024-07-25,6004,Meals & Entertainment,1923.35,0,Local Caterer - Dayamai Vala,1
+LED-7CDBA8F3,2024-11-25,6005,Training & Development,17631.34,0,NASSCOM - Edhitha Murty,1
+LED-2671E006,2024-09-18,6007,Utilities,4663.05,0,BWSSB - Ekantika Lanka,1
+LED-B2800128,2024-09-07,6002,Software & Subscriptions,9320.13,0,Slack - Jeremiah Chatterjee,1
+LED-A4F2FEAC,2024-01-28,6001,Travel Expenses,8513.96,0,MakeMyTrip - Harshil Nadig,1
+LED-3D21B611,2024-11-05,6003,Office Supplies,3094.84,0,Amazon Business - Niharika Pandya,1
+LED-04A98F4C,2024-12-04,6002,Software & Subscriptions,4798.34,0,AWS - Maya Varghese,1
+LED-87B47860,2024-12-04,6004,Meals & Entertainment,1229.38,0,Zomato Corporate - Wriddhish Sabharwal,0
+LED-369023A2,2024-01-17,6006,Marketing Expenses,43837.38,0,Meta Ads - Sathvik Lal,1
+LED-B9F3A14E,2024-07-11,6008,Professional Fees,41768.15,0,McKinsey - Rushil Bera,1
+LED-6A08BB74,2024-12-03,6003,Office Supplies,3396.43,0,Flipkart B2B - Neel Kata,0
+LED-5727B84A,2024-03-09,6008,Professional Fees,79528.69,0,Local Consultant - Yatan Chacko,1
+LED-103B2373,2024-12-11,6002,Software & Subscriptions,9325.98,0,GitHub - Arjun Jain,1
+LED-E113372C,2024-10-14,6008,Professional Fees,85373.94,0,Local Consultant - Upma Ahluwalia,1
+LED-CAD6B48B,2024-09-10,6007,Utilities,7046.21,0,Reliance Jio - Panini Grewal,1
+LED-68C095E6,2024-06-13,6006,Marketing Expenses,50000.0,0,LinkedIn Ads - Udarsh Lala,1
+LED-F38BD088,2024-11-16,6006,Marketing Expenses,34847.13,0,Meta Ads - Sai Virk,1
+LED-7BDEA041,2024-07-29,6006,Marketing Expenses,41467.57,0,LinkedIn Ads - Pushti Varkey,1
+LED-0B32E8E3,2024-11-27,6004,Meals & Entertainment,1744.48,0,Swiggy Business - Mitesh Saraf,1
+LED-C75B5795,2024-06-21,6005,Training & Development,25366.45,0,Coursera - Warjas Borah,1
+LED-29FBC8AB,2024-12-02,6001,Travel Expenses,12146.13,0,IndiGo - Isha Suresh,1
+LED-5BB159FD,2024-01-11,6007,Utilities,3947.01,0,Reliance Jio - Ekansh Venkatesh,1
+LED-E281BA8D,2024-10-19,6006,Marketing Expenses,32045.19,0,Print Agency - Ira Upadhyay,1
+LED-29EEFC57,2024-12-19,6008,Professional Fees,46337.47,0,Deloitte - Qabil Badami,0
+LED-07121FB3,2024-11-10,6006,Marketing Expenses,60994.92,0,Google Ads - Edhitha Murty,1
+LED-3CA8276A,2024-10-01,6008,Professional Fees,50147.28,0,Deloitte - Vinaya Prashad,1
+LED-5988C6EA,2024-04-25,6005,Training & Development,19803.21,0,IIM Executive - Sara Naik,1
+LED-93988AC9,2024-06-21,6002,Software & Subscriptions,6275.82,0,GitHub - Garima Bansal,1
+LED-FD78A8C0,2024-04-17,6008,Professional Fees,101478.19,0,Local Consultant - Nidra Saha,1
+LED-9B47B7A4,2024-12-05,6005,Training & Development,22787.88,0,IIM Executive - Maya Varghese,0
+LED-267D078B,2024-11-15,6007,Utilities,6871.61,0,Reliance Jio - Charita Bhakta,1
+LED-0A633711,2024-11-17,6003,Office Supplies,2393.86,0,Staples India - Jeremiah Wali,1
+LED-011276EA,2024-12-04,6008,Professional Fees,86695.86,0,KPMG - Bhavini Kibe,1
+LED-E06D5A31,2024-10-16,6005,Training & Development,18734.9,0,IIM Executive - Wriddhish Sabharwal,1
+LED-386C4CDE,2024-08-24,6004,Meals & Entertainment,2465.32,0,Zomato Corporate - Farhan Bala,1
+LED-60B1A917,2024-06-12,6007,Utilities,3218.6,0,BWSSB - Maya Varghese,1
+LED-BF54AB6F,2024-05-26,6007,Utilities,5464.73,0,Reliance Jio - Jagrati Kibe,0
+LED-3079F1C6,2024-05-02,6004,Meals & Entertainment,1785.2,0,Zomato Corporate - Falguni Golla,1
+LED-D5B804FD,2024-08-25,6004,Meals & Entertainment,1686.21,0,Zomato Corporate - Niharika Pandya,1
+LED-315F5FD7,2024-03-22,6001,Travel Expenses,11332.96,0,Yatra - Pushti Varkey,1
+LED-411DF39C,2024-11-25,6005,Training & Development,24026.34,0,Udemy Business - Sathvik Lal,1
+LED-17C62B80,2024-02-12,6001,Travel Expenses,12157.72,0,MakeMyTrip - Arjun Jain,0
+LED-08375775,2024-12-09,6007,Utilities,4779.5,0,Reliance Jio - Warjas Borah,1
+LED-8C3E617F,2024-02-27,6003,Office Supplies,3867.49,0,Staples India - Krish Bedi,1
+LED-35F3325D,2024-02-16,6005,Training & Development,41578.92,0,IIM Executive - Logan Singhal,1
+LED-A889F330,2024-04-30,6006,Marketing Expenses,33310.1,0,Print Agency - Qushi Manne,1
+LED-728F5831,2024-04-19,6002,Software & Subscriptions,4712.47,0,Google Workspace - Nisha Merchant,1
+LED-68204745,2024-09-08,6005,Training & Development,24337.88,0,Coursera - Tristan Das,1
+LED-3CD48907,2024-08-31,6006,Marketing Expenses,70956.51,0,Print Agency - Dominic Hari,1
+LED-DCBE9C3E,2024-07-07,6006,Marketing Expenses,30355.91,0,Print Agency - Nisha Merchant,1
+LED-0E323558,2024-12-19,6001,Travel Expenses,17900.82,0,MakeMyTrip - Chameli Swaminathan,0
+LED-DAE9B53E,2024-06-07,6005,Training & Development,37582.76,0,IIM Executive - Sachi Natarajan,1
+LED-F70388F8,2024-05-01,6002,Software & Subscriptions,6671.39,0,GitHub - Sai Virk,1
+LED-A04FAACE,2024-06-03,6007,Utilities,5853.47,0,Reliance Jio - Upma Hayre,1
+LED-9AC7BEB7,2024-08-12,6004,Meals & Entertainment,2232.78,0,Swiggy Business - Maya Varghese,1
+LED-E71C6CDC,2024-02-11,6001,Travel Expenses,10635.14,0,IRCTC - Tristan Das,1
+LED-A6E65F1F,2024-08-04,6007,Utilities,4694.63,0,Reliance Jio - Ekantika Lanka,1
+LED-D4E21E88,2024-06-29,6005,Training & Development,20637.39,0,Coursera - Ayushman Nagi,1
+LED-295B2EF1,2024-12-21,6006,Marketing Expenses,157814.82,0,Print Agency - Jeremiah Wali,1
+LED-099BAEFC,2024-01-02,6008,Professional Fees,64417.34,0,KPMG - Nathaniel Ramaswamy,1
+LED-2A89057B,2024-02-26,6006,Marketing Expenses,25312.72,0,Meta Ads - Guneet Krishnamurthy,1
+LED-F9ED083F,2024-08-19,6007,Utilities,5051.13,0,Reliance Jio - Logan Acharya,1
+LED-0B1E186B,2024-12-17,6005,Training & Development,19225.2,0,Udemy Business - Harshil Nadig,1
+LED-1E92750D,2024-07-31,6004,Meals & Entertainment,1605.2,0,Swiggy Business - Bhavna Trivedi,1
+LED-017C07EA,2024-01-12,6004,Meals & Entertainment,799.85,0,Swiggy Business - Yutika Kalita,1
+LED-CF601354,2024-08-24,6004,Meals & Entertainment,1648.9,0,Swiggy Business - Udarsh Lala,1
+LED-9DE4B546,2024-11-12,6001,Travel Expenses,15000.7,0,IndiGo - Yatan Chacko,1
+LED-B569986E,2024-03-28,6002,Software & Subscriptions,3215.03,0,Slack - Shivani Khalsa,1
+LED-82748FAD,2024-12-10,6007,Utilities,5561.08,0,BWSSB - Upma Hayre,1
+LED-D01E8738,2024-05-27,6004,Meals & Entertainment,2052.45,0,Zomato Corporate - Jagrati Kibe,1
+LED-A752D0AC,2024-11-03,6007,Utilities,3185.54,0,Airtel Broadband - Logan Acharya,1
+LED-CDDC7BCD,2024-07-28,6007,Utilities,7508.86,0,Airtel Broadband - Bhavya Naik,1
+LED-F4B880B2,2024-11-12,6005,Training & Development,28142.64,0,Udemy Business - Priya Dixit,1
+LED-F253AF26,2024-01-06,6008,Professional Fees,63079.72,0,Deloitte - Anamika Aurora,1
+LED-90E31984,2024-07-15,6004,Meals & Entertainment,1474.9,0,Local Caterer - Krish Bedi,1
+LED-0244C2B6,2024-02-18,6005,Training & Development,29187.45,0,Coursera - Falguni Golla,1
+LED-1BC1574E,2024-06-30,6004,Meals & Entertainment,1534.2,0,Zomato Corporate - Ekani Gill,1
+LED-E690886D,2024-05-09,6001,Travel Expenses,13939.52,0,MakeMyTrip - Falguni Golla,1
+LED-F9CC4C5B,2024-03-08,6007,Utilities,3618.99,0,Reliance Jio - Maya Varghese,1
+LED-91D2DD86,2024-03-27,6003,Office Supplies,3152.42,0,Amazon Business - Widisha Balakrishnan,1
+LED-2321023C,2024-06-11,6003,Office Supplies,1727.66,0,Staples India - Wriddhish Sabharwal,1
+LED-F4F79A43,2024-06-09,6005,Training & Development,25000.0,0,Coursera - Nisha Merchant,0
+LED-775DEC3E,2024-08-08,6005,Training & Development,18220.69,0,NASSCOM - Edhitha Murty,1
+LED-90065B14,2024-08-11,6005,Training & Development,19483.53,0,NASSCOM - Udarsh Lala,1
+LED-A4EE2564,2024-12-02,6003,Office Supplies,4112.48,0,Flipkart B2B - Arjun Jain,1
+LED-C452038B,2024-01-28,6004,Meals & Entertainment,1991.09,0,Swiggy Business - Sara Naik,1
+LED-C276C837,2024-12-27,6005,Training & Development,29568.54,0,Udemy Business - Ekantika Lanka,1
+LED-ECB2A4AA,2024-07-01,6001,Travel Expenses,8067.67,0,IndiGo - Edhitha Murty,1
+LED-7CC58091,2024-02-27,6008,Professional Fees,72406.2,0,Local Consultant - Arjun Jain,1
+LED-8B012221,2024-04-14,6006,Marketing Expenses,54557.17,0,Meta Ads - Logan Singhal,1
+LED-8784FF7A,2024-10-25,6005,Training & Development,26062.88,0,Udemy Business - Yatan Chacko,1
+LED-FCA43A20,2024-02-09,6003,Office Supplies,5087.4,0,Amazon Business - Nidra Saha,1
+LED-06D4C927,2024-05-25,6006,Marketing Expenses,44719.81,0,Meta Ads - Qabil Badami,1
+LED-D35EAD14,2024-10-29,6007,Utilities,5288.07,0,Reliance Jio - Logan Singhal,1
+LED-0772BFEF,2024-02-11,6003,Office Supplies,2721.8,0,Staples India - Isha Suresh,1
+LED-C83DD4C2,2024-10-31,6008,Professional Fees,83204.98,0,McKinsey - Sai Sankar,1
+LED-06446A00,2024-10-18,6008,Professional Fees,76340.72,0,McKinsey - Widisha Balakrishnan,1
+LED-13013DF5,2024-02-06,6006,Marketing Expenses,48497.3,0,Meta Ads - Bhavna Trivedi,1
+LED-47CB0F88,2024-05-10,6002,Software & Subscriptions,10296.09,0,Zoom - Yutika Kalita,0
+LED-017887E5,2024-03-24,6001,Travel Expenses,9170.44,0,Yatra - Chatresh Kothari,1
+LED-D83CC160,2024-06-01,6003,Office Supplies,1801.89,0,Staples India - Bhavna Trivedi,0
+LED-27F84B20,2024-12-06,6003,Office Supplies,1347.42,0,Amazon Business - Guneet Krishnamurthy,1
+LED-4C7C4AC4,2024-08-16,6004,Meals & Entertainment,1728.6,0,Zomato Corporate - Ekansh Venkatesh,1
+LED-D85350E1,2024-08-04,6007,Utilities,3344.95,0,BESCOM - Damini Jhaveri,1
+LED-865FF292,2024-02-17,6007,Utilities,5000.0,0,BWSSB - Nathaniel Ramaswamy,1
+LED-26F4D54B,2024-12-17,6004,Meals & Entertainment,1674.86,0,Local Caterer - Wriddhish Sabharwal,1
+LED-A301478E,2024-08-27,6002,Software & Subscriptions,13983.2,0,Slack - Nidra Saha,1
+LED-163D6FBA,2024-12-16,6003,Office Supplies,2994.54,0,Staples India - Maya Varghese,1
+LED-0400B380,2024-10-18,6007,Utilities,5000.0,0,Reliance Jio - Farhan Bala,1
+LED-494A686C,2024-08-05,6002,Software & Subscriptions,8196.39,0,GitHub - Widisha Balakrishnan,1
+LED-CDC9E5E7,2024-05-10,6005,Training & Development,24258.33,0,NASSCOM - Udarsh Srinivasan,1
+LED-C1D3F6A7,2024-04-01,6002,Software & Subscriptions,10205.78,0,Zoom - Ira Upadhyay,1
+LED-CC6A8F14,2024-12-26,6002,Software & Subscriptions,7303.34,0,Zoom - Widisha Balakrishnan,1
+LED-3A959B77,2024-06-23,6008,Professional Fees,86417.42,0,McKinsey - Ekansh Chada,1
+LED-51B2948D,2024-11-05,6003,Office Supplies,3289.53,0,Staples India - Vedika Tak,1
+LED-A13B28D4,2024-01-03,6007,Utilities,3997.86,0,BESCOM - Jeremiah Chatterjee,1
+LED-480043D6,2024-12-20,6008,Professional Fees,103809.02,0,Local Consultant - Yatan Chacko,1
+LED-0DA27755,2024-11-12,6008,Professional Fees,75800.97,0,McKinsey - Chameli Swaminathan,1
+LED-144C62C8,2024-02-14,6007,Utilities,3866.38,0,Reliance Jio - Sai Virk,1
+LED-C296A53F,2024-12-22,6002,Software & Subscriptions,9287.62,0,AWS - Bhavya Naik,1
+LED-00C55C5D,2024-11-28,6008,Professional Fees,58436.77,0,KPMG - Jagrati Kibe,1
+LED-AEB84D25,2024-06-03,6004,Meals & Entertainment,1512.68,0,Swiggy Business - Ekaraj Ghosh,1
+LED-78EDEA52,2024-02-29,6007,Utilities,4986.32,0,BESCOM - Ekantika Lanka,1
+LED-1EE2FFD0,2024-01-11,6008,Professional Fees,106061.49,0,Local Consultant - Omisha Kadakia,1
+LED-FF60F19B,2024-10-18,6004,Meals & Entertainment,1713.61,0,Zomato Corporate - Mitesh Saraf,1
+LED-767D77DC,2024-02-22,6006,Marketing Expenses,39699.68,0,Meta Ads - Sara Naik,1
+LED-096C6DF5,2024-10-23,6007,Utilities,6226.65,0,BWSSB - Jackson Ghosh,1
+LED-DCCF6DD0,2024-07-23,6001,Travel Expenses,17004.75,0,IndiGo - Priya Dixit,1
+LED-2E72F335,2024-12-31,6008,Professional Fees,50000.0,0,KPMG - Udarsh Lala,1
+LED-34193534,2024-05-17,6006,Marketing Expenses,40124.23,0,Meta Ads - Bhavini Kibe,1
+LED-B54CAB6E,2024-11-14,6002,Software & Subscriptions,4851.59,0,Zoom - Ekantika Lanka,1
+LED-15B25A32,2024-03-23,6007,Utilities,3402.33,0,BESCOM - Saksham Manda,1
+LED-3F997BC8,2024-04-28,6006,Marketing Expenses,36337.3,0,Print Agency - Ekantika Lanka,1
+LED-37CD51C1,2024-05-30,6008,Professional Fees,65371.71,0,KPMG - Dayamai Vala,1
+LED-6685C3C6,2024-03-23,6006,Marketing Expenses,37756.34,0,Print Agency - Charita Bhakta,1
+LED-58ECA313,2024-03-29,6008,Professional Fees,81359.6,0,KPMG - Chatresh Kothari,1
+LED-CECA46E5,2024-09-09,6002,Software & Subscriptions,9271.26,0,Zoom - Arjun Jain,1
+LED-9DFCADCD,2024-07-02,6001,Travel Expenses,11746.2,0,MakeMyTrip - Triya Nori,0
+LED-3A0F542B,2024-01-17,6003,Office Supplies,3437.85,0,Flipkart B2B - Ayushman Nagi,1
+LED-99293E91,2024-04-26,6002,Software & Subscriptions,8154.74,0,GitHub - Jackson Ghosh,1
+LED-A968AC3D,2024-06-30,6005,Training & Development,10184.0,0,NASSCOM - Arjun Jain,1
+LED-6CA9120E,2024-09-20,6003,Office Supplies,2154.6,0,Flipkart B2B - Damini Jhaveri,1
+LED-AEF66384,2024-02-26,6008,Professional Fees,76541.9,0,Local Consultant - Sara Naik,1
+LED-26D28D4E,2024-01-22,6002,Software & Subscriptions,5096.73,0,GitHub - Udarsh Lala,1
+LED-EABE36CB,2024-03-21,6004,Meals & Entertainment,1769.97,0,Zomato Corporate - Logan Singhal,1
+LED-F3FC7845,2024-03-19,6008,Professional Fees,116738.02,0,Deloitte - Omisha Kadakia,1
+LED-5B917781,2024-08-12,6002,Software & Subscriptions,10925.03,0,Google Workspace - Harshil Nadig,1
+LED-1EFCAF1D,2024-05-26,6008,Professional Fees,74877.37,0,McKinsey - Mitesh Saraf,0
+LED-AE0CEA3C,2024-07-03,6006,Marketing Expenses,57888.71,0,Print Agency - Damini Jhaveri,1
+LED-7A865422,2024-03-11,6007,Utilities,5223.0,0,Airtel Broadband - Shivani Khalsa,1
+LED-8BE4FC96,2024-01-16,6008,Professional Fees,71909.94,0,McKinsey - Tristan Das,1
+LED-8982F91C,2024-06-22,6002,Software & Subscriptions,6527.83,0,AWS - Farhan Bala,1
+LED-DCF81B3A,2024-01-19,6001,Travel Expenses,10911.11,0,IndiGo - Jackson Ghosh,1
+LED-B690E491,2024-05-31,6001,Travel Expenses,10602.56,0,Uber - Shivani Khalsa,1
+LED-92C47BC4,2024-06-25,6005,Training & Development,191967.11,0,NASSCOM - Jeremiah Wali,1
+LED-03BCB29A,2024-07-25,6003,Office Supplies,3144.52,0,Flipkart B2B - Udarsh Lala,1
+LED-CD1A7E97,2024-11-28,6008,Professional Fees,80073.1,0,McKinsey - Upma Ahluwalia,1
+LED-979C2DE5,2024-10-02,6002,Software & Subscriptions,9048.65,0,AWS - Maya Varghese,1
+LED-AB1E3591,2024-02-17,6005,Training & Development,33929.85,0,Udemy Business - Logan Acharya,1
+LED-8D23032C,2024-01-12,6006,Marketing Expenses,673724.51,0,Google Ads - Farhan Bala,1
+LED-FF2A63A4,2024-08-04,6004,Meals & Entertainment,831.8,0,Zomato Corporate - Sathvik Lal,1
+LED-5D58D4EB,2024-11-17,6006,Marketing Expenses,9352.95,0,LinkedIn Ads - Panini Grewal,1
+LED-23D46CCA,2024-06-01,6002,Software & Subscriptions,10242.37,0,Zoom - Sara Naik,1
+LED-C8BCD94B,2024-10-24,6006,Marketing Expenses,23597.46,0,Google Ads - Ekansh Chada,1
+LED-0A08699A,2024-06-02,6004,Meals & Entertainment,1398.86,0,Zomato Corporate - Ekaraj Ghosh,1
+LED-341CA6EE,2024-07-12,6003,Office Supplies,1946.9,0,Flipkart B2B - Bhavini Kibe,1
+LED-9E03089A,2024-07-03,6006,Marketing Expenses,18376.23,0,Google Ads - Jeremiah Chatterjee,1
+LED-7FED0907,2024-02-17,6007,Utilities,100000.0,0,BESCOM - Pushti Varkey,1
+LED-9CAE6BE1,2024-07-08,6008,Professional Fees,98219.72,0,Deloitte - Vedika Tak,1
+LED-8F5CE740,2024-10-26,6007,Utilities,4135.23,0,Reliance Jio - Chaitaly Basak,1
+LED-2BB31DE2,2024-03-24,6008,Professional Fees,17814.98,0,Local Consultant - Omisha Kadakia,1
+LED-6E656431,2024-12-26,6008,Professional Fees,66890.13,0,KPMG - Arjun Jain,1
+LED-4C78078A,2024-08-30,6004,Meals & Entertainment,1500.0,0,Zomato Corporate - Logan Singhal,1
+LED-35B6AB9B,2024-11-04,6006,Marketing Expenses,22253.06,0,Meta Ads - Triya Nori,1
+LED-56C4FF6F,2024-01-21,6006,Marketing Expenses,42200.32,0,LinkedIn Ads - Logan Singhal,1
+LED-741A9606,2024-06-04,6005,Training & Development,24885.18,0,NASSCOM - Anamika Aurora,1
+LED-359E4F16,2024-08-03,6003,Office Supplies,3000.0,0,Flipkart B2B - Nisha Merchant,1
+LED-E74AD1DE,2024-09-07,6004,Meals & Entertainment,11606.53,0,Swiggy Business - Bhavna Trivedi,1
+LED-10AC2BAE,2024-10-20,6007,Utilities,3540.4,0,BWSSB - Widisha Balakrishnan,1
+LED-B62DA2EE,2024-11-06,6007,Utilities,6794.86,0,BWSSB - Dayamai Vala,1
+LED-74A45D55,2024-12-07,6008,Professional Fees,76195.29,0,Local Consultant - Rudra Rai,1
+LED-84C1E0E7,2024-12-06,6002,Software & Subscriptions,7934.47,0,GitHub - Isha Suresh,1
+LED-62E2CD2B,2024-10-03,6007,Utilities,5000.0,0,Reliance Jio - Oviya Mistry,1
+LED-24B9C02D,2024-03-25,6005,Training & Development,21675.38,0,Coursera - Omisha Kadakia,1
+LED-65DF6796,2024-02-13,6002,Software & Subscriptions,5876.47,0,GitHub - Guneet Krishnamurthy,1
+LED-D200B63F,2024-09-24,6001,Travel Expenses,11377.39,0,Uber - Upma Ahluwalia,1
+LED-C302F29C,2024-12-03,6001,Travel Expenses,18162.15,0,MakeMyTrip - Rudra Rai,1
+LED-20021A12,2024-05-05,6005,Training & Development,14710.74,0,Udemy Business - Ira Upadhyay,1
+LED-C969ACCB,2024-11-06,6002,Software & Subscriptions,4127.45,0,GitHub - Omisha Kadakia,1
+LED-F8F70969,2024-06-23,6008,Professional Fees,115308.09,0,Deloitte - Widisha Balakrishnan,1
+LED-DA9536E9,2024-05-11,6006,Marketing Expenses,37488.12,0,Print Agency - Niharika Pandya,1
+LED-ED2E49CB,2024-03-14,6003,Office Supplies,2397.83,0,Amazon Business - Upma Ahluwalia,1
+LED-363914D8,2024-12-13,6005,Training & Development,32799.29,0,IIM Executive - Shivani Khalsa,1
+LED-20AB5257,2024-12-31,6003,Office Supplies,2454.95,0,Staples India - Isha Suresh,1
+LED-7FCEF5CA,2024-07-30,6006,Marketing Expenses,61912.12,0,Google Ads - Qabil Badami,0
+LED-308C6514,2024-04-13,6002,Software & Subscriptions,9627.02,0,AWS - Yutika Kalita,1
+LED-F0F625D9,2024-09-17,6004,Meals & Entertainment,1280.44,0,Zomato Corporate - Chaitaly Basak,1
+LED-61F9D56A,2024-06-11,6005,Training & Development,41179.81,0,Coursera - Dominic Hari,1
+LED-AAAD4EAE,2024-07-27,6008,Professional Fees,65462.84,0,Deloitte - Warjas Borah,1
+LED-ACA0FEFB,2024-10-11,6002,Software & Subscriptions,9781.03,0,Google Workspace - Damini Jhaveri,1
+LED-786C1B34,2024-02-12,6007,Utilities,5448.94,0,BWSSB - Maya Varghese,1
+LED-CEFD6E9D,2024-10-03,6003,Office Supplies,4171.57,0,Amazon Business - Jagrati Kibe,1
+LED-6A9AD2EF,2024-01-22,6007,Utilities,109848.9,0,BWSSB - Ekaraj Ghosh,1
+LED-3E422AD8,2024-01-31,6003,Office Supplies,3028.8,0,Staples India - Priya Dixit,1
+LED-8BD47EA9,2024-06-28,6005,Training & Development,19349.37,0,IIM Executive - Damini Jhaveri,1
+LED-D722CF6A,2024-03-23,6005,Training & Development,28449.79,0,Coursera - Garima Bansal,1
+LED-05C9BE8A,2024-07-21,6005,Training & Development,19917.13,0,Coursera - Warjas Borah,1
+LED-755DB239,2024-04-17,6005,Training & Development,40100.4,0,IIM Executive - Triya Nori,1
+LED-702BD6D5,2024-05-19,6005,Training & Development,26024.01,0,IIM Executive - Dayamai Vala,1
+LED-23ACE96F,2024-11-02,6004,Meals & Entertainment,1335.61,0,Zomato Corporate - Dayamai Vala,0
+LED-B4D2A647,2024-08-31,6001,Travel Expenses,75718.4,0,Uber - Harshil Nadig,1
+LED-569DE0D9,2024-10-02,6008,Professional Fees,47668.97,0,Local Consultant - Tristan Das,1
+LED-1818730B,2024-12-10,6001,Travel Expenses,8502.19,0,IndiGo - Upasna Kara,1
+LED-18C79CD2,2024-03-31,6006,Marketing Expenses,54404.97,0,Print Agency - Falguni Golla,1
+LED-23438567,2024-07-08,6002,Software & Subscriptions,6423.45,0,Zoom - Upma Hayre,1
+LED-7329E998,2024-01-11,6004,Meals & Entertainment,1028.89,0,Local Caterer - Upma Hayre,1
+LED-C001DEE0,2024-11-10,6004,Meals & Entertainment,1741.49,0,Swiggy Business - Chasmum Kala,1
+LED-3A2B28B8,2024-07-04,6004,Meals & Entertainment,1500.0,0,Zomato Corporate - Daksh Mistry,1
+LED-B30AE499,2024-04-10,6004,Meals & Entertainment,1823.53,0,Swiggy Business - Chameli Swaminathan,1
+LED-42FA8817,2024-10-18,6002,Software & Subscriptions,10390.51,0,Slack - Krish Bedi,1
+LED-6D03CAFE,2024-10-16,6004,Meals & Entertainment,1159.44,0,Local Caterer - Jeremiah Wali,1
+LED-D49A296A,2024-10-28,6003,Office Supplies,1720.37,0,Staples India - Udarsh Srinivasan,1
+LED-DF543C21,2024-09-24,6005,Training & Development,36260.0,0,Udemy Business - Logan Acharya,1
+LED-BF7A72E8,2024-11-10,6001,Travel Expenses,10838.35,0,Uber - Bhavya Naik,1
+LED-B0741265,2024-11-24,6001,Travel Expenses,11097.0,0,IndiGo - Ekansh Chada,1
+LED-0E8BAB84,2024-07-27,6006,Marketing Expenses,55938.33,0,Print Agency - Sara Naik,1
+LED-E2F5D1F8,2024-07-04,6008,Professional Fees,93349.52,0,Local Consultant - Farhan Bala,1
+LED-D275120C,2024-08-03,6001,Travel Expenses,13641.2,0,IRCTC - Daksh Mistry,1
+LED-A2AC60B7,2024-06-20,6007,Utilities,8247.5,0,Airtel Broadband - Vansha Koshy,1
+LED-3F434432,2024-08-04,6004,Meals & Entertainment,1210.42,0,Local Caterer - Niharika Pandya,1
+LED-8460BB82,2024-06-08,6003,Office Supplies,50000.0,0,Amazon Business - Vinaya Prashad,1
+LED-3269C4D1,2024-10-30,6007,Utilities,5085.52,0,BESCOM - Sai Sankar,1
+LED-B3A76800,2024-08-30,6004,Meals & Entertainment,1620.87,0,Swiggy Business - Nisha Nigam,1
+LED-C7958435,2024-02-07,6006,Marketing Expenses,58341.62,0,Google Ads - Sara Naik,1
+LED-3E75B362,2024-10-23,6002,Software & Subscriptions,9218.81,0,Zoom - Omisha Kadakia,1
+LED-3677883F,2024-12-21,6007,Utilities,100000.0,0,Reliance Jio - Neel Kata,0
+LED-9E1BA245,2024-11-08,6001,Travel Expenses,15861.03,0,IRCTC - Omisha Kadakia,1
+LED-8635C8DE,2024-01-27,6001,Travel Expenses,10686.17,0,Uber - Jeremiah Chatterjee,1
+LED-32548040,2024-07-29,6002,Software & Subscriptions,5985.9,0,GitHub - Girindra Varty,1
+LED-13A94DEC,2024-07-15,6001,Travel Expenses,8238.69,0,IndiGo - Tarak Trivedi,1
+LED-76A82335,2024-11-29,6002,Software & Subscriptions,3280.74,0,Slack - Tarak Trivedi,1
+LED-753F4D05,2024-02-25,6006,Marketing Expenses,64674.49,0,Google Ads - Ekansh Chada,1
+LED-947B9F7A,2024-03-05,6004,Meals & Entertainment,1003.56,0,Local Caterer - Warjas Borah,1
+LED-6451F4E3,2024-11-13,6007,Utilities,4668.12,0,BWSSB - Chasmum Kala,1
+LED-918E8E33,2024-03-06,6001,Travel Expenses,11003.47,0,MakeMyTrip - Harshil Nadig,0
+LED-1DB08149,2024-10-25,6006,Marketing Expenses,43688.88,0,LinkedIn Ads - Ekansh Venkatesh,1
+LED-4DC8DF9F,2024-11-04,6008,Professional Fees,99577.69,0,McKinsey - Nisha Merchant,1
+LED-2CC491FB,2024-05-01,6003,Office Supplies,3774.43,0,Staples India - Upma Hayre,1
+LED-10FE0B0C,2024-04-10,6007,Utilities,4125.38,0,Reliance Jio - Sara Naik,1
+LED-532C950A,2024-04-06,6002,Software & Subscriptions,7598.91,0,Slack - Vinaya Prashad,1
+LED-BD3BF37D,2024-11-11,6006,Marketing Expenses,43390.96,0,LinkedIn Ads - Wriddhish Sabharwal,1
+LED-D46E56D9,2024-01-22,6002,Software & Subscriptions,7403.14,0,Zoom - Ayushman Nagi,1
+LED-7261152B,2024-11-15,6004,Meals & Entertainment,2223.31,0,Zomato Corporate - Daksh Mistry,1
+LED-7FFEFA1A,2024-07-23,6007,Utilities,5736.46,0,Airtel Broadband - Ekani Gill,1
+LED-44B8BDE5,2024-07-02,6001,Travel Expenses,12000.0,0,MakeMyTrip - Sai Virk,1
+LED-406774C3,2024-04-09,6005,Training & Development,29971.61,0,IIM Executive - Nisha Merchant,1
+LED-6E7F38FF,2024-04-11,6001,Travel Expenses,16224.51,0,Yatra - Widisha Balakrishnan,0
+LED-1EB2DDE2,2024-10-10,6003,Office Supplies,3162.92,0,Amazon Business - Sathvik Lal,1
+LED-3DEF6127,2024-02-21,6003,Office Supplies,125808.93,0,Amazon Business - Ira Upadhyay,1
+LED-CBB2F840,2024-06-05,6006,Marketing Expenses,44796.26,0,Google Ads - Dominic Hari,1
+LED-3F903C42,2024-11-15,6003,Office Supplies,2413.78,0,Flipkart B2B - Anamika Aurora,1
+LED-52A6E124,2024-03-07,6002,Software & Subscriptions,6731.32,0,Google Workspace - Warjas Borah,1
+LED-1E69DEE4,2024-06-11,6007,Utilities,5879.55,0,Reliance Jio - Ekaraj Ghosh,1
+LED-926765D8,2024-10-27,6001,Travel Expenses,16457.82,0,Uber - Mitesh Saraf,1
+LED-8A18C00F,2024-05-06,6003,Office Supplies,3019.14,0,Amazon Business - Priya Dixit,1
+LED-4F4E3418,2024-02-11,6008,Professional Fees,87411.99,0,KPMG - Logan Acharya,1
+LED-56F023B3,2024-09-17,6002,Software & Subscriptions,12085.32,0,Google Workspace - Udarsh Lala,1
+LED-B771CF64,2024-09-22,6006,Marketing Expenses,42889.04,0,Print Agency - Ekansh Venkatesh,1
+LED-18F4FE1E,2024-08-30,6008,Professional Fees,142440.39,0,Local Consultant - Anamika Aurora,0
+LED-DBF818B3,2024-04-22,6001,Travel Expenses,14035.83,0,Yatra - Garima Bansal,1
+LED-A9B673B2,2024-06-05,6007,Utilities,2358.86,0,Airtel Broadband - Sachi Natarajan,1
+LED-399945B3,2024-05-10,6003,Office Supplies,3678.01,0,Amazon Business - Bhavini Kibe,1
+LED-07D270FE,2024-09-22,6005,Training & Development,27858.69,0,IIM Executive - Wakeeta Sahni,1
+LED-2484D90D,2024-08-06,6008,Professional Fees,110954.07,0,McKinsey - Widisha Balakrishnan,1
+LED-1206A9DE,2024-06-11,6006,Marketing Expenses,48078.18,0,Print Agency - Tristan Das,1
+LED-F67A2DF3,2024-05-15,6008,Professional Fees,76677.06,0,KPMG - Fariq Ramesh,0
+LED-BED3BD15,2024-05-21,6005,Training & Development,15817.76,0,Coursera - Wakeeta Sahni,1
+LED-988267B1,2024-01-20,6002,Software & Subscriptions,7498.34,0,Slack - Logan Singhal,1
+LED-77A68D06,2024-06-03,6006,Marketing Expenses,29793.75,0,LinkedIn Ads - Vinaya Prashad,1
+LED-EA40DED6,2024-11-05,6004,Meals & Entertainment,1238.76,0,Local Caterer - Veda Chawla,1
+LED-A4361960,2024-06-02,6005,Training & Development,29414.34,0,Coursera - Upma Ahluwalia,1
+LED-5915164D,2024-08-29,6007,Utilities,7504.86,0,BESCOM - Girindra Varty,1
+LED-5B219276,2024-04-17,6004,Meals & Entertainment,1677.6,0,Swiggy Business - Krish Bedi,1
+LED-E7E9DD2D,2024-06-23,6008,Professional Fees,51298.81,0,Local Consultant - Chaitaly Basak,1
+LED-37420CBE,2024-04-17,6007,Utilities,5666.9,0,BWSSB - Bhavya Naik,1
+LED-8502A772,2024-10-22,6006,Marketing Expenses,54359.58,0,Google Ads - Niharika Pandya,1
+LED-508458D1,2024-06-22,6008,Professional Fees,65365.21,0,McKinsey - Upma Hayre,1
+LED-3010B34E,2024-10-27,6005,Training & Development,669509.18,0,NASSCOM - Girindra Varty,1
+LED-E267618D,2024-07-14,6006,Marketing Expenses,40176.26,0,Print Agency - Shivani Khalsa,1
+LED-DBCCE810,2024-08-31,6007,Utilities,3822.65,0,Airtel Broadband - Warjas Borah,1
+LED-CD2AADB7,2024-03-28,6005,Training & Development,29862.1,0,Coursera - Saksham Manda,1
+LED-655AAECA,2024-09-07,6001,Travel Expenses,8992.49,0,Uber - Fariq Ramesh,1
+LED-1203A520,2024-05-29,6004,Meals & Entertainment,1688.79,0,Swiggy Business - Bhavna Trivedi,1
+LED-CCC3ED76,2024-09-22,6001,Travel Expenses,99507.91,0,IRCTC - Ekansh Chada,1
+LED-5710B3D3,2024-03-07,6003,Office Supplies,2606.29,0,Staples India - Krish Bedi,1
+LED-F67F99C3,2024-03-07,6007,Utilities,6083.57,0,Airtel Broadband - Warjas Borah,1
+LED-7C7DD63F,2024-11-05,6008,Professional Fees,71052.0,0,KPMG - Jackson Ghosh,1
+LED-39C8464E,2024-12-16,6004,Meals & Entertainment,2277.13,0,Local Caterer - Chaitaly Basak,1
+LED-221D901A,2024-02-02,6003,Office Supplies,2640.33,0,Amazon Business - Vansha Koshy,1
+LED-7403351C,2024-08-23,6006,Marketing Expenses,42696.22,0,Print Agency - Mitesh Saraf,1
+LED-222A5FF8,2024-06-26,6005,Training & Development,31994.43,0,IIM Executive - Chatresh Kothari,1
+LED-BAFAA48F,2024-07-31,6007,Utilities,2872.45,0,Airtel Broadband - Maya Varghese,1
+LED-B774542C,2024-12-03,6008,Professional Fees,37740.59,0,Local Consultant - Jackson Ghosh,1
+LED-479D5F8E,2024-05-02,6007,Utilities,2711.52,0,BESCOM - Qabil Badami,1
+LED-B6484E07,2024-12-23,6005,Training & Development,34469.38,0,Coursera - Veda Chawla,1
+LED-4DFB2C2F,2024-07-07,6007,Utilities,50000.0,0,BESCOM - Edhitha Murty,1
+LED-F7BC56ED,2024-03-25,6007,Utilities,8837.3,0,BWSSB - Isha Suresh,1
+LED-4FEEB688,2024-02-07,6008,Professional Fees,66458.06,0,Deloitte - Widisha Balakrishnan,1
+LED-BFB2A8A6,2024-07-23,6007,Utilities,5276.83,0,Reliance Jio - Wriddhish Sabharwal,0
+LED-4860D6CD,2024-02-28,6001,Travel Expenses,17551.6,0,IRCTC - Neel Kata,1
+LED-098F0882,2024-08-24,6008,Professional Fees,100000.0,0,Local Consultant - Isha Suresh,1
+LED-52B9C86A,2024-05-22,6003,Office Supplies,4855.35,0,Amazon Business - Omisha Kadakia,1
+LED-AEE52934,2024-05-30,6002,Software & Subscriptions,10900.08,0,Google Workspace - Ira Upadhyay,1
+LED-911C7EEE,2024-12-09,6003,Office Supplies,3921.66,0,Staples India - Krish Bedi,1
+LED-3B5AEC51,2024-07-02,6003,Office Supplies,3533.27,0,Amazon Business - Damini Jhaveri,1
+LED-604DC0A8,2024-12-22,6004,Meals & Entertainment,1500.0,0,Zomato Corporate - Neel Kata,1
+LED-48483941,2024-12-19,6002,Software & Subscriptions,6677.15,0,Zoom - Farhan Bala,1
+LED-7EE33500,2024-07-12,6001,Travel Expenses,9054.48,0,MakeMyTrip - Falguni Golla,1
+LED-A2A93510,2024-02-16,6004,Meals & Entertainment,770958.13,0,Swiggy Business - Anamika Aurora,1
+LED-0003ED91,2024-12-08,6004,Meals & Entertainment,50000.0,0,Local Caterer - Dayamai Vala,1
+LED-4D84AE9E,2024-07-31,6003,Office Supplies,2592.09,0,Staples India - Yatan Chacko,1
+LED-6B960563,2024-04-16,6004,Meals & Entertainment,1813.37,0,Local Caterer - Isha Suresh,1
+LED-71119F82,2024-04-19,6002,Software & Subscriptions,10292.73,0,Google Workspace - Pushti Varkey,1
+LED-57082962,2024-11-30,6001,Travel Expenses,12318.26,0,IndiGo - Fariq Ramesh,1
+LED-0B67A87C,2024-02-03,6008,Professional Fees,115460.72,0,KPMG - Vedika Tak,1
+LED-BB14CB60,2024-02-04,6006,Marketing Expenses,26299.73,0,Meta Ads - Tarak Trivedi,1
+LED-B04A4170,2024-12-30,6008,Professional Fees,75352.17,0,Deloitte - Maya Varghese,1
+LED-A9124116,2024-11-03,6005,Training & Development,19623.83,0,Coursera - Yatan Chacko,1
+LED-8EC812CC,2024-03-30,6003,Office Supplies,1320.12,0,Amazon Business - Rushil Bera,1
+LED-F8F1E5CA,2024-06-20,6008,Professional Fees,43022.32,0,Deloitte - Qushi Manne,1
+LED-50E7AD13,2024-10-27,6004,Meals & Entertainment,1445.21,0,Local Caterer - Yutika Kalita,1
+LED-22AE8957,2024-03-04,6001,Travel Expenses,17448.42,0,Uber - Oviya Mistry,1
+LED-208CDAC4,2024-02-10,6004,Meals & Entertainment,1783.87,0,Local Caterer - Pushti Varkey,1
+LED-C7556EE7,2024-03-18,6005,Training & Development,17318.6,0,Udemy Business - Edhitha Murty,1
+LED-2E04A467,2024-11-02,6004,Meals & Entertainment,2334.34,0,Local Caterer - Neel Kata,0
+LED-6FD67634,2024-06-11,6003,Office Supplies,4098.93,0,Amazon Business - Ekani Gill,1
+LED-6B500328,2024-01-13,6007,Utilities,5873.15,0,Reliance Jio - Farhan Bala,1
+LED-1ADD08BB,2024-04-15,6006,Marketing Expenses,37282.19,0,Google Ads - Ekani Gill,1
+LED-507EAE7E,2024-07-14,6004,Meals & Entertainment,1068.25,0,Local Caterer - Mitesh Saraf,1
+LED-41F3030C,2024-09-08,6001,Travel Expenses,100000.0,0,MakeMyTrip - Omisha Kadakia,1
+LED-849D36B9,2024-02-16,6004,Meals & Entertainment,1989.94,0,Swiggy Business - Nisha Merchant,1
+LED-DA5C6F19,2024-02-10,6004,Meals & Entertainment,2348.06,0,Local Caterer - Jagrati Kibe,1
+LED-790AEC3B,2024-04-11,6003,Office Supplies,4388.92,0,Flipkart B2B - Guneet Krishnamurthy,1
+LED-403434B7,2024-05-26,6004,Meals & Entertainment,1280.02,0,Zomato Corporate - Chameli Swaminathan,1
+LED-54C793B2,2024-02-10,6005,Training & Development,16602.87,0,IIM Executive - Vinaya Prashad,1
+LED-58A126A3,2024-08-29,6007,Utilities,5211.33,0,Airtel Broadband - Krish Bedi,1
+LED-2BB71EFE,2024-09-03,6007,Utilities,103606.45,0,Airtel Broadband - Udarsh Lala,1
+LED-4EFFE609,2024-03-30,6003,Office Supplies,3290.85,0,Flipkart B2B - Maya Varghese,1
+LED-0267289D,2024-07-11,6008,Professional Fees,76457.54,0,McKinsey - Guneet Krishnamurthy,1
+LED-CE73019E,2024-08-28,6006,Marketing Expenses,34407.56,0,Google Ads - Upasna Kara,1
+LED-D0CD3B04,2024-07-10,6001,Travel Expenses,6259.07,0,Uber - Vansha Koshy,1
+LED-0A325A77,2024-09-07,6006,Marketing Expenses,46163.2,0,Print Agency - Krish Bedi,1
+LED-B5869597,2024-03-04,6007,Utilities,4200.95,0,BESCOM - Upasna Kara,1
+LED-7CDD4793,2024-05-10,6004,Meals & Entertainment,973.54,0,Zomato Corporate - Ayushman Nagi,1
+LED-FD98C6F3,2024-12-22,6008,Professional Fees,11065.71,0,McKinsey - Yashoda Walia,1
+LED-2EAB630B,2024-09-01,6004,Meals & Entertainment,1500.0,0,Swiggy Business - Pushti Varkey,1
+LED-3466EAEB,2024-11-05,6003,Office Supplies,4595.03,0,Amazon Business - Niharika Pandya,1
+LED-93D75BE1,2024-11-04,6005,Training & Development,37459.44,0,Udemy Business - Nisha Merchant,1
+LED-64772774,2024-02-17,6001,Travel Expenses,10354.45,0,MakeMyTrip - Ayushman Nagi,1
+LED-1DD4D89F,2024-04-06,6002,Software & Subscriptions,6554.69,0,GitHub - Krish Bedi,1
+LED-6191F919,2024-09-13,6005,Training & Development,28515.81,0,NASSCOM - Pushti Varkey,1
+LED-1307AF80,2024-02-15,6005,Training & Development,17512.11,0,IIM Executive - Yutika Kalita,1
+LED-68ED1D70,2024-04-17,6003,Office Supplies,3271.61,0,Amazon Business - Yashoda Walia,1
+LED-3B838547,2024-09-08,6001,Travel Expenses,802381.12,0,Yatra - Guneet Krishnamurthy,1
+LED-2C1FC1DF,2024-08-08,6007,Utilities,6840.4,0,Reliance Jio - Charita Bhakta,1
+LED-382286F6,2024-09-06,6003,Office Supplies,2909.86,0,Staples India - Nathaniel Ramaswamy,1
+LED-5BF0F149,2024-04-12,6004,Meals & Entertainment,1408.35,0,Swiggy Business - Saksham Manda,1
+LED-7BECBC9F,2024-08-13,6005,Training & Development,18415.13,0,IIM Executive - Bhavya Naik,1
+LED-D85AD19D,2024-05-30,6003,Office Supplies,2255.81,0,Staples India - Jeremiah Chatterjee,1
+LED-52084CDC,2024-01-16,6002,Software & Subscriptions,7456.45,0,Slack - Veda Chawla,1
+LED-8C859B36,2024-02-01,6002,Software & Subscriptions,8881.68,0,AWS - Arjun Jain,1
+LED-C894839C,2024-04-18,6001,Travel Expenses,15288.9,0,MakeMyTrip - Garima Bansal,1
+LED-FD6C3211,2024-08-30,6005,Training & Development,18976.16,0,IIM Executive - Yutika Kalita,1
+LED-E740F6CF,2024-12-15,6006,Marketing Expenses,57912.26,0,LinkedIn Ads - Pushti Varkey,1
+LED-E0C32251,2024-07-12,6006,Marketing Expenses,36746.52,0,Print Agency - Sachi Natarajan,1
+LED-584E154D,2024-08-21,6002,Software & Subscriptions,7948.72,0,AWS - Ekani Gill,1
+LED-ACC0FF66,2024-03-03,6001,Travel Expenses,9310.04,0,Uber - Harshil Nadig,1
+LED-8FF3209A,2024-11-12,6006,Marketing Expenses,10909.12,0,Print Agency - Mitesh Saraf,1
+LED-8E2FA43F,2024-01-02,6007,Utilities,6326.07,0,Airtel Broadband - Ekansh Venkatesh,1
+LED-B7D68666,2024-06-15,6006,Marketing Expenses,48842.13,0,Meta Ads - Ira Upadhyay,1
+LED-D590ED67,2024-11-09,6008,Professional Fees,73248.14,0,Local Consultant - Chameli Swaminathan,1
+LED-D49E7EF9,2024-07-16,6008,Professional Fees,81607.78,0,Deloitte - Pushti Varkey,1
+LED-50F3CACE,2024-09-11,6001,Travel Expenses,13857.38,0,Yatra - Nisha Merchant,1
+LED-B1AEC9D6,2024-08-16,6008,Professional Fees,42498.9,0,KPMG - Jeremiah Wali,1
+LED-D0EFCE79,2024-04-18,6004,Meals & Entertainment,1261.93,0,Swiggy Business - Upma Ahluwalia,1
+LED-EFFE5EA3,2024-01-15,6002,Software & Subscriptions,9906.24,0,Zoom - Chatresh Kothari,1
+LED-DD530A0A,2024-05-11,6005,Training & Development,15592.83,0,Udemy Business - Rushil Bera,1
+LED-B939B6DC,2024-11-20,6003,Office Supplies,3264.2,0,Flipkart B2B - Logan Singhal,1
+LED-AE847EAC,2024-11-03,6004,Meals & Entertainment,200000.0,0,Local Caterer - Ekani Gill,1
+LED-19B370B3,2024-04-24,6007,Utilities,5699.64,0,Airtel Broadband - Yutika Kalita,1
+LED-70F8C8FF,2024-06-23,6002,Software & Subscriptions,7914.46,0,AWS - Chatresh Kothari,1
+LED-032760C0,2024-06-09,6006,Marketing Expenses,20618.42,0,Google Ads - Dominic Hari,1
+LED-86264E57,2024-10-29,6005,Training & Development,33735.55,0,Coursera - Vansha Koshy,1
+LED-B5366208,2024-12-13,6006,Marketing Expenses,31184.9,0,LinkedIn Ads - Pushti Varkey,1
+LED-FC1BDDC0,2024-07-21,6004,Meals & Entertainment,694635.76,0,Swiggy Business - Farhan Bala,1
+LED-1A9A84B1,2024-09-12,6005,Training & Development,26504.27,0,Udemy Business - Nisha Merchant,1
+LED-05DA709A,2024-12-06,6005,Training & Development,33614.78,0,Udemy Business - Falguni Golla,1
+LED-16E7A5B4,2024-09-14,6006,Marketing Expenses,27810.14,0,LinkedIn Ads - Neel Kata,1
+LED-29635B24,2024-09-10,6008,Professional Fees,81480.32,0,KPMG - Veda Chawla,1
+LED-10C452FC,2024-04-17,6006,Marketing Expenses,45145.8,0,Google Ads - Panini Grewal,1
+LED-3566A2C0,2024-07-19,6003,Office Supplies,3623.8,0,Amazon Business - Sara Naik,1
+LED-1429FEDE,2024-07-19,6001,Travel Expenses,12635.19,0,Uber - Ayushman Nagi,1
+LED-9E33A01B,2024-07-19,6006,Marketing Expenses,200000.0,0,Print Agency - Ekantika Lanka,1
+LED-A0B7226E,2024-03-08,6007,Utilities,3758.61,0,BESCOM - Bhavya Naik,1
+LED-E54B3110,2024-12-01,6005,Training & Development,25646.08,0,IIM Executive - Sara Naik,1
+LED-198DED25,2024-03-15,6008,Professional Fees,54268.66,0,McKinsey - Omisha Kadakia,1
+LED-3079EA28,2024-10-21,6001,Travel Expenses,1483.14,0,IRCTC - Vinaya Prashad,1
+LED-07DC9938,2024-01-29,6007,Utilities,5654.84,0,Airtel Broadband - Yutika Kalita,1
+LED-66E569F4,2024-09-20,6001,Travel Expenses,15254.17,0,MakeMyTrip - Fariq Ramesh,1
+LED-DECD1350,2024-07-25,6003,Office Supplies,873.36,0,Flipkart B2B - Jackson Ghosh,1
+LED-EFE9869B,2024-06-03,6007,Utilities,3485.4,0,BWSSB - Sachi Natarajan,1
+LED-53CF320A,2024-11-28,6002,Software & Subscriptions,9485.97,0,Zoom - Yutika Kalita,1
+LED-8987717F,2024-03-02,6006,Marketing Expenses,64689.95,0,Meta Ads - Omisha Kadakia,1
+LED-8BE40675,2024-10-27,6004,Meals & Entertainment,1509.36,0,Swiggy Business - Arjun Jain,1
+LED-DD402D04,2024-10-30,6005,Training & Development,19539.98,0,Coursera - Sai Sankar,1
+LED-A71256BF,2024-02-20,6005,Training & Development,23628.28,0,Udemy Business - Jackson Ghosh,1
+LED-E262DBF4,2024-12-24,6003,Office Supplies,116704.51,0,Amazon Business - Ekaraj Ghosh,1
+LED-86AD3CDC,2024-09-22,6008,Professional Fees,64496.86,0,Deloitte - Nidra Saha,1
+LED-C2EBEB70,2024-03-01,6004,Meals & Entertainment,1140.36,0,Local Caterer - Logan Singhal,1
+LED-CBC2AF6D,2024-08-16,6001,Travel Expenses,10262.12,0,Uber - Nathaniel Ramaswamy,1
+LED-DCC7695B,2024-04-15,6003,Office Supplies,2142.0,0,Flipkart B2B - Widisha Balakrishnan,1
+LED-4FCE94F5,2024-02-13,6005,Training & Development,25920.03,0,Coursera - Triya Nori,1
+LED-FF9FEB6C,2024-08-04,6006,Marketing Expenses,59496.14,0,Google Ads - Maya Varghese,1
+LED-A8F254C0,2024-01-24,6004,Meals & Entertainment,1645.39,0,Zomato Corporate - Vansha Koshy,1
+LED-EE9E1F6E,2024-10-22,6008,Professional Fees,73943.52,0,KPMG - Priya Dixit,1
+LED-809A28BF,2024-12-18,6006,Marketing Expenses,36498.26,0,Google Ads - Farhan Bala,1
+LED-4B1F4BB5,2024-03-13,6001,Travel Expenses,6372.51,0,Yatra - Sachi Natarajan,1
+LED-6CBAF8E1,2024-07-02,6004,Meals & Entertainment,1897.4,0,Local Caterer - Harshil Nadig,1
+LED-D94F7F36,2024-10-08,6007,Utilities,4883.24,0,BESCOM - Tarak Trivedi,1
+LED-ADB504CB,2024-02-12,6007,Utilities,4729.28,0,BWSSB - Ayushman Nagi,0
+LED-3C76CA8E,2024-04-14,6003,Office Supplies,200000.0,0,Flipkart B2B - Pushti Varkey,1
+LED-1E99C88A,2024-08-02,6006,Marketing Expenses,43585.03,0,Google Ads - Bhavya Naik,1
+LED-2613E2F9,2024-11-05,6007,Utilities,3872.31,0,BESCOM - Jackson Ghosh,1
+LED-4082E0D9,2024-07-27,6002,Software & Subscriptions,50000.0,0,GitHub - Logan Singhal,1
+LED-BA57ED7F,2024-04-25,6005,Training & Development,33613.34,0,Udemy Business - Ekani Gill,1
+LED-79967EF2,2024-02-23,6004,Meals & Entertainment,1550.97,0,Zomato Corporate - Yutika Kalita,1
+LED-85BC7E9E,2024-02-18,6005,Training & Development,14212.92,0,IIM Executive - Fariq Ramesh,1
+LED-F368088E,2024-11-07,6005,Training & Development,31894.22,0,NASSCOM - Bhavini Kibe,0
+LED-975680E9,2024-04-02,6006,Marketing Expenses,31982.27,0,Print Agency - Yatan Chacko,1
+LED-D9B5ADF2,2024-10-30,6007,Utilities,7809.95,0,BWSSB - Ekaraj Ghosh,1
+LED-3188EE92,2024-03-05,6003,Office Supplies,3972.04,0,Flipkart B2B - Ekansh Venkatesh,1
+LED-B5016A78,2024-12-28,6001,Travel Expenses,10389.64,0,IRCTC - Damini Jhaveri,1
+LED-813E657B,2024-04-03,6007,Utilities,6921.52,0,BWSSB - Chameli Swaminathan,1
+LED-18F4EB37,2024-08-07,6005,Training & Development,25508.92,0,NASSCOM - Wriddhish Sabharwal,1
+LED-E3D1F163,2024-06-05,6005,Training & Development,31395.8,0,Coursera - Oviya Mistry,1
+LED-2F79493B,2024-05-02,6002,Software & Subscriptions,9163.36,0,AWS - Chatresh Kothari,1
+LED-DD31BD41,2024-05-26,6001,Travel Expenses,8953.12,0,MakeMyTrip - Bhavini Kibe,1
+LED-082FE1A5,2024-09-02,6007,Utilities,4034.68,0,Airtel Broadband - Upma Hayre,1
+LED-D8AFEB74,2024-01-08,6002,Software & Subscriptions,10471.91,0,Zoom - Ekaraj Ghosh,1
+LED-5E361A51,2024-05-05,6007,Utilities,4497.84,0,Reliance Jio - Vansha Koshy,1
+LED-D37DC913,2024-08-17,6001,Travel Expenses,10546.87,0,Uber - Nidra Saha,1
+LED-42B94046,2024-02-08,6004,Meals & Entertainment,1070.19,0,Swiggy Business - Nidra Saha,0
+LED-3CBA4AD1,2024-08-04,6006,Marketing Expenses,45083.19,0,Meta Ads - Ekansh Venkatesh,1
+LED-CD4A7C79,2024-12-13,6002,Software & Subscriptions,12950.06,0,Slack - Anamika Aurora,1
+LED-78D7F2D2,2024-09-04,6005,Training & Development,16993.5,0,NASSCOM - Logan Singhal,1
+LED-8C6B4B0E,2024-06-05,6007,Utilities,5036.33,0,Airtel Broadband - Vansha Koshy,1
+LED-7C729537,2024-11-12,6001,Travel Expenses,17083.99,0,IndiGo - Ekansh Venkatesh,1
+LED-DFFB9674,2024-08-23,6001,Travel Expenses,11713.29,0,Uber - Chasmum Kala,1
+LED-8ED90CBA,2024-04-05,6001,Travel Expenses,13628.54,0,IRCTC - Jeremiah Chatterjee,0
+LED-62B365B0,2024-04-11,6007,Utilities,3406.41,0,BWSSB - Qabil Badami,1
+LED-A32B4545,2024-09-06,6007,Utilities,265417.14,0,BESCOM - Shivani Khalsa,1
+LED-55C0445C,2024-07-10,6008,Professional Fees,75508.54,0,Local Consultant - Daksh Mistry,1
+LED-20EEAD2D,2024-08-12,6005,Training & Development,32392.97,0,Coursera - Nathaniel Ramaswamy,1
+LED-DDF4415F,2024-08-10,6003,Office Supplies,141268.22,0,Amazon Business - Ayushman Nagi,1
+LED-BBC72E1F,2024-05-25,6002,Software & Subscriptions,8000.0,0,Google Workspace - Vinaya Prashad,1
+LED-6A96DE04,2024-03-23,6006,Marketing Expenses,46955.6,0,Meta Ads - Charita Bhakta,1
+LED-8CB6FA2E,2024-09-07,6002,Software & Subscriptions,8781.91,0,Zoom - Damini Jhaveri,1
+LED-F65AA65E,2024-09-13,6006,Marketing Expenses,42332.61,0,Print Agency - Logan Acharya,1
+LED-FF1E0748,2024-02-25,6003,Office Supplies,2682.15,0,Staples India - Rushil Bera,1
+LED-1A929588,2024-12-16,6006,Marketing Expenses,44061.81,0,Meta Ads - Shivani Khalsa,1
+LED-21797699,2024-08-10,6007,Utilities,4556.9,0,BESCOM - Dayamai Vala,1
+LED-3D1520DC,2024-05-06,6002,Software & Subscriptions,8404.31,0,Zoom - Arjun Jain,1
+LED-2578A344,2024-05-23,6003,Office Supplies,4185.84,0,Staples India - Ekansh Venkatesh,0
+LED-5CAFEF87,2024-08-30,6007,Utilities,3490.19,0,Airtel Broadband - Mitesh Saraf,1
+LED-8F1CAD85,2024-10-29,6003,Office Supplies,4025.89,0,Staples India - Rudra Rai,1
+LED-72D6D62E,2024-07-24,6002,Software & Subscriptions,8000.0,0,Google Workspace - Oviya Mistry,1
+LED-EDD43D4B,2024-11-11,6007,Utilities,4822.9,0,BESCOM - Nisha Merchant,1
+LED-29851183,2024-12-24,6007,Utilities,1817.22,0,Reliance Jio - Yutika Kalita,1
+LED-30ECB1EE,2024-09-02,6006,Marketing Expenses,500000.0,0,Print Agency - Daksh Mistry,1
+LED-85FC5555,2024-05-17,6005,Training & Development,34727.46,0,Coursera - Sara Naik,1
+LED-ADF39255,2024-01-25,6004,Meals & Entertainment,1489.71,0,Zomato Corporate - Charita Bhakta,1
+LED-01136828,2024-05-26,6006,Marketing Expenses,28008.37,0,Google Ads - Sara Naik,1
+LED-18CA3F95,2024-05-09,6007,Utilities,4242.84,0,Airtel Broadband - Qabil Badami,1
+LED-36BFB246,2024-02-19,6005,Training & Development,31304.65,0,Coursera - Ekani Gill,1
+LED-331DEDAB,2024-07-03,6003,Office Supplies,3492.06,0,Amazon Business - Jeremiah Wali,1
+LED-A82EB2B9,2024-11-28,6006,Marketing Expenses,37132.81,0,Google Ads - Chaitaly Basak,1
+LED-F63F384B,2024-03-07,6002,Software & Subscriptions,7119.62,0,AWS - Rushil Bera,0
+LED-5D2D7964,2024-12-01,6001,Travel Expenses,10589.67,0,Uber - Logan Singhal,1
+LED-5FB1BE02,2024-10-06,6002,Software & Subscriptions,5786.22,0,AWS - Saksham Manda,1
+LED-309CBCB1,2024-03-19,6004,Meals & Entertainment,1500.0,0,Local Caterer - Ekantika Lanka,1
+LED-B05EB77D,2024-07-06,6005,Training & Development,22582.6,0,NASSCOM - Charita Bhakta,1
+LED-DF0F5DA2,2024-09-04,6007,Utilities,6825.74,0,BESCOM - Logan Singhal,1
+LED-61113AAF,2024-05-20,6003,Office Supplies,4369.18,0,Flipkart B2B - Ira Upadhyay,1
+LED-0A104B8F,2024-02-01,6001,Travel Expenses,15593.92,0,Uber - Priya Dixit,0
+LED-F49FB816,2024-12-16,6007,Utilities,4352.57,0,BWSSB - Bhavya Naik,1
+LED-AF804CCA,2024-09-17,6003,Office Supplies,3363.36,0,Amazon Business - Upasna Kara,1
+LED-328B990F,2024-04-04,6005,Training & Development,589461.74,0,Udemy Business - Girindra Varty,1
+LED-C3E93D77,2024-06-04,6008,Professional Fees,58311.16,0,McKinsey - Upma Hayre,1
+LED-83CD5967,2024-04-24,6002,Software & Subscriptions,8000.0,0,Google Workspace - Damini Jhaveri,1
+LED-F7186F13,2024-05-22,6001,Travel Expenses,7755.46,0,Yatra - Priya Dixit,1
+LED-EE4ABCD0,2024-09-30,6004,Meals & Entertainment,2034.46,0,Swiggy Business - Sara Naik,1
+LED-FF3477A9,2024-02-12,6006,Marketing Expenses,34424.59,0,LinkedIn Ads - Yashoda Walia,1
+LED-A4708BB0,2024-11-09,6003,Office Supplies,3181.04,0,Amazon Business - Sathvik Lal,1
+LED-44CBB5FE,2024-05-23,6006,Marketing Expenses,43399.45,0,Google Ads - Upma Hayre,1
+LED-4F13A0D3,2024-11-30,6002,Software & Subscriptions,7378.63,0,Zoom - Ekaraj Ghosh,1
+LED-CD388149,2024-04-22,6004,Meals & Entertainment,1764.01,0,Zomato Corporate - Chameli Swaminathan,1
+LED-23685747,2024-08-16,6007,Utilities,4287.64,0,Airtel Broadband - Garima Bansal,1
+LED-9AE49038,2024-09-02,6006,Marketing Expenses,50455.57,0,Google Ads - Jackson Ghosh,1
+LED-1A8463D5,2024-04-06,6003,Office Supplies,1788.62,0,Staples India - Ekansh Chada,1
+LED-A3610BEA,2024-06-07,6005,Training & Development,25947.85,0,Coursera - Nathaniel Ramaswamy,1
+LED-288F0696,2024-03-14,6004,Meals & Entertainment,100000.0,0,Swiggy Business - Krish Bedi,1
+LED-DD404E7E,2024-03-11,6002,Software & Subscriptions,5599.2,0,GitHub - Girindra Varty,1
+LED-E6E57DC8,2024-07-15,6002,Software & Subscriptions,273984.34,0,Zoom - Chameli Swaminathan,1
+LED-C4AB4902,2024-02-12,6003,Office Supplies,3462.52,0,Staples India - Widisha Balakrishnan,1
+LED-42967860,2024-02-24,6001,Travel Expenses,12646.49,0,MakeMyTrip - Falguni Golla,1
+LED-8AF9D9FF,2024-09-02,6004,Meals & Entertainment,1657.78,0,Swiggy Business - Wakeeta Sahni,1
+LED-C564A2C1,2024-09-02,6005,Training & Development,28668.9,0,NASSCOM - Ayushman Nagi,1
+LED-C5FEF8A1,2024-01-11,6005,Training & Development,29760.41,0,Coursera - Upma Ahluwalia,0
+LED-9E20B46F,2024-09-18,6005,Training & Development,33322.75,0,Coursera - Upma Ahluwalia,1
+LED-73D7935E,2024-01-13,6001,Travel Expenses,13475.35,0,Yatra - Nisha Merchant,1
+LED-DC1A9760,2024-04-25,6006,Marketing Expenses,37104.91,0,LinkedIn Ads - Nisha Merchant,0
+LED-8410788D,2024-03-27,6002,Software & Subscriptions,9614.18,0,Zoom - Rushil Bera,1
+LED-32BBDE53,2024-02-09,6005,Training & Development,39249.11,0,NASSCOM - Jeremiah Chatterjee,1
+LED-465A3D4F,2024-11-05,6002,Software & Subscriptions,7681.68,0,AWS - Sai Virk,1
+LED-7AC37D15,2024-12-13,6006,Marketing Expenses,28305.65,0,Google Ads - Nidra Saha,1
+LED-94B4C27F,2024-02-23,6005,Training & Development,33303.11,0,NASSCOM - Maya Varghese,1
+LED-CB62AC96,2024-01-02,6005,Training & Development,24097.14,0,Coursera - Anamika Aurora,1
+LED-BEEBFA8F,2024-07-18,6006,Marketing Expenses,13927.97,0,Google Ads - Nisha Merchant,1
+LED-EAE3BA63,2024-08-06,6002,Software & Subscriptions,10033.81,0,GitHub - Warjas Borah,1
+LED-561BF2F3,2024-03-06,6002,Software & Subscriptions,6715.21,0,Slack - Nisha Merchant,1
+LED-F54486C9,2024-08-05,6006,Marketing Expenses,38913.6,0,Print Agency - Chasmum Kala,1
+LED-5001E063,2024-11-30,6006,Marketing Expenses,43983.76,0,Google Ads - Chameli Swaminathan,1
+LED-53DEC249,2024-09-29,6008,Professional Fees,84571.99,0,Local Consultant - Charita Bhakta,1
+LED-163D7696,2024-08-03,6002,Software & Subscriptions,9702.68,0,GitHub - Rushil Bera,1
+LED-2744B1CF,2024-07-04,6002,Software & Subscriptions,14954.29,0,Google Workspace - Daksh Mistry,1
+LED-DB6B8960,2024-02-26,6008,Professional Fees,92314.54,0,KPMG - Sai Virk,0
+LED-DC9396C1,2024-08-23,6003,Office Supplies,2766.41,0,Amazon Business - Sai Virk,1
+LED-E76CC5C8,2024-04-24,6004,Meals & Entertainment,1832.46,0,Swiggy Business - Charita Bhakta,0
+LED-2EF40510,2024-01-14,6003,Office Supplies,3553.83,0,Amazon Business - Logan Singhal,1
+LED-5F845EAB,2024-12-05,6001,Travel Expenses,8632.42,0,MakeMyTrip - Anamika Aurora,1
+LED-9749D2FD,2024-03-16,6003,Office Supplies,3977.38,0,Staples India - Falguni Golla,1
+LED-A29D5D12,2024-10-18,6002,Software & Subscriptions,6713.69,0,AWS - Mitesh Saraf,1
+LED-FE3AFA76,2024-03-12,6003,Office Supplies,3727.25,0,Amazon Business - Shivani Khalsa,1
+LED-73FA8EE2,2024-06-21,6008,Professional Fees,88814.9,0,Local Consultant - Maya Varghese,1
+LED-B8E24603,2024-03-20,6005,Training & Development,50000.0,0,Coursera - Upma Hayre,1
+LED-A9A8CE80,2024-07-21,6003,Office Supplies,2798.88,0,Staples India - Fariq Ramesh,1
+LED-374EAE9B,2024-12-29,6005,Training & Development,22380.12,0,NASSCOM - Ekansh Chada,1
+LED-F6DAE170,2024-07-12,6002,Software & Subscriptions,7953.39,0,GitHub - Damini Jhaveri,1
+LED-9D496D7B,2024-04-22,6007,Utilities,4545.23,0,BESCOM - Vedika Tak,1
+LED-09032A66,2024-09-01,6002,Software & Subscriptions,9919.86,0,Zoom - Triya Nori,1
+LED-A8A02C94,2024-01-28,6007,Utilities,2575.53,0,Airtel Broadband - Girindra Varty,1
+LED-9754F1EC,2024-02-25,6004,Meals & Entertainment,1025.84,0,Zomato Corporate - Pushti Varkey,1
+LED-CECE6F52,2024-05-02,6006,Marketing Expenses,27186.36,0,Meta Ads - Chameli Swaminathan,1
+LED-F7069A4C,2024-11-01,6002,Software & Subscriptions,1432265.26,0,Google Workspace - Jeremiah Chatterjee,1
+LED-C3AD7281,2024-01-17,6004,Meals & Entertainment,2269.78,0,Local Caterer - Jeremiah Wali,1
+LED-056AC177,2024-09-04,6001,Travel Expenses,12000.0,0,Uber - Udarsh Srinivasan,1
+LED-F4EB11F2,2024-07-01,6005,Training & Development,23733.84,0,Coursera - Chatresh Kothari,1
+LED-8B8D7BDA,2024-07-19,6004,Meals & Entertainment,1531.52,0,Zomato Corporate - Rudra Rai,1
+LED-414C5303,2024-09-14,6006,Marketing Expenses,53942.54,0,Print Agency - Qabil Badami,1
+LED-CCFE9C80,2024-10-27,6007,Utilities,3608.97,0,BWSSB - Niharika Pandya,1
+LED-17BD464F,2024-12-15,6003,Office Supplies,3214.53,0,Staples India - Priya Dixit,1
+LED-7AE670F3,2024-12-14,6004,Meals & Entertainment,1938.84,0,Swiggy Business - Chatresh Kothari,1
+LED-CF8F2352,2024-03-08,6006,Marketing Expenses,46013.13,0,Print Agency - Ayushman Nagi,1
+LED-09543BB4,2024-12-30,6007,Utilities,5284.37,0,BESCOM - Tarak Trivedi,1
+LED-C737715F,2024-11-06,6004,Meals & Entertainment,100000.0,0,Local Caterer - Sachi Natarajan,1
+LED-2A424533,2024-03-14,6002,Software & Subscriptions,1512.24,0,AWS - Edhitha Murty,0
+LED-AE33758F,2024-02-18,6002,Software & Subscriptions,9626.9,0,Zoom - Jeremiah Wali,1
+LED-9471A3D9,2024-05-23,6003,Office Supplies,2411.33,0,Staples India - Priya Dixit,1
+LED-338E4158,2024-12-29,6002,Software & Subscriptions,3606.48,0,Google Workspace - Chatresh Kothari,1
+LED-CC3C8CDA,2024-11-28,6005,Training & Development,28834.02,0,IIM Executive - Ekantika Lanka,1
+LED-394EE35E,2024-07-05,6008,Professional Fees,112967.81,0,Deloitte - Udarsh Srinivasan,1
+LED-4BEC43EA,2024-07-06,6003,Office Supplies,2876.3,0,Amazon Business - Tristan Das,1
+LED-863597C4,2024-12-15,6006,Marketing Expenses,51434.49,0,Meta Ads - Qushi Manne,1
+LED-5857912B,2024-11-25,6001,Travel Expenses,17804.2,0,Uber - Sathvik Lal,1
+LED-DADC0EF7,2024-02-23,6001,Travel Expenses,16733.69,0,Yatra - Triya Nori,1
+LED-2B54ABD5,2024-04-24,6007,Utilities,7459.95,0,BESCOM - Udarsh Srinivasan,1
+LED-4578328B,2024-08-27,6006,Marketing Expenses,48905.53,0,Print Agency - Chatresh Kothari,1
+LED-897E873B,2024-02-25,6002,Software & Subscriptions,8181.04,0,Google Workspace - Jeremiah Chatterjee,1
+LED-8D14F7CE,2024-06-17,6004,Meals & Entertainment,200000.0,0,Zomato Corporate - Jackson Ghosh,1
+LED-BEE08358,2024-08-31,6004,Meals & Entertainment,1389.27,0,Local Caterer - Arjun Jain,1
+LED-E3A7375D,2024-03-15,6003,Office Supplies,2241.08,0,Amazon Business - Neel Kata,1
+LED-8E3BE51D,2024-07-13,6001,Travel Expenses,200000.0,0,Uber - Udarsh Srinivasan,1
+LED-8F8EAA7C,2024-04-18,6004,Meals & Entertainment,1420.85,0,Swiggy Business - Ekantika Lanka,1
+LED-E3A1D164,2024-11-21,6005,Training & Development,25924.04,0,NASSCOM - Pushti Varkey,1
+LED-F5F472F2,2024-02-11,6005,Training & Development,29136.14,0,IIM Executive - Warjas Borah,1
+LED-24C284BA,2024-12-08,6007,Utilities,5065.4,0,Airtel Broadband - Saksham Manda,1
+LED-E5C45607,2024-06-24,6002,Software & Subscriptions,12068.12,0,Zoom - Sara Naik,1
+LED-AA792BA1,2024-08-02,6004,Meals & Entertainment,1219.81,0,Zomato Corporate - Yatan Chacko,1
+LED-A01E6CFE,2024-12-20,6007,Utilities,5291.91,0,Reliance Jio - Ayushman Nagi,1
+LED-B3F4E638,2024-12-07,6004,Meals & Entertainment,1165.89,0,Swiggy Business - Triya Nori,1
+LED-25C5241C,2024-03-18,6006,Marketing Expenses,24159.73,0,Meta Ads - Isha Suresh,1
+LED-8AB64952,2024-12-11,6006,Marketing Expenses,32658.77,0,Meta Ads - Edhitha Murty,1
+LED-15718C8E,2024-11-20,6008,Professional Fees,79111.12,0,KPMG - Vansha Koshy,1
+LED-867A09C3,2024-04-06,6001,Travel Expenses,10454.51,0,Yatra - Qabil Badami,1
+LED-905A3B78,2024-06-27,6007,Utilities,3961.37,0,Airtel Broadband - Yatan Chacko,1
+LED-1DDE68C9,2024-07-05,6001,Travel Expenses,42674.74,0,IRCTC - Bhavini Kibe,1
+LED-679B55D8,2024-07-30,6008,Professional Fees,78005.47,0,Local Consultant - Logan Singhal,1
+LED-A4F8FFE5,2024-02-28,6007,Utilities,2742.92,0,Reliance Jio - Upma Ahluwalia,1
+LED-3744A16E,2024-10-10,6006,Marketing Expenses,49120.67,0,Google Ads - Pushti Varkey,1
+LED-5A1B6654,2024-12-03,6007,Utilities,5123.66,0,Reliance Jio - Jackson Ghosh,1
+LED-2AF29C4D,2024-02-23,6002,Software & Subscriptions,4501.88,0,AWS - Bhavna Trivedi,0
+LED-1F02C35A,2024-09-11,6007,Utilities,4536.19,0,BESCOM - Udarsh Lala,1
+LED-CF624D67,2024-09-14,6002,Software & Subscriptions,6194.82,0,Zoom - Upma Ahluwalia,1
+LED-5781B691,2024-04-24,6007,Utilities,5478.76,0,Airtel Broadband - Priya Dixit,1
+LED-D91B87EC,2024-08-28,6002,Software & Subscriptions,11217.08,0,Google Workspace - Yutika Kalita,1
+LED-627697B7,2024-01-04,6007,Utilities,2187.24,0,BWSSB - Wriddhish Sabharwal,1
+LED-CFE70F15,2024-12-03,6005,Training & Development,25862.7,0,NASSCOM - Rudra Rai,1
+LED-3D382C70,2024-01-17,6001,Travel Expenses,86503.15,0,IndiGo - Sachi Natarajan,1
+LED-BFE51906,2024-03-28,6006,Marketing Expenses,48056.08,0,LinkedIn Ads - Farhan Bala,1
+LED-33AAD8DD,2024-11-11,6007,Utilities,5319.79,0,Airtel Broadband - Sachi Natarajan,1
+LED-E3689311,2024-11-21,6007,Utilities,3872.05,0,Airtel Broadband - Bhavini Kibe,1
+LED-DA0155A0,2024-09-21,6007,Utilities,4521.42,0,Reliance Jio - Fariq Ramesh,1
+LED-250DB879,2024-03-01,6003,Office Supplies,2283.58,0,Flipkart B2B - Qabil Badami,1
+LED-0EC982D8,2024-04-14,6003,Office Supplies,3968.41,0,Amazon Business - Sathvik Lal,1
+LED-0E35E03F,2024-03-19,6001,Travel Expenses,256136.39,0,Uber - Jackson Ghosh,1
+LED-08722316,2024-03-07,6007,Utilities,7851.79,0,BESCOM - Bhavini Kibe,1
+LED-3A34B349,2024-11-30,6003,Office Supplies,2945.41,0,Staples India - Chasmum Kala,1
+LED-DDAF256F,2024-07-12,6004,Meals & Entertainment,1181.22,0,Local Caterer - Bhavya Naik,1
+LED-5D0E28C5,2024-03-14,6005,Training & Development,13647.14,0,Coursera - Sara Naik,1
+LED-28B0DD72,2024-08-23,6002,Software & Subscriptions,3672.46,0,AWS - Garima Bansal,1
+LED-9A81E781,2024-05-14,6003,Office Supplies,1574.28,0,Amazon Business - Jeremiah Chatterjee,1
+LED-8F8419D8,2024-04-16,6008,Professional Fees,86411.04,0,McKinsey - Upasna Kara,1
+LED-D7E2722F,2024-09-06,6007,Utilities,5763.09,0,BESCOM - Ira Upadhyay,0
+LED-5114CBF7,2024-06-09,6007,Utilities,2628.21,0,BWSSB - Jagrati Kibe,1
+LED-79197319,2024-01-06,6003,Office Supplies,3805.53,0,Amazon Business - Ayushman Nagi,1
+LED-35254640,2024-06-24,6001,Travel Expenses,10260.98,0,MakeMyTrip - Udarsh Srinivasan,1
+LED-65A7C7B0,2024-09-24,6001,Travel Expenses,12528.45,0,Yatra - Udarsh Lala,1
+LED-2D2BD396,2024-01-12,6001,Travel Expenses,17803.99,0,Uber - Bhavya Naik,1
+LED-489A7B8A,2024-04-21,6006,Marketing Expenses,170784.75,0,Meta Ads - Vedika Tak,1
+LED-E3C0E4B7,2024-09-03,6005,Training & Development,22986.02,0,NASSCOM - Logan Acharya,1
+LED-CABADCBD,2024-09-10,6005,Training & Development,18316.06,0,IIM Executive - Yashoda Walia,0
+LED-D6012183,2024-04-11,6005,Training & Development,8861.38,0,Udemy Business - Bhavya Naik,1
+LED-EDCE9B96,2024-10-25,6007,Utilities,3921.27,0,BESCOM - Veda Chawla,1
+LED-BD21E62D,2024-09-06,6003,Office Supplies,2809.98,0,Staples India - Guneet Krishnamurthy,1
+LED-6ACB7829,2024-11-14,6005,Training & Development,17596.15,0,NASSCOM - Pushti Varkey,1
+LED-BA2C9B9E,2024-06-29,6004,Meals & Entertainment,1440.93,0,Local Caterer - Pushti Varkey,1
+LED-D56BC650,2024-01-18,6008,Professional Fees,81844.45,0,KPMG - Warjas Borah,1
+LED-F178CFFB,2024-11-05,6007,Utilities,4662.72,0,Reliance Jio - Chaitaly Basak,1
+LED-E9133316,2024-01-16,6006,Marketing Expenses,32199.97,0,Print Agency - Nidra Saha,1
+LED-481CEBC8,2024-05-05,6003,Office Supplies,200000.0,0,Amazon Business - Pushti Varkey,1
+LED-5B939D03,2024-01-05,6006,Marketing Expenses,45303.29,0,Meta Ads - Nisha Merchant,1
+LED-AC9F0B0C,2024-10-17,6004,Meals & Entertainment,1009.32,0,Zomato Corporate - Ekani Gill,1
+LED-A22DCE20,2024-05-25,6002,Software & Subscriptions,11386.24,0,Zoom - Triya Nori,1
+LED-CE855432,2024-05-22,6002,Software & Subscriptions,7763.39,0,GitHub - Vedika Tak,1
+LED-1D607B44,2024-06-11,6007,Utilities,5028.27,0,BWSSB - Upasna Kara,1
+LED-77A75882,2024-09-12,6001,Travel Expenses,12000.0,0,IndiGo - Vinaya Prashad,1
+LED-C46D075A,2024-08-19,6002,Software & Subscriptions,8559.72,0,AWS - Charita Bhakta,1
+LED-DDECDB4C,2024-10-22,6007,Utilities,7633.77,0,Airtel Broadband - Chaitaly Basak,1
+LED-2A2921D5,2024-03-08,6008,Professional Fees,86890.98,0,McKinsey - Vansha Koshy,1
+LED-0377D48A,2024-11-26,6001,Travel Expenses,1102420.01,0,IRCTC - Neel Kata,1
+LED-965529AB,2024-06-26,6005,Training & Development,27711.28,0,NASSCOM - Maya Varghese,1
+LED-49AEE312,2024-07-20,6008,Professional Fees,52550.57,0,Deloitte - Qushi Manne,1
+LED-5CB8092D,2024-11-12,6002,Software & Subscriptions,8260.54,0,Slack - Edhitha Murty,1
+LED-F25F853E,2024-02-23,6001,Travel Expenses,11880.37,0,Yatra - Sara Naik,1
+LED-B0F14EFF,2024-02-15,6004,Meals & Entertainment,1406.35,0,Swiggy Business - Jackson Ghosh,1
+LED-BC8F0B5C,2024-05-12,6001,Travel Expenses,11537.26,0,MakeMyTrip - Ekaraj Ghosh,1
+LED-769C704D,2024-02-08,6001,Travel Expenses,5225.34,0,IRCTC - Dominic Hari,1
+LED-340370A9,2024-12-23,6007,Utilities,4176.91,0,Reliance Jio - Udarsh Lala,1
+LED-BED15DCA,2024-03-05,6008,Professional Fees,82228.28,0,Deloitte - Garima Bansal,1
+LED-905F000E,2024-12-08,6007,Utilities,5239.78,0,BWSSB - Garima Bansal,1
+LED-EE2A7593,2024-05-23,6008,Professional Fees,55335.8,0,Local Consultant - Sachi Natarajan,1
+LED-18C7F087,2024-05-15,6004,Meals & Entertainment,2069.57,0,Swiggy Business - Sai Sankar,1
+LED-C38D2239,2024-12-03,6006,Marketing Expenses,29605.9,0,Google Ads - Wakeeta Sahni,1
+LED-178A35BD,2024-01-31,6002,Software & Subscriptions,10326.7,0,Zoom - Upasna Kara,1
+LED-F238D482,2024-04-06,6008,Professional Fees,90252.66,0,Local Consultant - Vedika Tak,1
+LED-1BEE57BE,2024-12-28,6006,Marketing Expenses,32245.27,0,LinkedIn Ads - Jagrati Kibe,0
+LED-77319266,2024-04-22,6002,Software & Subscriptions,12260.75,0,Google Workspace - Rudra Rai,1
+LED-0EA3FB98,2024-04-06,6004,Meals & Entertainment,500000.0,0,Zomato Corporate - Saksham Manda,1
+LED-9ED341AE,2024-08-24,6002,Software & Subscriptions,10205.97,0,Google Workspace - Guneet Krishnamurthy,1
+LED-48BB94E0,2024-08-23,6004,Meals & Entertainment,1950.26,0,Swiggy Business - Dominic Hari,1
+LED-75B89377,2024-05-15,6008,Professional Fees,63905.11,0,McKinsey - Ekantika Lanka,1
+LED-423F4FDE,2024-04-18,6006,Marketing Expenses,56709.58,0,Print Agency - Wakeeta Sahni,1
+LED-8C3CFE40,2024-08-13,6006,Marketing Expenses,36999.44,0,Meta Ads - Jackson Ghosh,0
+LED-07E9E5F3,2024-04-09,6007,Utilities,5433.04,0,BWSSB - Sara Naik,1
+LED-D4AF0D19,2024-09-22,6005,Training & Development,26952.41,0,IIM Executive - Fariq Ramesh,1
+LED-E13F61D9,2024-04-22,6004,Meals & Entertainment,1439.56,0,Swiggy Business - Sara Naik,1
+LED-02475480,2024-02-03,6005,Training & Development,31081.06,0,Udemy Business - Bhavini Kibe,1
+LED-4B9BFC04,2024-07-20,6007,Utilities,6190.23,0,BWSSB - Daksh Mistry,1
+LED-257ED818,2024-03-28,6008,Professional Fees,38035.23,0,KPMG - Damini Jhaveri,1
+LED-97AE82AE,2024-02-18,6005,Training & Development,34782.55,0,Coursera - Bhavna Trivedi,1
+LED-4F92412D,2024-12-18,6008,Professional Fees,40100.19,0,McKinsey - Tarak Trivedi,1
+LED-F33FC903,2024-06-19,6003,Office Supplies,3929.29,0,Staples India - Warjas Borah,1
+LED-FA08C42D,2024-06-20,6008,Professional Fees,14807.78,0,Local Consultant - Upma Hayre,1
+LED-DFEE29D5,2024-06-29,6001,Travel Expenses,8072.52,0,Uber - Yatan Chacko,1
+LED-07E5A279,2024-08-29,6008,Professional Fees,70140.46,0,KPMG - Vansha Koshy,1
+LED-1BDC1189,2024-09-25,6005,Training & Development,16707.21,0,Udemy Business - Udarsh Srinivasan,1
+LED-D792B218,2024-06-20,6002,Software & Subscriptions,7484.19,0,Slack - Qabil Badami,1
+LED-350AAC93,2024-05-09,6005,Training & Development,22689.74,0,IIM Executive - Yashoda Walia,1
+LED-0CBB6CE9,2024-09-22,6005,Training & Development,30847.45,0,NASSCOM - Chasmum Kala,1
+LED-6768C9AA,2024-12-17,6002,Software & Subscriptions,11144.74,0,Slack - Sai Sankar,1
+LED-7387DA39,2024-04-22,6003,Office Supplies,4256.12,0,Amazon Business - Ira Upadhyay,1
+LED-EA09C3A3,2024-05-05,6008,Professional Fees,66507.97,0,Deloitte - Chasmum Kala,1
+LED-CE5EC8CC,2024-02-15,6006,Marketing Expenses,37489.34,0,Google Ads - Jackson Ghosh,1
+LED-F286326C,2024-09-26,6005,Training & Development,12374.21,0,IIM Executive - Jeremiah Chatterjee,1
+LED-4DA09C13,2024-10-28,6006,Marketing Expenses,30329.56,0,Print Agency - Yashoda Walia,1
+LED-386B263F,2024-10-23,6004,Meals & Entertainment,1934.18,0,Swiggy Business - Guneet Krishnamurthy,1
+LED-6DBFCAD2,2024-08-20,6002,Software & Subscriptions,11877.4,0,Zoom - Udarsh Lala,1
+LED-524D018C,2024-09-12,6002,Software & Subscriptions,5037.56,0,AWS - Bhavna Trivedi,1
+LED-F9FC0FB6,2024-05-28,6003,Office Supplies,2466.78,0,Flipkart B2B - Wriddhish Sabharwal,1
+LED-5E726BC7,2024-05-27,6005,Training & Development,200000.0,0,IIM Executive - Ayushman Nagi,1
+LED-0ADA5F86,2024-05-24,6001,Travel Expenses,13008.58,0,Yatra - Ekansh Chada,1
+LED-EBB9C7AD,2024-01-03,6008,Professional Fees,60569.52,0,McKinsey - Sara Naik,1
+LED-D2FCD713,2024-03-11,6001,Travel Expenses,13526.62,0,IRCTC - Vansha Koshy,1
+LED-1266D72F,2024-12-31,6003,Office Supplies,2573.54,0,Staples India - Rudra Rai,1
+LED-34A005DC,2024-05-28,6007,Utilities,4978.32,0,BESCOM - Vinaya Prashad,1
+LED-D5D70AA8,2024-11-22,6004,Meals & Entertainment,1745.83,0,Local Caterer - Chasmum Kala,1
+LED-262852FA,2024-11-01,6005,Training & Development,25048.17,0,NASSCOM - Qabil Badami,1
+LED-867A7494,2024-12-15,6006,Marketing Expenses,34763.37,0,Google Ads - Jackson Ghosh,1
+LED-D45FE914,2024-06-03,6007,Utilities,4835.59,0,Airtel Broadband - Harshil Nadig,1
+LED-4B142DCD,2024-07-11,6008,Professional Fees,77879.29,0,KPMG - Udarsh Srinivasan,0
+LED-04626FE5,2024-08-14,6003,Office Supplies,2666.99,0,Flipkart B2B - Qabil Badami,0
+LED-8971B05A,2024-08-06,6008,Professional Fees,73788.89,0,McKinsey - Chasmum Kala,1
+LED-B5F0FB80,2024-01-14,6001,Travel Expenses,17755.13,0,Uber - Wriddhish Sabharwal,1
+LED-24BC1C04,2024-06-03,6003,Office Supplies,3504.83,0,Flipkart B2B - Chatresh Kothari,1
+LED-298BBB7C,2024-11-13,6006,Marketing Expenses,36454.24,0,Google Ads - Ekansh Venkatesh,1
+LED-919B1A17,2024-03-05,6001,Travel Expenses,14509.04,0,IndiGo - Priya Dixit,1
+LED-CD119EAB,2024-02-13,6008,Professional Fees,71988.33,0,Deloitte - Wriddhish Sabharwal,1
+LED-149776C5,2024-05-28,6006,Marketing Expenses,54077.5,0,Meta Ads - Jeremiah Chatterjee,1
+LED-59E06646,2024-10-26,6001,Travel Expenses,13330.71,0,MakeMyTrip - Ekani Gill,1
+LED-CE891656,2024-03-14,6004,Meals & Entertainment,1451.71,0,Local Caterer - Sara Naik,1
+LED-6AFDE93B,2024-11-23,6004,Meals & Entertainment,1701.47,0,Local Caterer - Harshil Nadig,1
+LED-391E9760,2024-11-15,6001,Travel Expenses,6344.85,0,IndiGo - Guneet Krishnamurthy,1
+LED-33488B60,2024-11-05,6001,Travel Expenses,7943.64,0,Yatra - Warjas Borah,0
+LED-9D152162,2024-02-23,6004,Meals & Entertainment,962.73,0,Swiggy Business - Qabil Badami,1
+LED-174E6B05,2024-03-03,6007,Utilities,5214.41,0,BESCOM - Omisha Kadakia,1
+LED-7B16A1EA,2024-05-13,6004,Meals & Entertainment,2279.63,0,Local Caterer - Nathaniel Ramaswamy,1
+LED-B274349C,2024-03-15,6002,Software & Subscriptions,13355.12,0,Zoom - Omisha Kadakia,1
+LED-8822A91B,2024-09-18,6004,Meals & Entertainment,1787.12,0,Swiggy Business - Nisha Merchant,1
+LED-481D819F,2024-05-28,6008,Professional Fees,92020.27,0,Local Consultant - Vinaya Prashad,1
+LED-D0384F71,2024-12-07,6008,Professional Fees,36774.61,0,McKinsey - Chaitaly Basak,1
+LED-0F14E039,2024-08-05,6008,Professional Fees,66975.83,0,Local Consultant - Jeremiah Chatterjee,1
+LED-5639D269,2024-07-18,6002,Software & Subscriptions,97707.12,0,GitHub - Ekansh Chada,1
+LED-91302601,2024-06-30,6008,Professional Fees,65099.66,0,Deloitte - Tarak Trivedi,1
+LED-492E5BC1,2024-03-22,6005,Training & Development,23738.92,0,Coursera - Ekansh Chada,1
+LED-0AFF3BE7,2024-09-19,6006,Marketing Expenses,100000.0,0,Print Agency - Jagrati Kibe,1
+LED-D3A252FF,2024-03-12,6006,Marketing Expenses,16248.4,0,Print Agency - Udarsh Srinivasan,1
+LED-581BD04C,2024-11-26,6007,Utilities,6121.87,0,BESCOM - Maya Varghese,1
+LED-5E141370,2024-12-28,6003,Office Supplies,2034.53,0,Flipkart B2B - Chameli Swaminathan,1
+LED-85BF5EE4,2024-12-23,6005,Training & Development,26794.35,0,Udemy Business - Nidra Saha,1
+LED-030CB2CE,2024-01-24,6007,Utilities,1299658.13,0,BESCOM - Yashoda Walia,1
+LED-67B9EAC5,2024-12-13,6002,Software & Subscriptions,5793.48,0,Zoom - Qabil Badami,1
+LED-E348A1BB,2024-07-15,6002,Software & Subscriptions,1927.31,0,Google Workspace - Sachi Natarajan,1
+LED-DAC30FAA,2024-05-08,6001,Travel Expenses,10970.38,0,Uber - Warjas Borah,1
+LED-2EA25B35,2024-11-06,6008,Professional Fees,106423.03,0,McKinsey - Upasna Kara,1
+LED-E4AA8283,2024-12-23,6006,Marketing Expenses,63500.17,0,Meta Ads - Fariq Ramesh,1
+LED-6A1E3BF6,2024-05-09,6004,Meals & Entertainment,946.7,0,Swiggy Business - Bhavini Kibe,1
+LED-A403732C,2024-03-23,6004,Meals & Entertainment,1723.51,0,Swiggy Business - Bhavna Trivedi,1
+LED-3F213D74,2024-01-13,6002,Software & Subscriptions,6883.25,0,GitHub - Bhavya Naik,1
+LED-158559E2,2024-03-12,6004,Meals & Entertainment,1452.32,0,Swiggy Business - Qabil Badami,1
+LED-28C816A2,2024-04-04,6002,Software & Subscriptions,14346.42,0,Slack - Tristan Das,1
+LED-2E1C570A,2024-04-16,6008,Professional Fees,43928.71,0,KPMG - Nidra Saha,1
+LED-1DE33FD9,2024-11-12,6006,Marketing Expenses,43044.88,0,LinkedIn Ads - Rudra Rai,0
+LED-A730EA47,2024-11-16,6008,Professional Fees,91224.64,0,Local Consultant - Warjas Borah,1
+LED-41C7B5DE,2024-09-21,6002,Software & Subscriptions,10605.89,0,Google Workspace - Udarsh Srinivasan,1
+LED-CFDCE147,2024-11-03,6004,Meals & Entertainment,1544.09,0,Swiggy Business - Edhitha Murty,1
+LED-95202D3D,2024-07-18,6005,Training & Development,27310.38,0,NASSCOM - Daksh Mistry,1
+LED-4EAE20FB,2024-09-30,6005,Training & Development,22062.64,0,Coursera - Ayushman Nagi,1
+LED-96C92625,2024-11-12,6005,Training & Development,27018.45,0,IIM Executive - Udarsh Lala,1
+LED-CBE7C972,2024-11-30,6008,Professional Fees,1003533.93,0,McKinsey - Dominic Hari,1
+LED-504AC448,2024-03-12,6006,Marketing Expenses,47458.86,0,Meta Ads - Vinaya Prashad,1
+LED-CF6B2B65,2024-09-09,6001,Travel Expenses,50000.0,0,Yatra - Ekani Gill,1
+LED-C57665EF,2024-10-09,6007,Utilities,5565.65,0,BESCOM - Upasna Kara,1
+LED-9C59047A,2024-01-19,6001,Travel Expenses,11894.65,0,MakeMyTrip - Damini Jhaveri,1
+LED-D53F0A11,2024-06-04,6007,Utilities,6689.08,0,BWSSB - Yashoda Walia,1
+LED-F92EC6A3,2024-04-10,6001,Travel Expenses,11814.98,0,MakeMyTrip - Ira Upadhyay,1
+LED-999724B5,2024-07-17,6008,Professional Fees,37447.22,0,Deloitte - Ira Upadhyay,1
+LED-1F71DA84,2024-10-08,6007,Utilities,6892.88,0,BWSSB - Logan Acharya,1
+LED-C5D62320,2024-04-09,6006,Marketing Expenses,29131.21,0,LinkedIn Ads - Logan Singhal,1
+LED-876B4020,2024-10-28,6004,Meals & Entertainment,105979.91,0,Swiggy Business - Sachi Natarajan,1
+LED-45EE22F4,2024-05-07,6001,Travel Expenses,9855.62,0,MakeMyTrip - Udarsh Srinivasan,1
+LED-AFD48296,2024-04-02,6003,Office Supplies,4236.99,0,Amazon Business - Panini Grewal,1
+LED-E39A3DCC,2024-03-07,6004,Meals & Entertainment,538.95,0,Zomato Corporate - Yashoda Walia,1
+LED-79765F2E,2024-05-08,6002,Software & Subscriptions,15530.6,0,AWS - Logan Singhal,1
+LED-CBBF519D,2024-08-15,6006,Marketing Expenses,52672.68,0,Google Ads - Edhitha Murty,1
+LED-E742D231,2024-09-26,6005,Training & Development,26674.29,0,Udemy Business - Jeremiah Wali,1
+LED-982560D5,2024-06-26,6002,Software & Subscriptions,7868.25,0,AWS - Upma Ahluwalia,1
+LED-E4585849,2024-02-10,6008,Professional Fees,86853.3,0,McKinsey - Tarak Trivedi,1
+LED-063311A2,2024-10-10,6004,Meals & Entertainment,1734.51,0,Zomato Corporate - Farhan Bala,1
+LED-56FEEF0A,2024-12-23,6001,Travel Expenses,14322.78,0,Yatra - Nisha Merchant,1
+LED-745A4E28,2024-01-18,6001,Travel Expenses,14000.18,0,IndiGo - Dominic Hari,1
+LED-7185CEA3,2024-01-31,6005,Training & Development,25671.86,0,Coursera - Rushil Bera,1
+LED-FE8E413D,2024-07-14,6008,Professional Fees,75263.88,0,Deloitte - Rushil Bera,1
+LED-85AAE136,2024-04-04,6004,Meals & Entertainment,1431.93,0,Zomato Corporate - Daksh Mistry,1
+LED-D5B264BF,2024-10-04,6005,Training & Development,23538.19,0,Coursera - Sara Naik,1
+LED-8404969C,2024-10-29,6006,Marketing Expenses,53605.24,0,LinkedIn Ads - Chameli Swaminathan,1
+LED-425AF7B3,2024-01-30,6007,Utilities,5890.34,0,BWSSB - Dayamai Vala,1
+LED-DB3DB549,2024-08-05,6005,Training & Development,2947.09,0,IIM Executive - Rushil Bera,1
+LED-C6003A27,2024-07-14,6005,Training & Development,29919.26,0,Udemy Business - Farhan Bala,1
+LED-92CE11EA,2024-12-15,6001,Travel Expenses,12701.05,0,IRCTC - Logan Acharya,1
+LED-41FFCB34,2024-10-19,6005,Training & Development,24859.68,0,NASSCOM - Mitesh Saraf,1
+LED-788F20AE,2024-12-03,6006,Marketing Expenses,35337.78,0,LinkedIn Ads - Veda Chawla,1
+LED-84B13216,2024-06-06,6001,Travel Expenses,16046.81,0,MakeMyTrip - Chameli Swaminathan,1
+LED-82717908,2024-08-24,6003,Office Supplies,756653.03,0,Amazon Business - Sathvik Lal,1
+LED-56F9D0EC,2024-07-28,6008,Professional Fees,61450.94,0,KPMG - Chasmum Kala,1
+LED-62C034B6,2024-08-13,6006,Marketing Expenses,44884.63,0,Meta Ads - Veda Chawla,1
+LED-733ED109,2024-04-26,6008,Professional Fees,56680.24,0,KPMG - Sathvik Lal,1
+LED-4666A326,2024-02-28,6001,Travel Expenses,7033.37,0,Yatra - Tarak Trivedi,1
+LED-55F72823,2024-01-22,6008,Professional Fees,64958.79,0,McKinsey - Rudra Rai,1
+LED-5A6EFE87,2024-01-09,6005,Training & Development,31467.95,0,NASSCOM - Panini Grewal,1
+LED-FD2D8D90,2024-04-30,6001,Travel Expenses,15431.25,0,Uber - Upma Ahluwalia,1
+LED-57EA0279,2024-09-18,6008,Professional Fees,100000.0,0,Deloitte - Rudra Rai,1
+LED-DCF5B7BA,2024-02-06,6006,Marketing Expenses,48701.15,0,Print Agency - Bhavini Kibe,1
+LED-82DA6EC3,2024-11-06,6001,Travel Expenses,13858.24,0,IRCTC - Nisha Merchant,1
+LED-E642F872,2024-05-30,6006,Marketing Expenses,32302.22,0,Print Agency - Tristan Das,1
+LED-452D1521,2024-03-17,6001,Travel Expenses,13554.92,0,IRCTC - Anamika Aurora,1
+LED-1D9F47E4,2024-09-18,6004,Meals & Entertainment,1860.18,0,Zomato Corporate - Jeremiah Chatterjee,1
+LED-2567F8A7,2024-07-12,6006,Marketing Expenses,49051.5,0,Google Ads - Ekansh Venkatesh,1
+LED-A63B5193,2024-02-09,6007,Utilities,6783.37,0,BESCOM - Shivani Khalsa,1
+LED-3075C166,2024-09-27,6007,Utilities,6062.46,0,BESCOM - Udarsh Srinivasan,1
+LED-18B04456,2024-05-17,6008,Professional Fees,88434.76,0,McKinsey - Ekantika Lanka,1
+LED-3EFA7760,2024-05-04,6004,Meals & Entertainment,1981.57,0,Zomato Corporate - Priya Dixit,1
+LED-05EA09E9,2024-02-29,6008,Professional Fees,79363.49,0,McKinsey - Oviya Mistry,1
+LED-1BBD0BFE,2024-06-29,6006,Marketing Expenses,29417.5,0,Meta Ads - Tristan Das,1
+LED-2C189700,2024-08-17,6008,Professional Fees,76086.39,0,KPMG - Sai Virk,1
+LED-415BAB8A,2024-05-05,6003,Office Supplies,2329.59,0,Flipkart B2B - Udarsh Srinivasan,0

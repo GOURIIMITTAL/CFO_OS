@@ -1,0 +1,81 @@
+employee_id,name,department,designation,spend_limit
+EMP-F8F3A5EB,Vansha Koshy,Engineering,VP,500000
+EMP-1D540201,Upma Hayre,Operations,Intern,5000
+EMP-10069855,Ira Upadhyay,Sales,Manager,50000
+EMP-B3D8333F,Niharika Pandya,Sales,Analyst,15000
+EMP-FA95B2DC,Neel Kata,Engineering,VP,500000
+EMP-5DAB975E,Widisha Balakrishnan,Operations,VP,500000
+EMP-82E28B81,Sara Naik,Engineering,Director,250000
+EMP-0A22A602,Panini Grewal,Finance,Director,250000
+EMP-A5E25E74,Warjas Borah,Engineering,Intern,5000
+EMP-684A040C,Upasna Kara,Sales,Intern,5000
+EMP-CEF8B699,Wakeeta Sahni,HR,Analyst,15000
+EMP-50325222,Chatresh Kothari,Engineering,Director,250000
+EMP-7A14EFC7,Qabil Badami,Sales,Director,250000
+EMP-32FC2B98,Jeremiah Chatterjee,Operations,VP,500000
+EMP-018D3125,Dominic Hari,HR,VP,500000
+EMP-B14C2B3E,Logan Singhal,Sales,Senior Manager,100000
+EMP-9CF7C49C,Logan Acharya,HR,Senior Manager,100000
+EMP-00AC69BC,Harshil Nadig,Engineering,Manager,50000
+EMP-AF86D828,Nisha Merchant,Operations,Analyst,15000
+EMP-AEAAFE92,Shivani Khalsa,Marketing,Senior Manager,100000
+EMP-10AC28CB,Ayushman Nagi,Sales,Manager,50000
+EMP-2BCC9052,Yatan Chacko,Marketing,Analyst,15000
+EMP-B5CD2BA2,Fariq Ramesh,Engineering,Intern,5000
+EMP-2DD6DB74,Nathaniel Ramaswamy,Engineering,Senior Manager,100000
+EMP-6A97DF52,Bhavya Naik,Marketing,Manager,50000
+EMP-3148CBFC,Vinaya Prashad,Marketing,Director,250000
+EMP-A819590D,Jagrati Kibe,Operations,Intern,5000
+EMP-E2204DEB,Vedika Tak,HR,Senior Manager,100000
+EMP-C1039717,Daksh Mistry,Finance,Intern,5000
+EMP-680FFA77,Oviya Mistry,HR,Intern,5000
+EMP-EF6D4C63,Sachi Natarajan,Operations,Manager,50000
+EMP-E54D0C6D,Mitesh Saraf,Marketing,Director,250000
+EMP-4E50D4ED,Nisha Nigam,Sales,Director,250000
+EMP-C23A04FE,Sathvik Lal,Engineering,VP,500000
+EMP-498928DD,Damini Jhaveri,Operations,Intern,5000
+EMP-EAB8DC0C,Veda Chawla,Marketing,Analyst,15000
+EMP-A18E4170,Bhavna Trivedi,Sales,Intern,5000
+EMP-BF4715F0,Priya Dixit,Finance,Intern,5000
+EMP-11A45A99,Maya Varghese,Finance,Manager,50000
+EMP-3BACDD66,Guneet Krishnamurthy,Marketing,VP,500000
+EMP-F3C1146F,Qushi Manne,Marketing,Analyst,15000
+EMP-F7DED1DE,Isha Suresh,Sales,Manager,50000
+EMP-6B225A0A,Ekani Gill,Marketing,VP,500000
+EMP-6D12ACCB,Dayamai Vala,Operations,VP,500000
+EMP-AE34501A,Yashoda Walia,Engineering,VP,500000
+EMP-12A849A9,Chasmum Kala,Operations,Director,250000
+EMP-B4D8C7B1,Sai Virk,HR,Analyst,15000
+EMP-6CE48677,Anamika Aurora,Sales,VP,500000
+EMP-5AF6540A,Yutika Kalita,Finance,Analyst,15000
+EMP-0DC2EB67,Rushil Bera,Marketing,Senior Manager,100000
+EMP-F278171D,Krish Bedi,Operations,VP,500000
+EMP-2CB59A56,Girindra Varty,Sales,Director,250000
+EMP-B519374E,Tristan Das,Marketing,VP,500000
+EMP-52DE15AB,Charita Bhakta,Sales,Intern,5000
+EMP-E6B3D57E,Pushti Varkey,Marketing,Intern,5000
+EMP-5CE21A36,Jackson Ghosh,Marketing,Senior Manager,100000
+EMP-1A8A8EC7,Omisha Kadakia,Sales,Intern,5000
+EMP-17CC3038,Saksham Manda,Operations,Director,250000
+EMP-BF1DA520,Ekansh Chada,Sales,Manager,50000
+EMP-BE9659AE,Wriddhish Sabharwal,Finance,VP,500000
+EMP-7036A8FA,Ekantika Lanka,Operations,Senior Manager,100000
+EMP-0B4373C3,Sai Sankar,Sales,Senior Manager,100000
+EMP-178E1592,Arjun Jain,Sales,Manager,50000
+EMP-4F30CFE0,Edhitha Murty,Operations,Analyst,15000
+EMP-F0C4643A,Rudra Rai,HR,Director,250000
+EMP-710FEAB2,Ekansh Venkatesh,Operations,Manager,50000
+EMP-581C5EEB,Farhan Bala,Finance,Director,250000
+EMP-62E87AFC,Nidra Saha,Finance,Director,250000
+EMP-E0DA20E1,Ekaraj Ghosh,Sales,Manager,50000
+EMP-44F6C756,Upma Ahluwalia,HR,Analyst,15000
+EMP-C48E5916,Jeremiah Wali,Engineering,Senior Manager,100000
+EMP-E55BD7A0,Triya Nori,Engineering,Intern,5000
+EMP-DF79C10C,Udarsh Srinivasan,Operations,Analyst,15000
+EMP-CC9E86AF,Bhavini Kibe,Operations,Analyst,15000
+EMP-F4B673AC,Garima Bansal,HR,Senior Manager,100000
+EMP-54461DED,Chaitaly Basak,Finance,Intern,5000
+EMP-1B8078AE,Falguni Golla,HR,Senior Manager,100000
+EMP-4A564990,Chameli Swaminathan,HR,Senior Manager,100000
+EMP-F2D4C1E0,Udarsh Lala,HR,Manager,50000
+EMP-B6A01AC4,Tarak Trivedi,Operations,Intern,5000
